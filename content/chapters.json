@@ -1,0 +1,34 @@
+[
+ {
+  "id": "cell",
+  "title": "Från cell till individ",
+  "sub": "Kap 2 · s. 46–67 · Biologi 2",
+  "desc": "Hur celler kommunicerar, specialiserar sig och bygger vävnader och organ. Med alla 43 frågor från frågebladet.",
+  "accent": "protein",
+  "tint": "sky"
+ },
+ {
+  "id": "fortplantning",
+  "title": "Förälskelse och fortplantning",
+  "sub": "Kap 4 · s. 150–176 · Biologi 2",
+  "desc": "Meios, puberteten, menstruationscykeln, befruktningen, graviditeten och förlossningen. Och varför vi blir galna av förälskelse.",
+  "accent": "mito",
+  "tint": "red"
+ },
+ {
+  "id": "samliv",
+  "title": "Sex och samliv",
+  "sub": "Kap 8 · s. 248–266 · Naturkunskap 1b",
+  "desc": "Lust, könsorgan, kön och identitet, normer, skydd vid sex, abort, könssjukdomar och lagarna runt sex. Med Biologi 2 s. 162–169.",
+  "accent": "leaf",
+  "tint": "green"
+ },
+ {
+  "id": "begrepp",
+  "title": "Alla begrepp",
+  "sub": "Flashcards · hela atlasen",
+  "desc": "Alla begrepp från alla flikars ordlistor som flashcards, quiz och sökbar ordlista. Välj kapitel eller kör allt.",
+  "accent": "good",
+  "tint": "concepts"
+ }
+]

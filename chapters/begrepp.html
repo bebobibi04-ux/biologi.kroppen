@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="sv" data-tint="concepts" style="--accent:var(--good);--accent-text:var(--good-text)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alla begrepp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/chapter.css">
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/store.js" defer></script>
+<script src="../assets/js/fx.js" defer></script>
+<script src="../assets/js/chapter.js" defer></script>
+<script src="../assets/js/practice.js" defer></script>
+</head>
+<body data-chapter="begrepp">
+<div class="wrap">
+<nav class="rail" id="rail" aria-label="Kapitel">
+  <a href="#start"><span>▶</span>Start</a>
+  <a href="#kort"><span>▶</span>Flashcards</a>
+  <a href="#quiz"><span>▶</span>Quiz</a>
+  <a href="#ord"><span>▶</span>Ordlista</a>
+</nav>
+<main>
+<header class="hero" id="start">
+  <div class="mono">Biologi · alla flikar · <span data-begrepp-count>0</span> begrepp</div>
+  <h1>Alla <em>begrepp</em></h1>
+  <p class="lead">Alla begrepp från kapitlens ordlistor på ett ställe. Kör flashcards på allt eller välj ett kapitel, testa dig med quizet och slå upp ord i ordlistan.</p>
+  <div class="cheat" data-begrepp-cheat style="margin-top:14px"></div>
+</header>
+<section class="ch" id="kort">
+  <div class="head"><h2>Flashcards</h2><span class="mono">klicka på kortet för att vända det</span></div>
+  <div data-flashcards></div>
+</section>
+<section class="ch quiz" id="quiz">
+  <div class="head"><h2>Quiz</h2><span class="mono" data-quizsub></span></div>
+  <div data-quiz></div>
+</section>
+<section class="ch" id="ord">
+  <div class="head"><h2>Ordlista</h2><span class="mono" data-glcount></span></div>
+  <input id="glSearch" class="gl-search" type="search" placeholder="Sök ett ord" aria-label="Sök i ordlistan">
+  <dl class="gl"></dl>
+</section>
+<footer>Byggs automatiskt från alla kapitlens ordlistor.</footer>
+</main>
+</div>
+</body>
+</html>

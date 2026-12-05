@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="sv" data-tint="sky" style="--accent:var(--protein);--accent-text:var(--protein-text)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Från cell till individ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/chapter.css">
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/store.js" defer></script>
+<script src="../assets/js/fx.js" defer></script>
+<script src="../assets/js/chapter.js" defer></script>
+<script src="../assets/js/practice.js" defer></script>
+</head>
+<body data-chapter="cell">
+<div class="wrap">
+<nav class="rail" id="rail" aria-label="Kapitel">
+  <a href="#start"><span>·</span>Start</a>
+  <a href="#samarbete" data-sec="samarbete"><span>46</span>Celler som samarbetar<i class="rp"></i></a>
+  <a href="#signaler" data-sec="signaler"><span>47–48</span>Kemiska signaler<i class="rp"></i></a>
+  <a href="#komm" data-sec="komm"><span>48–50</span>Fyra sätt att kommunicera<i class="rp"></i></a>
+  <a href="#vavnad" data-sec="vavnad"><span>55</span>Vävnader och organ<i class="rp"></i></a>
+  <a href="#muskel" data-sec="muskel"><span>55–56</span>Muskelvävnad<i class="rp"></i></a>
+  <a href="#nerv" data-sec="nerv"><span>56–57</span>Nervvävnad<i class="rp"></i></a>
+  <a href="#epitel" data-sec="epitel"><span>57</span>Epitelvävnad<i class="rp"></i></a>
+  <a href="#stod" data-sec="stod"><span>58–59</span>Stödjevävnad<i class="rp"></i></a>
+  <a href="#spec" data-sec="spec"><span>60–62</span>Cellspecialisering<i class="rp"></i></a>
+  <a href="#form" data-sec="form"><span>62–64</span>Signaler formar kroppen<i class="rp"></i></a>
+  <a href="#stam" data-sec="stam"><span>65</span>Vuxna stamceller<i class="rp"></i></a>
+  <a href="#dod" data-sec="dod"><span>66–67</span>Cellens död<i class="rp"></i></a>
+  <i class="sep"></i>
+  <a href="#vem"><span>▶</span>Vilken vävnad?</a>
+  <a href="#vemk"><span>▶</span>Vilken signal?</a>
+  <a href="#fusk"><span>▶</span>Snabböversikt</a>
+  <a href="#ord"><span>▶</span>Ordlista</a>
+  <a href="#kort"><span>▶</span>Flashcards</a>
+  <a href="#quiz"><span>▶</span>Quiz</a>
+</nav>
+<main>
+<header class="hero" id="start">
+  <div class="mono">Biologi 2 · kapitel 2 · sidorna 46–50 och 55–67 · PowerPoint · frågebladet</div>
+  <h1>Från cell till <em>individ</em></h1>
+  <p class="lead">Hur en enda befruktad äggcell blir en hel människa med hundratals celltyper som pratar med varandra, bygger vävnader och organ, och till och med vet när det är dags att dö.</p>
+  <div class="howto">
+    <div><b>1. Läs ett avsnitt</b>Gula rutor är minnesknep och röda rutor är provfällor. Rutor med kant är det viktigaste att kunna.</div>
+    <div><b>2. Testa bilderna</b>Klicka på delarna och gå igenom förloppen steg för steg. Säg varje steg högt innan du läser det.</div>
+    <div><b>3. Bocka av och öva</b>Bocka av "Kan du…?", kör flashcards och gör quizet. Nivån "Frågebladet" har alla 43 frågor från lärarens blad.</div>
+  </div>
+  <div class="stats" data-stats aria-live="polite"></div>
+  <p class="sync">Dina framsteg sparas i den här webbläsaren.</p>
+  <p style="font-size:.92rem">Sidnummer står vid varje rubrik. <span class="pp">PPT</span> betyder att det kommer från PowerPointen och inte står i boken.</p>
+  <div class="trick" style="margin-top:18px"><span class="mono">Minnesknep för hela kapitlet: prata, lyssna, reagera</span><p>Varje cell i kroppen måste kunna <b>prata</b> (skicka signaler), <b>lyssna</b> (ta emot dem med receptorer) och <b>reagera</b> (slå på rätt gener). Hela kapitlet handlar om det: hur signalerna skickas, hur cellerna specialiserar sig och vad de bygger ihop.</p></div>
+  <div class="missing"><span class="mono">Om ditt material</span>Alla sidor 46–50 och 55–67 fanns med och gick att läsa. Två svar i frågebladets facit stämmer inte helt med boken (fråga 14 och 33). Det står förklarat i avsnitten Vävnader och Nervvävnad.</div>
+</header>
+
+<section class="ch" id="samarbete">
+  <div class="head"><h2>Celler som samarbetar</h2><span class="mono">från ett ägg till en människa</span><span class="mono pg">s. 46</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Den befruktade äggcellen innehåller "receptet", alltså generna, som ger dig dina grundförutsättningar. Men <b>hur generna kommer till uttryck</b> påverkas av omgivningen: allt från miljön under embryo- och fosterutvecklingen till miljön du lever i i dag.</p>
+      <p>För att ägget ska bli en människa krävs massor av celldelningar. Cellerna måste dessutom kunna <b>differentieras</b>, det vill säga utvecklas till alla olika celltyper som bygger upp kroppen.</p>
+      <p>Det märkliga: en cell i ögats näthinna blir expert på att registrera ljus och en cell i tunntarmen blir expert på att ta upp näring, fast de har <b>precis samma genuppsättning</b>.</p>
+      <p>För att det ska fungera måste cellerna <b>kommunicera</b>, både under fosterutvecklingen och när kroppen är färdig. De ska inte bara ta emot signaler utan också reagera på rätt sätt. Kommunikationen börjar redan när spermien tränger in i ägget, och i din kropp ser den bland annat till att blodsockerhalten hålls stabil och att du kan prata och gå.</p>
+    </div>
+    <div>
+      <div class="key"><span class="mono">Kärnfakta</span><ul><li>Differentiering = cellerna utvecklas till olika celltyper.</li><li>Alla celler har samma gener, men använder olika delar av dem.</li><li>En cell ska kunna <b>prata, lyssna och reagera</b>.</li><li>Kommunikationen behövs för att <b>samordna kroppens funktioner</b>.</li></ul></div>
+      <div class="key g"><span class="mono">Varför det tog så lång tid</span><p>Fossil tyder på att det tog ca <b>2,5 miljarder år</b> från de första encelliga organismerna till komplexa flercelliga. Signalsystemen som behövs för samarbetet tog alltså mycket lång tid att utvecklas.</p></div>
+      <div class="key w"><span class="mono">Bokens tre bilder</span><ol class="tight"><li>Efter några få delningar är alla celler fortfarande likadana.</li><li>Under fosterutvecklingen differentieras de; miljön påverkar vilka gener som uttrycks.</li><li>Hela livet påverkas ditt genuttryck av miljön.</li></ol></div>
+    </div>
+  </div>
+  <div class="kan" data-sec="samarbete"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…förklara vad differentiering betyder?</li>
+    <li>…förklara varför en näthinnecell och en tarmcell kan vara så olika fast de har samma gener?</li>
+    <li>…säga varför kroppens celler behöver kommunicera?</li>
+    <li>…säga de tre saker en cell måste kunna?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="signaler">
+  <div class="head"><h2>Kemiska signaler</h2><span class="mono">det vanligaste sättet</span><span class="mono pg">s. 46–48</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Cellens yttre hölje är inte bara ett skydd. <b>Cellmembranet</b> har <b>receptorer</b> som tar emot signaler. Den <b>extracellulära matrixen</b> kan binda signalämnen och styra hur långt de sprids. <b>Glykokalyxen</b> hjälper celler att binda till varandra och att reagera på vissa signalmolekyler.</p>
+      <p>Det <b>vanligaste</b> sättet för celler att kommunicera är med <b>kemiska signaler</b>. Systemet uppstod troligen redan innan livet delades upp i bakterier, arkéer och eukaryoter.</p>
+      <h3>Vad används kemiska signaler till?</h3>
+      <ul>
+        <li><b>Bakterier</b> skickar molekyler så att de samlas och bildar en <b>biofilm</b>. Den kladdiga hinnan på tänderna på morgonen är en biofilm av bakterier.</li>
+        <li>Vissa bakterier talar om för varandra hur mycket näring det finns. Vid svält samlas de och bildar en fruktkropp med sporer som kan vänta tills det finns mat igen.</li>
+        <li><b>Jästceller</b> hittar sin parningspartner med hjälp av kemiska molekyler.</li>
+        <li>Även <b>djurceller</b> är beroende av kemiska signaler i sin omgivning.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="key"><span class="mono">Signaler avgör cellens öde</span><p>En cell behöver vissa signaler för att <b>överleva</b>, andra för att <b>växa och dela sig</b> och andra för att <b>differentieras</b>. Saknas överlevnadssignalerna kan cellen starta ett självmordsprogram: <b>apoptos</b>.</p></div>
+      <div class="key g"><span class="mono">Jästsvamparnas sexliv · faktaruta s. 48</span><p>Bagerijäst finns i två "kön", <b>a</b> och <b>α</b>. a-celler skickar ut <b>a-faktor</b> som fastnar på receptorer hos α-celler, och α-celler skickar <b>α-faktor</b> tillbaka. Cellerna växer mot varandra och smälter ihop till en cell (a/α) med gener från båda.</p></div>
+    </div>
+  </div>
+  <div class="trap"><span class="mono">Provfälla: fråga 4 på frågebladet</span><p>"Ge ett exempel på en organism som använder kemisk kommunikation." Facit godtar <b>bakterier, växter eller djur</b>. Bakterier (biofilm), jäst (parning) och växter (gasen eten, se nästa avsnitt) är bokens egna exempel.</p></div>
+  <div class="kan" data-sec="signaler"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…säga vilken typ av signaler som är vanligast vid cellkommunikation?</li>
+    <li>…ge två exempel på hur bakterier använder kemiska signaler?</li>
+    <li>…beskriva hur jästceller hittar en partner?</li>
+    <li>…förklara vad som kan hända om en cell saknar överlevnadssignaler?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="komm">
+  <div class="head"><h2>Fyra sätt att kommunicera</h2><span class="mono">det som skiljer dem är avståndet</span><span class="mono pg">s. 48–50</span></div>
+  <p>Hos människor och många djur delas den kemiska kommunikationen in i <b>fyra grupper</b>. Det som främst skiljer dem åt är <b>avståndet</b> mellan cellerna som kommunicerar. Klicka på bilden.</p>
+  <div class="explore" data-explorer="komm">
+    <figure>
+      <svg class="big" viewBox="0 0 640 440" role="img" aria-label="De fyra typerna av kemisk kommunikation">
+        <g class="org" data-id="kontakt">
+          <rect x="10" y="10" width="300" height="200" rx="14" style="fill:var(--paper);stroke:var(--line);stroke-width:2"/>
+          <text x="24" y="36" class="lbl" style="font-weight:700">a) Kontaktberoende</text>
+          <circle cx="110" cy="120" r="44" style="fill:var(--protein-soft);stroke:var(--protein);stroke-width:3"/><circle cx="110" cy="120" r="14" style="fill:var(--protein)"/>
+          <circle cx="210" cy="120" r="44" style="fill:var(--good-soft);stroke:var(--good);stroke-width:3"/><circle cx="210" cy="120" r="14" style="fill:var(--good)"/>
+          <rect x="150" y="112" width="20" height="16" rx="4" style="fill:var(--membrane)"/>
+          <text x="160" y="190" text-anchor="middle" class="sm">membranen har kontakt</text>
+        </g>
+        <g class="org" data-id="parakrin">
+          <rect x="330" y="10" width="300" height="200" rx="14" style="fill:var(--paper);stroke:var(--line);stroke-width:2"/>
+          <text x="344" y="36" class="lbl" style="font-weight:700">b) Parakrin</text>
+          <circle cx="420" cy="125" r="36" style="fill:var(--protein-soft);stroke:var(--protein);stroke-width:3"/><circle cx="420" cy="125" r="11" style="fill:var(--protein)"/>
+          <circle cx="560" cy="80" r="28" style="fill:var(--good-soft);stroke:var(--good);stroke-width:3"/>
+          <circle cx="565" cy="165" r="28" style="fill:var(--good-soft);stroke:var(--good);stroke-width:3"/>
+          <circle cx="480" cy="105" r="5" style="fill:var(--membrane)"/><circle cx="505" cy="95" r="5" style="fill:var(--membrane)"/><circle cx="488" cy="145" r="5" style="fill:var(--membrane)"/><circle cx="515" cy="158" r="5" style="fill:var(--membrane)"/>
+          <text x="480" y="200" text-anchor="middle" class="sm">grannarna nås, "viskar"</text>
+        </g>
+        <g class="org" data-id="autokrin">
+          <path d="M392 92 C 360 60, 345 110, 384 112" style="fill:none;stroke:var(--membrane-text);stroke-width:3"/>
+          <circle cx="380" cy="72" r="5" style="fill:var(--membrane)"/>
+          <text x="352" y="62" class="sm">autokrin</text>
+        </g>
+        <g class="org" data-id="synaptisk">
+          <rect x="10" y="230" width="300" height="200" rx="14" style="fill:var(--paper);stroke:var(--line);stroke-width:2"/>
+          <text x="24" y="256" class="lbl" style="font-weight:700">c) Synaptisk</text>
+          <circle cx="60" cy="340" r="26" style="fill:var(--protein-soft);stroke:var(--protein);stroke-width:3"/>
+          <line x1="86" y1="340" x2="220" y2="340" style="stroke:var(--protein);stroke-width:6"/>
+          <circle cx="226" cy="340" r="10" style="fill:var(--protein)"/>
+          <circle cx="272" cy="340" r="26" style="fill:var(--good-soft);stroke:var(--good);stroke-width:3"/>
+          <circle cx="242" cy="333" r="3" style="fill:var(--membrane)"/><circle cx="244" cy="346" r="3" style="fill:var(--membrane)"/>
+          <text x="150" y="325" text-anchor="middle" class="sm">elektrisk impuls i axonet</text>
+          <text x="242" y="390" text-anchor="middle" class="sm">synaps</text>
+        </g>
+        <g class="org" data-id="endokrin">
+          <rect x="330" y="230" width="300" height="200" rx="14" style="fill:var(--paper);stroke:var(--line);stroke-width:2"/>
+          <text x="344" y="256" class="lbl" style="font-weight:700">d) Endokrin</text>
+          <circle cx="385" cy="320" r="28" style="fill:var(--protein-soft);stroke:var(--protein);stroke-width:3"/>
+          <path d="M360 375 C 430 350, 500 410, 615 370" style="fill:none;stroke:var(--mito);stroke-width:16;opacity:.35"/>
+          <circle cx="430" cy="368" r="5" style="fill:var(--membrane)"/><circle cx="500" cy="382" r="5" style="fill:var(--membrane)"/><circle cx="560" cy="376" r="5" style="fill:var(--membrane)"/>
+          <circle cx="580" cy="300" r="28" style="fill:var(--good-soft);stroke:var(--good);stroke-width:3"/>
+          <text x="470" y="414" text-anchor="middle" class="sm">hormon i blodet, långt bort</text>
+        </g>
+      </svg>
+      <figcaption>Egen förenklad bild efter bokens figur på s. 50. Blå = signalerande cell, grön = målcell, gula prickar = signalmolekyler.</figcaption>
+    </figure>
+    <div><div class="panel" aria-live="polite"></div><div class="chips"></div></div>
+  </div>
+  <div class="tscroll"><table class="cmp wide">
+    <tr><th></th><th>Kontaktberoende</th><th>Parakrin</th><th>Synaptisk</th><th>Endokrin</th></tr>
+    <tr><td>Avstånd</td><td>Ingen lucka: cellerna rör varandra</td><td>Kort: grannceller</td><td>Långt, ibland flera meter</td><td>Långt: hela kroppen</td></tr>
+    <tr><td>Signalen</td><td>Molekyler på cellytan fäster i varandra</td><td>Lokala hormoner, t.ex. tillväxtfaktorer</td><td>Neurotransmittor</td><td>Hormon</td></tr>
+    <tr><td>Hur den når fram</td><td>Direkt kontakt</td><td>Sprids kort bit, fångas snabbt upp</td><td>Elektrisk impuls i axonet, sedan över synapsen</td><td>Med blodet</td></tr>
+    <tr><td>Snabbhet</td><td>Direkt</td><td>Snabb, lokal</td><td><b>Snabbast</b> över långa avstånd</td><td><b>Långsam</b> men verkar länge</td></tr>
+    <tr><td>Exempel</td><td>Embryoutveckling, immunförsvarets celler</td><td>Tillväxtfaktorer; autokrin: cancerceller</td><td>Nervcell till muskel- eller körtelcell</td><td>Hormoner från endokrina körtlar</td></tr>
+  </table></div>
+  <div class="cols">
+    <div class="txt">
+      <h3>Kontaktberoende kommunikation</h3>
+      <p>Molekyler på cellernas yta fäster i varandra, så cellerna måste ha närkontakt. Det sker bland annat under embryoutvecklingen och när immunförsvarets celler pratar med varandra. Kommunikationen kan ske utan att signalen först passerar cellmembranet <span class="pp">PPT</span>. Djur och växter har också <b>förbindelser mellan grannceller</b>: en levercell som fått signalen att bryta ner glykogen till glukos skickar en molekyl direkt till grannen, som då också börjar bryta ner glykogen.</p>
+      <h3>Parakrin och autokrin signalering</h3>
+      <p>Vid <b>parakrin</b> kommunikation påverkas bara celler nära den signalerande cellen: cellerna "viskar" till varandra. Signalämnena kallas ibland <b>lokala hormoner</b>. För att det ska stanna lokalt fångas molekylerna snabbt upp av närliggande målceller, och de som blir över bryts ner eller fångas i extracellulära matrixen.</p>
+      <p>Vid <b>autokrin</b> signalering skickar cellen ut signalmolekyler som påverkar <b>den själv</b>. Vissa cancerceller använder det för att stimulera sin egen tillväxt.</p>
+    </div>
+    <div class="txt">
+      <h3>Synaptisk kommunikation via nervceller</h3>
+      <p>För att kommunicera över långa avstånd har det utvecklats <b>nervceller</b>. De skickar elektriska impulser genom långa utskott. I änden släpper små membranblåsor ut en kemisk signalsubstans via exocytos i <b>synapsen</b>, utrymmet mellan nervcellen och målcellen. Signalen kallas <b>neurotransmittor</b> och binder till receptorer på en nerv-, körtel- eller muskelcell. Membranen ligger så nära varandra att rätt cell får signalen.</p>
+      <h3>Endokrin kommunikation via hormoner</h3>
+      <p><b>Endokrina celler</b> tillverkar ett <b>hormon</b> som transporteras ut i kroppen med <b>blodet</b>. Hormonet når alla celler, men bara de som har <b>receptorer</b> för just det hormonet reagerar. Det är långsamt jämfört med nervsystemet, men verkar under längre tid, vilket ibland är en fördel.</p>
+    </div>
+  </div>
+  <div class="trick"><span class="mono">Minnesknep: avståndet växer</span><span class="big">Kram · Viska · Ringa · Radio</span><p><b>Kram</b> = kontaktberoende (ni måste röra varandra). <b>Viska</b> = parakrin (bara grannen hör). <b>Ringa</b> = synaptisk (snabbt, långt, till en enda mottagare via en kabel). <b>Radio</b> = endokrin (sänds till alla, men bara den med rätt mottagare, receptorn, reagerar).</p></div>
+  <div class="trap"><span class="mono">Provfälla: alla celler nås av hormonet</span><p>Ett hormon når <b>alla</b> celler via blodet. Att bara vissa reagerar beror på att bara de har <b>receptorer</b> för hormonet, inte på att hormonet bara åker dit.</p></div>
+  <div class="key g"><span class="mono">Även växter har hormoner · faktaruta s. 50</span><p>Växter har hormoner men det räknas inte som endokrin kommunikation, eftersom de saknar endokrina körtlar och blod. Ett växthormon kan vara en gas: <b>eten</b> bildas när frukt mognar. Ett moget äpple bland omogna avokados får dem att mogna snabbare.</p></div>
+  <div class="kan" data-sec="komm"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…säga hur många huvudgrupper kemisk kommunikation delas in i, och vad som skiljer dem?</li>
+    <li>…förklara hur kommunikation via direkt cellkontakt fungerar?</li>
+    <li>…förklara parakrin och autokrin signalering, och hur cancerceller utnyttjar autokrin?</li>
+    <li>…förklara varför nervceller används för långväga kommunikation och vad som händer i en synaps?</li>
+    <li>…förklara vad ett hormon är och hur det transporteras?</li>
+    <li>…förklara varför bara vissa celler reagerar på ett hormon?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="vavnad">
+  <div class="head"><h2>Vävnader och organ</h2><span class="mono">cell → vävnad → organ → organsystem</span><span class="mono pg">s. 55, 59</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Människan har <b>hundratals olika celltyper</b>. De kan delas in i en handfull huvudtyper.</p>
+      <div class="def">En vävnad är celler av en viss typ som sitter ihop. Olika vävnader bygger tillsammans upp organ.</div>
+      <p>Flera organ som samarbetar bildar ett <b>organsystem</b>, till exempel cirkulations-, andnings- eller matspjälkningssystemet <span class="pp">PPT</span>.</p>
+      <p>De flesta organ består av flera <b>lager</b> av olika vävnader. Bokens exempel är en större <b>artär</b>, klicka på lagren:</p>
+    </div>
+    <div>
+      <div class="key"><span class="mono">De fyra huvudtyperna av vävnad <span class="pp">PPT</span></span><ul><li><b>Muskelvävnad</b>: skapar rörelse genom sammandragning.</li><li><b>Epitelvävnad</b>: täcker kroppens ytor och bildar körtlar.</li><li><b>Nervvävnad</b>: tar emot, bearbetar och skickar signaler.</li><li><b>Stödjevävnad</b>: ger stadga, skydd och transport.</li></ul></div>
+      <div class="trick"><span class="mono">Minnesknep</span><span class="big">M · E · N · S</span><p><b>M</b>uskel, <b>E</b>pitel, <b>N</b>erv, <b>S</b>tödje. Kroppens fyra vävnader stavar MENS.</p></div>
+    </div>
+  </div>
+  <div class="explore" data-explorer="artar">
+    <figure>
+      <svg class="big" viewBox="0 0 520 320" role="img" aria-label="En artär i genomskärning med fyra lager">
+        <g class="org" data-id="bindvav"><circle cx="160" cy="160" r="140" style="fill:var(--membrane-soft);stroke:var(--membrane);stroke-width:3"/></g>
+        <g class="org" data-id="glatt"><circle cx="160" cy="160" r="104" style="fill:var(--mito-soft);stroke:var(--mito);stroke-width:3"/></g>
+        <g class="org" data-id="basal"><circle cx="160" cy="160" r="70" style="fill:var(--paper);stroke:var(--ink);stroke-width:3;stroke-dasharray:6 4"/></g>
+        <g class="org" data-id="endotel"><circle cx="160" cy="160" r="62" style="fill:var(--protein-soft);stroke:var(--protein);stroke-width:5"/><circle cx="160" cy="160" r="44" style="fill:var(--bg);stroke:none"/><text x="160" y="164" text-anchor="middle" class="sm">blodet</text></g>
+        <text x="312" y="40" class="lbl">bindväv</text><line x1="310" y1="44" x2="270" y2="70" style="stroke:var(--muted)"/>
+        <text x="312" y="100" class="lbl">glatt muskulatur</text><line x1="310" y1="104" x2="250" y2="118" style="stroke:var(--muted)"/>
+        <text x="312" y="170" class="lbl">basalmembran</text><line x1="310" y1="166" x2="232" y2="166" style="stroke:var(--muted)"/>
+        <text x="312" y="230" class="lbl">endotel</text><line x1="310" y1="226" x2="205" y2="195" style="stroke:var(--muted)"/>
+      </svg>
+      <figcaption>Egen förenklad bild efter bokens figur på s. 59. Innerst till ytterst.</figcaption>
+    </figure>
+    <div><div class="panel" aria-live="polite"></div><div class="chips"></div></div>
+  </div>
+  <div class="ppbox"><span class="mono">Exempel från PowerPointen: hjärtat</span><p>Muskelvävnad pumpar blodet, nervvävnad styr hjärtslagen, epitelvävnad klär hjärtats in- och utsida och stödjevävnad ger stadga och innehåller blodkärl. Fyra vävnader, ett organ.</p></div>
+  <div class="trap"><span class="mono">Provfälla: fråga 14, "ungefär hur många celltyper?"</span><p>Frågebladets facit säger <b>cirka 200</b>. Boken säger bara "hundratals". Skriv "cirka 200" på provet, eftersom det är lärarens svar.</p></div>
+  <div class="kan" data-sec="vavnad"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…förklara vad en vävnad är och hur ett organ bildas?</li>
+    <li>…nämna kroppens fyra huvudtyper av vävnad?</li>
+    <li>…beskriva artärväggens fyra lager inifrån och ut?</li>
+    <li>…säga ungefär hur många celltyper människan har?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="muskel">
+  <div class="head"><h2>Muskelvävnad</h2><span class="mono">aktin och myosin</span><span class="mono pg">s. 55–56</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Muskelceller domineras av fibrer av proteinerna <b>aktin och myosin</b>. Myosinfibrerna har små "huvuden" som hakar tag i aktinfibrerna.</p>
+      <ol class="chain"><li><b>Myosinhuvudena nickar</b> samtidigt och drar med sig aktintrådarna</li><li><b>Muskelcellen drar ihop sig</b></li><li>När huvudena <b>sträcks ut igen</b> slappnar cellen av</li></ol>
+      <p>Fibrerna ligger parallellt och myosinhuvudena samlas med regelbundna mellanrum, så musklerna ser <b>strimmiga</b> ut i mikroskop.</p>
+      <h3>Skelettmuskelns uppbyggnad <span class="pp">PPT</span></h3>
+      <ol class="tree"><li>Muskel, omgiven av en bindvävshinna som fortsätter ut i <b>senan</b></li><li>Muskelbuntar, hålls ihop av bindväv</li><li>Muskelfibrer = muskelcellerna</li><li>Muskelfibriller (myofibriller), ca 80 % av fibern</li><li>Myofilament: <b>aktin och myosin</b>, ordnade i upprepade enheter, sarkomerer</li></ol>
+      <p><b>Blodet ger musklerna syre och näring</b> <span class="pp">PPT</span>: blodkärl går in i muskeln och när muskeln arbetar flödar mer blod dit. I bindväven finns också nerver som skickar information till och från muskeln.</p>
+    </div>
+    <div>
+      <div class="tscroll"><table class="cmp">
+        <tr><th></th><th>Skelett</th><th>Glatt</th><th>Hjärt</th></tr>
+        <tr><td>Styrs av</td><td><b>Viljan</b> (medvetna signaler)</td><td>Omedvetna, autonoma impulser</td><td>Omedvetna signaler</td></tr>
+        <tr><td>Finns</td><td>Fäst vid skelettet med senor</td><td>Tarmar, blodkärl, luftvägar, hålorgan</td><td>Bara i hjärtats väggar</td></tr>
+        <tr><td>Utseende</td><td>Tvärstrimmig, flera cellkärnor per fiber</td><td>Avlånga celler, svagt böjda fibrer</td><td>Mellanform</td></tr>
+        <tr><td>Gör</td><td>Rör oss, stabiliserar lederna</td><td>Pressar innehåll genom hålorgan</td><td>Pumpar blodet</td></tr>
+      </table></div>
+      <div class="key"><span class="mono">Kärnfakta</span><ul><li>Tre typer: <b>skelett-, glatt- och hjärtmuskulatur</b>.</li><li>Skelettmuskulatur = tvärstrimmig och styrs med viljan.</li><li>I tvärstrimmig muskel har många celler slagits ihop: flera cellkärnor utan cellmembran emellan.</li><li>Muskler byggs av <b>muskelceller</b>.</li></ul></div>
+      <div class="nums"><div><b>ca 640</b>skelettmuskler i kroppen <span class="pp">PPT</span></div><div><b>80 %</b>av muskelfiberns massa är myofibriller <span class="pp">PPT</span></div></div>
+    </div>
+  </div>
+  <div class="trap"><span class="mono">Provfälla: tvärstrimmig eller skelett?</span><p>Boken säger "tvärstrimmig och glatt muskelvävnad, plus hjärtmuskelvävnad som mellanform". Frågebladet säger "skelett-, glatt- och hjärtmuskulatur". Det är samma sak: <b>skelettmuskulatur är tvärstrimmig</b>. Lägg märke till att hjärtat <b>inte</b> styrs med viljan.</p></div>
+  <div class="ppbox"><span class="mono">Kul fakta från PowerPointen</span><p>Ordet muskel kommer från latinets <i>musculus</i>, "liten mus": en muskel med sin sena liknar en mus med svans. Skelettmuskler är snabba men mindre uthålliga än de icke viljestyrda musklerna.</p></div>
+  <div class="kan" data-sec="muskel"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…nämna de tre typerna av muskelvävnad och var de finns?</li>
+    <li>…säga vilken muskulatur som styrs med viljan?</li>
+    <li>…förklara hur aktin och myosin får en muskel att dra ihop sig?</li>
+    <li>…beskriva skelettmuskelns uppbyggnad från muskel till myofilament?</li>
+    <li>…säga vilken uppgift blodkärlen har i muskelvävnad?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="nerv">
+  <div class="head"><h2>Nervvävnad</h2><span class="mono">nervceller och gliaceller</span><span class="mono pg">s. 56–57</span></div>
+  <p>En nervcells huvuduppgift är att <b>ta emot, bearbeta och skicka signaler</b>. Klicka på delarna:</p>
+  <div class="explore" data-explorer="nerv">
+    <figure>
+      <svg class="big" viewBox="0 0 640 260" role="img" aria-label="En nervcell">
+        <g class="org" data-id="dendrit">
+          <path d="M70 130 L20 70 M70 130 L15 125 M70 130 L25 190 M95 100 L80 30 M95 100 L130 35 M100 160 L85 235 M110 160 L150 230 M30 80 L10 55 M25 185 L5 205" style="fill:none;stroke:var(--protein);stroke-width:5;stroke-linecap:round"/>
+          <text x="16" y="250" class="lbl">dendriter</text>
+        </g>
+        <g class="org" data-id="cellkropp">
+          <circle cx="100" cy="130" r="42" style="fill:var(--protein-soft);stroke:var(--protein);stroke-width:4"/>
+          <circle cx="100" cy="130" r="14" style="fill:var(--protein)"/>
+          <text x="160" y="205" class="sm">cellkropp</text>
+        </g>
+        <g class="org" data-id="axon">
+          <line x1="142" y1="130" x2="545" y2="130" style="stroke:var(--protein);stroke-width:6"/>
+          <text x="360" y="175" text-anchor="middle" class="lbl">axon</text>
+        </g>
+        <g class="org" data-id="myelin">
+          <rect x="170" y="116" width="70" height="28" rx="14" style="fill:var(--membrane-soft);stroke:var(--membrane);stroke-width:3"/>
+          <rect x="255" y="116" width="70" height="28" rx="14" style="fill:var(--membrane-soft);stroke:var(--membrane);stroke-width:3"/>
+          <rect x="340" y="116" width="70" height="28" rx="14" style="fill:var(--membrane-soft);stroke:var(--membrane);stroke-width:3"/>
+          <rect x="425" y="116" width="70" height="28" rx="14" style="fill:var(--membrane-soft);stroke:var(--membrane);stroke-width:3"/>
+          <text x="290" y="100" text-anchor="middle" class="sm">myelinskidor</text>
+        </g>
+        <g class="org" data-id="terminal">
+          <path d="M545 130 L600 85 M545 130 L615 130 M545 130 L600 178" style="fill:none;stroke:var(--protein);stroke-width:5;stroke-linecap:round"/>
+          <circle cx="600" cy="85" r="9" style="fill:var(--good)"/><circle cx="615" cy="130" r="9" style="fill:var(--good)"/><circle cx="600" cy="178" r="9" style="fill:var(--good)"/>
+          <text x="636" y="225" text-anchor="end" class="sm">synaptiska terminaler</text>
+        </g>
+      </svg>
+      <figcaption>Egen förenklad bild efter bokens figur på s. 56. Signalen går från vänster till höger.</figcaption>
+    </figure>
+    <div><div class="panel" aria-live="polite"></div><div class="chips"></div></div>
+  </div>
+  <div class="cols">
+    <div class="txt">
+      <p>Nervcellens utskott kan vara allt från millimeter till meter långa. Normalt har en nervcell <b>många korta dendriter</b> och <b>ett eller några få långa axon</b>. Båda är ofta grenade i ändarna, så en nervcell kan ta emot signaler på många ställen och skicka vidare till många mål. Det bildar stora, komplexa nätverk; en nervcell kan ha kontakt med mer än tusen andra <span class="pp">PPT</span>.</p>
+      <p>En <b>synaps</b> är kontaktstället där en nervcell når en annan cell: en annan nervcell, en muskelcell eller en körtelcell <span class="pp">PPT</span>. Signalen förs vidare med signalämnen.</p>
+      <h3>Gliaceller</h3>
+      <p>I nervvävnaden finns också <b>gliaceller</b>, ungefär lika många som nervcellerna <span class="pp">PPT</span>. De är <b>stödjeceller</b>: de hjälper nervsystemet men <b>leder inte nervimpulser</b>. De har också näringsmässiga, försvarande och rengörande uppgifter <span class="pp">PPT</span>.</p>
+      <ul>
+        <li><b>Oligodendrocyter</b>: starkt förgrenade; grenarna lindar sig runt axonen och bildar <b>myelinskidor</b> som isolerar, så att signalerna går snabbt.</li>
+        <li><b>Astrocyter</b>: förgrenade som kronan på en gammal ek; hjälper nervceller att bilda kopplingar, avgör vilka som ska bildas och läker skador.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="key"><span class="mono">Kärnfakta · frågebladet 25–33</span><ul><li><b>Cellkroppen</b> innehåller cellkärnan.</li><li><b>Dendriter</b> tar emot signaler (leder mot cellkroppen).</li><li><b>Axonet</b> leder signaler vidare (bort från cellkroppen).</li><li>Mellan två nervceller sprids signalen via <b>synapser och signalämnen</b>.</li><li>Gliaceller = <b>stödjeceller</b> som <b>inte leder nervimpulser</b>.</li></ul></div>
+      <div class="trap"><span class="mono">Provfälla: fråga 33, vilka två gliaceller?</span><p>Boken nämner <b>oligodendrocyter och astrocyter</b>. Frågebladets facit säger <b>astrocyter och Schwannceller</b>. Skriv lärarens svar på provet, men kunna båda. PowerPointen nämner också makroglia och mikroglia.</p></div>
+      <div class="extra"><span class="xtag">Utanför boken och PPT:n</span>Schwannceller gör samma jobb som oligodendrocyter: de bildar myelinskidor runt axonen. Skillnaden är var: oligodendrocyter finns i hjärnan och ryggmärgen, Schwannceller i nerverna ute i kroppen.</div>
+    </div>
+  </div>
+  <div class="kan" data-sec="nerv"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…säga vad nervcellernas huvuduppgift är?</li>
+    <li>…säga vad cellkroppen innehåller och vad dendriter och axon gör?</li>
+    <li>…förklara hur en nervsignal sprids mellan två nervceller och vad en synaps är?</li>
+    <li>…förklara vad gliaceller är och hur de skiljer sig från nervceller?</li>
+    <li>…nämna två typer av gliaceller (både bokens och frågebladets svar)?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="epitel">
+  <div class="head"><h2>Epitelvävnad</h2><span class="mono">kroppens täckvävnad</span><span class="mono pg">s. 57</span></div>
+  <div class="cols">
+    <div class="txt">
+      <div class="def">Epitelvävnad är vävnad som täcker ytor och håligheter.</div>
+      <p>Epitelceller hakar fast i varandra och bildar ett sammanhängande skikt. Exempel: hudens ytterskikt och slemhinnorna i munnen, luftvägarna, könsorganen och tarmarna. Blodådrornas innervägg är ett speciellt epitel som kallas <b>endotel</b>. Organ som lungor, njurar och bukspottkörtel har gångar och hålrum med väggar av epitel.</p>
+      <p>Skiktet kan vara <b>ett cellager</b> tjockt (blodådror) eller <b>bortåt tio celler</b> (huden). I hud och tarm håller cellerna så hårt i varandra att epitelet blir en nästan ogenomtränglig barriär. I blodådror kan molekyler och celler ta sig ut mellan cellerna.</p>
+      <p>Vissa epitelceller <b>utsöndrar</b> slem och proteiner, till exempel många av tarmens enzymer som bryter ner maten.</p>
+      <ul><li>…hud, matstrupe och vagina: många lager celler</li><li>…tarmarna: ett lager höga celler</li><li>…blodådror och lungans håligheter: ett tunt lager platta celler</li></ul>
+    </div>
+    <div>
+      <div class="key"><span class="mono">Tre funktioner · frågebladet 35</span><ul><li><b>Skydd</b> mot slitage, uttorkning och mikroorganismer</li><li><b>Absorption</b> (upptag), t.ex. näring i tarmen</li><li><b>Sekretion</b> (utsöndring), t.ex. slem, enzymer och hormoner</li></ul><p style="margin-top:8px">PowerPointen nämner också transport med flimmerhår och sinnesfunktion (smaklökar, luktepitel).</p></div>
+      <div class="key g"><span class="mono">Kännetecken <span class="pp">PPT</span></span><ul><li>Cellerna ligger tätt med mycket lite mellanrum.</li><li><b>Saknar egna blodkärl</b>: får näring genom diffusion <b>från underliggande vävnad</b>.</li><li>Vilar på ett tunt lager: <b>basalmembranet</b>.</li><li>Förnyar sig snabbt genom celldelning.</li></ul></div>
+      <div class="trick"><span class="mono">Minnesknep för funktionerna</span><span class="big">S · A · S</span><p><b>S</b>kydd, <b>A</b>bsorption, <b>S</b>ekretion.</p></div>
+    </div>
+  </div>
+  <div class="kan" data-sec="epitel"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…förklara vad epitelvävnad är och ge exempel på var den finns?</li>
+    <li>…nämna tre funktioner hos epitelvävnad?</li>
+    <li>…säga varifrån epitelceller får sin näring?</li>
+    <li>…säga vad lagret som epitelvävnaden vilar på heter?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="stod">
+  <div class="head"><h2>Stödjevävnad</h2><span class="mono">det vita på en köttbit</span><span class="mono pg">s. 58–59</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Stödjevävnadens uppgift är att <b>hålla ihop, stödja och skydda</b> kroppens delar. Cellerna ligger sällan bredvid varandra utan är utspridda, omgivna av mycket <b>extracellulär substans</b>: ett nätverk av proteinfibrer som cellerna själva tillverkar.</p>
+      <p>Fibrer av <b>kollagen</b> gör vävnaden <b>stark</b>. Fibrer av <b>elastin</b> gör den <b>seg</b>.</p>
+      <div class="tscroll"><table class="cmp">
+        <tr><th>Typ</th><th>Kännetecken</th><th>Funktion</th></tr>
+        <tr><td><b>Ben</b></td><td><b>Osteoblaster</b> bygger benmassa av kollagen täckt av kalciumfosfat; osteoklaster bryter ner</td><td>Hårt, tåligt för tryck, skyddar inre organ</td></tr>
+        <tr><td><b>Brosk</b></td><td>Kollagen och elastin: hårt och elastiskt</td><td><b>Stadga och stötdämpning</b> i leder, mellan kotor, i knän; ytterörat</td></tr>
+        <tr><td><b>Bindväv</b></td><td>Kollagen och elastin i andra proportioner: mjuk men seg</td><td>Senor och hinnor; håller ihop organ</td></tr>
+        <tr><td><b>Fettväv</b></td><td>Celler omgivna av vätska, nära varandra</td><td><b>Energilagring, isolering och skydd</b></td></tr>
+        <tr><td><b>Blod</b></td><td>Röda och vita blodkroppar i plasma</td><td>Transport; en specialiserad (flytande) stödjevävnad</td></tr>
+        <tr><td><b>Lymfoid</b></td><td>Massor av vita blodkroppar; mjälte, lymfknutor, blindtarm</td><td><b>Ingår i immunförsvaret</b></td></tr>
+      </table></div>
+    </div>
+    <div>
+      <div class="key r"><span class="mono">Benskörhet</span><p>Om osteoklasterna bryter ner benmassan snabbare än osteoblasterna bygger upp den, riskerar man <b>benskörhet</b>. Forskare försöker förstå hur nedbrytningen regleras för att kunna dämpa den.</p></div>
+      <div class="key m"><span class="mono">Brunt och gult fett</span><p>En liten del av fettet, det <b>bruna fettet</b>, är kroppens värmeverk: det bildar mycket värme men lite ATP. Huvuddelen, det <b>gula fettet</b>, är isolering och energilager.</p></div>
+      <div class="trick"><span class="mono">Minnesknep: osteoBlast och osteoKlast</span><p>Osteo<b>B</b>laster <b>B</b>ygger, osteo<b>K</b>laster <b>K</b>nackar ner.</p></div>
+      <div class="key g"><span class="mono">Varför räknas blod som stödjevävnad?</span><p>Blodet har precis som andra stödjevävnader celler som flyter runt i mycket mellanrumssubstans (plasman). Facit: <b>"Det är en specialiserad stödjevävnad."</b> PowerPointen kallar det en flytande stödjevävnad.</p></div>
+    </div>
+  </div>
+  <div class="kan" data-sec="stod"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…säga vad som kännetecknar bindväv och stödjevävnad?</li>
+    <li>…förklara skillnaden mellan kollagen och elastin?</li>
+    <li>…säga vilka celler som bygger upp benvävnad?</li>
+    <li>…säga vilken funktion brosk, fettvävnad och lymfoid vävnad har?</li>
+    <li>…förklara varför blod räknas som stödjevävnad?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="spec">
+  <div class="head"><h2>Cellspecialisering</h2><span class="mono">samma gener, olika proteiner</span><span class="mono pg">s. 60–62</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Hur kan ett enda befruktat ägg bli hundratals celltyper som dessutom hamnar på rätt ställe? Skillnaden mellan celltyper beror på att de innehåller <b>olika uppsättningar av proteiner</b>. Muskelceller bildar enorma mängder aktin och myosin, nervceller bildar proteiner som tar emot och skickar impulser, och andra celler tillverkar <b>insulin</b> som reglerar ämnesomsättningen.</p>
+      <h3>Hierarkier av reglerande proteiner</h3>
+      <p>Cellerna bildar olika proteiner eftersom de har olika <b>reglerande proteiner</b> som binder till DNA:t och styr vilka gener som läses av. Vilka reglerande proteiner en cell har bestäms i sin tur av reglerande proteiner högre upp i en <b>hierarki</b>. Högst upp sitter några få mycket mäktiga proteiner. Att lägga till eller ta bort ett enda sådant kan göra om en celltyp till en helt annan.</p>
+      <h3>Stänga av delar av arvsmassan</h3>
+      <p>I det nybefruktade ägget går nästan hela arvsmassan att läsa av. När cellerna specialiserar sig stängs delar successivt av: <b>metylgrupper</b> fästs på DNA:t, och proteiner lindar ihop de metylerade delarna så kompakt att generna stängs av för lång tid. Då förlorar cellen möjligheten att bli celltyper som behöver de generna.</p>
+      <h3>Inre program och signaler från grannarna</h3>
+      <p>Specialiseringen styrs till viss del av ett <b>inre program</b> i cellerna. Men det är också viktigt att cellerna <b>kommunicerar</b> och påverkar varandras öden, till exempel när blodbildande stamceller i benmärgen blir olika blodkroppar beroende på signalerna runt omkring.</p>
+    </div>
+    <div>
+      <div class="key"><span class="mono">Kort att komma ihåg <span class="pp">PPT</span></span><p>Cellspecialisering (celldifferentiering) uppstår när <b>reglerande proteiner</b>, även kallade <b>transkriptionsfaktorer</b>, styr vilka gener som är aktiva. Olika genuttryck ger olika proteiner, och därmed olika struktur och funktion.</p><ul><li>Muskelcell: gener för proteiner som kan dra ihop sig.</li><li>Nervcell: gener för att ta emot och skicka signaler.</li><li>Röd blodkropp: gener för <b>hemoglobin</b>.</li></ul></div>
+      <div class="key g"><span class="mono">Bananflugan, steg för steg · faktaruta s. 61</span>
+        <div data-stepper="fluga">
+          <div class="journey"></div>
+          <div class="stepcap" data-cap></div>
+          <div class="row"><button type="button" class="btn" data-next>Nästa steg</button><button type="button" class="btn ghost" data-reset>Börja om</button><span class="mono" data-count></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="trap"><span class="mono">Provfälla: alla celler har samma DNA</span><p>Celler blir olika för att de <b>använder</b> olika gener, inte för att de har olika gener. Skriv "olika gener är aktiva" eller "olika genuttryck", aldrig "olika gener".</p></div>
+  <div class="kan" data-sec="spec"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…förklara vad som menas med cellspecialisering?</li>
+    <li>…förklara vad reglerande proteiner gör och vad hierarkin innebär?</li>
+    <li>…beskriva hur gener stängs av med metylgrupper?</li>
+    <li>…beskriva bananflugans Bicoid och Nanos i några steg?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="form">
+  <div class="head"><h2>Signaler formar kroppen</h2><span class="mono">blodceller och ögon</span><span class="mono pg">s. 62–64</span></div>
+  <div class="cols">
+    <div class="txt">
+      <h3>Blodcellernas olika vägar</h3>
+      <p>Signalämnen från omgivande celler väljer vilken väg en cell ska ta när blodkroppar utvecklas:</p>
+      <ol class="tree">
+        <li><b>Blodbildande stamcell</b> i benmärgen</li>
+        <li>→ <b>myeloid stamcell</b>: röda blodkroppar (erytrocyter), megakaryocyter som ger blodplättar, neutrofiler, eosinofiler, basofiler och monocyter (som blir makrofager)</li>
+        <li>→ <b>lymfoid stamcell</b>: B-celler och T-celler</li>
+      </ol>
+      <p>Under embryoutvecklingen får signaler celler från olika cellager att utvecklas mot olika celltyper. Cellerna kan sedan flytta sig mot varandra, förena sig och linda sig om varandra så att ett organ bildas.</p>
+    </div>
+    <div>
+      <div class="key g"><span class="mono">Ögonen och "cyklopgenen" · faktaruta s. 64</span>
+        <div data-stepper="oga">
+          <div class="journey"></div>
+          <div class="stepcap" data-cap></div>
+          <div class="row"><button type="button" class="btn" data-next>Nästa steg</button><button type="button" class="btn ghost" data-reset>Börja om</button><span class="mono" data-count></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="kan" data-sec="form"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…förklara vad som avgör vilken blodcell en blodbildande stamcell blir?</li>
+    <li>…nämna de två grenarna av stamceller och några celler från varje?</li>
+    <li>…förklara vad Sonic Hedgehog gör och varför genen kallas cyklopgen?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="stam">
+  <div class="head"><h2>Vuxna stamceller</h2><span class="mono">kroppens reparatörer</span><span class="mono pg">s. 65</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>De flesta celler lever kortare än individen och måste ersättas. Därför finns <b>vuxna stamceller</b> på de flesta ställen i kroppen.</p>
+      <div class="def">En vuxen stamcell är en cell som dels kan dela sig många gånger, dels inte är färdigspecialiserad.</div>
+      <p>När en stamcell delar sig blir det oftast <b>en ny stamcell plus en cell som börjar specialisera sig</b>.</p>
+      <ul>
+        <li><b>Få celltyper:</b> stamcellerna underst i huden bildar bara hudepitelceller, så huden förnyas underifrån.</li>
+        <li><b>Många celltyper:</b> hjärnans stamceller bildar nervceller och gliaceller; blodbildande stamceller bildar tiotals sorters blodkroppar; <b>mesenkymala stamceller</b> i benmärgen bildar ben, brosk och bindväv.</li>
+      </ul>
+      <p>Forskarna vill veta om vuxna stamceller kan bli fler celltyper om de flyttas, dels för att förstå hur mycket som är inre program och hur mycket som är omgivningen, dels för att kunna laga skadade hjärtan efter en infarkt eller ersätta hjärnceller vid <b>Parkinsons sjukdom</b>.</p>
+    </div>
+    <div>
+      <div class="ppbox"><span class="mono">Från PowerPointen</span><p>Vuxna (somatiska) stamceller är oftast <b>multipotenta</b>: de kan bli flera celltyper inom en viss vävnad, men färre än embryonala stamceller.</p>
+      <div class="tscroll"><table class="cmp"><tr><th>Stamcell</th><th>Finns i</th><th>Bildar</th></tr><tr><td>Hematopoetisk</td><td>Benmärg</td><td>Röda och vita blodkroppar, blodplättar</td></tr><tr><td>Hudstamcell</td><td>Huden</td><td>Nya hudceller</td></tr><tr><td>Tarmstamcell</td><td>Tarmväggen</td><td>Tarmepitelceller</td></tr><tr><td>Neural</td><td>Hjärnan</td><td>Nervceller och gliaceller</td></tr></table></div>
+      <p>Används bland annat vid <b>benmärgstransplantation mot leukemi</b>.</p></div>
+    </div>
+  </div>
+  <div class="kan" data-sec="stam"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…definiera en vuxen stamcell?</li>
+    <li>…ge exempel på stamceller som bildar få respektive många celltyper?</li>
+    <li>…förklara varför forskare är så intresserade av vuxna stamceller?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="dod">
+  <div class="head"><h2>Cellens död</h2><span class="mono">apoptos och nekros</span><span class="mono pg">s. 66–67</span></div>
+  <div class="cols">
+    <div class="txt">
+      <p>Kroppens celler lever en begränsad tid: timmar, dagar, månader eller år. I en vuxen kropp dör uppskattningsvis <b>50–70 miljarder celler varje dag</b>. De flesta dör inte av skador, utan för att cellen själv känner att det är dags eller får en signal från en annan cell. Då startar ett självmordsprogram: <b>programmerad celldöd, apoptos</b>.</p>
+      <div data-stepper="apoptos">
+        <div class="journey"></div>
+        <div class="stepcap" data-cap></div>
+        <div class="row"><button type="button" class="btn" data-next>Nästa steg</button><button type="button" class="btn ghost" data-reset>Börja om</button><span class="mono" data-count></span></div>
+      </div>
+      <h3>Varför låter kroppen celler dö?</h3>
+      <ul>
+        <li>En cell som är <b>infekterad av virus</b> tvingas av <b>T-mördarceller</b> att begå apoptos.</li>
+        <li>Under fosterutvecklingen dör celler som är i vägen: <b>fingrar och tår</b> bildas genom att cellerna mellan dem tar livet av sig.</li>
+        <li>Varför de flesta andra celler dör efter kort tid är en obesvarad fråga.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="tscroll"><table class="cmp">
+        <tr><th></th><th>Apoptos</th><th>Nekros</th></tr>
+        <tr><td>Vad</td><td>Programmerad, kontrollerad celldöd</td><td>Okontrollerad celldöd</td></tr>
+        <tr><td>Orsak</td><td>Inre program eller signal; styrs av cellens gener</td><td>Yttre skada: blodpropp, gift (ormbett), bakterier, syrebrist</td></tr>
+        <tr><td>Vad händer</td><td>Krymper och delas i små bubblor som fagocyter äter upp</td><td>Sväller och spricker eller kletas ihop i klumpar; enzymer läcker ut</td></tr>
+        <tr><td>Inflammation</td><td><b>Nej</b> <span class="pp">PPT</span></td><td><b>Ja</b> <span class="pp">PPT</span></td></tr>
+      </table></div>
+      <div class="trick"><span class="mono">Minnesknep</span><p><b>Apoptos</b> = ett städat självmord, där cellen paketerar sig själv i påsar. <b>Nekros</b> = en olycka där allt rinner ut och skadar grannarna.</p></div>
+      <div class="key r"><span class="mono">När det går fel <span class="pp">PPT</span></span><p>För <b>lite</b> apoptos kan bidra till <b>cancer</b>, eftersom skadade celler överlever. För <b>mycket</b> apoptos kan bidra till sjukdomar där celler förloras, till exempel vissa nervsjukdomar.</p></div>
+    </div>
+  </div>
+  <div class="kan" data-sec="dod"><div class="kh"><b>Kan du…?</b><span class="mono"></span></div><ul>
+    <li>…förklara vad apoptos är och hur kaspaserna fungerar?</li>
+    <li>…ge två exempel på när apoptos är nyttigt?</li>
+    <li>…jämföra apoptos och nekros?</li>
+    <li>…förklara kopplingen mellan för lite apoptos och cancer?</li>
+  </ul></div>
+</section>
+
+<section class="ch" id="vem">
+  <div class="head"><h2>Vilken vävnad?</h2><span class="mono">binder ihop vävnadsavsnitten</span></div>
+  <div class="cols">
+    <div class="panel" data-sorter="vavnad"></div>
+    <div><h3 style="margin-top:0">Frågorna du ställer dig</h3><ol class="tree"><li>Rör den sig eller drar den ihop sig? <b>Muskel</b></li><li>Täcker den en yta eller utsöndrar den något? <b>Epitel</b></li><li>Tar den emot eller skickar den signaler? <b>Nerv</b></li><li>Är cellerna utspridda i mycket mellanrumssubstans? <b>Stödje</b></li></ol></div>
+  </div>
+</section>
+
+<section class="ch" id="vemk">
+  <div class="head"><h2>Vilken signal?</h2><span class="mono">kontakt, parakrin, synaptisk eller endokrin</span></div>
+  <div class="cols">
+    <div class="panel" data-sorter="komm"></div>
+    <div><h3 style="margin-top:0">Frågorna du ställer dig</h3><ol class="tree"><li>Rör cellerna varandra? <b>Kontaktberoende</b></li><li>Når signalen bara grannarna (eller cellen själv)? <b>Parakrin/autokrin</b></li><li>Går en elektrisk impuls längs ett utskott? <b>Synaptisk</b></li><li>Åker signalen med blodet? <b>Endokrin</b></li></ol></div>
+  </div>
+</section>
+
+<section class="ch" id="fusk">
+  <div class="head"><h2>Snabböversikt</h2><span class="mono">läs den kvällen före provet</span></div>
+  <div class="cheat" data-cheat></div>
+</section>
+
+<section class="ch" id="ord">
+  <div class="head"><h2>Ordlista</h2><span class="mono" data-glcount></span></div>
+  <input id="glSearch" class="gl-search" type="search" placeholder="Sök ett ord, t.ex. synaps eller epitel" aria-label="Sök i ordlistan">
+  <dl class="gl"></dl>
+</section>
+
+<section class="ch" id="kort">
+  <div class="head"><h2>Flashcards</h2><span class="mono">klicka på kortet för att vända det</span></div>
+  <div data-flashcards></div>
+</section>
+
+<section class="ch quiz" id="quiz">
+  <div class="head"><h2>Quiz</h2><span class="mono" data-quizsub></span></div>
+  <div data-quiz></div>
+</section>
+
+<footer>Biologi 2, kapitel 2 Från cell till individ, s. 46–50 och 55–67, PowerPointen "Kap 2 Från cell till individ" och frågebladet. Egna förenklade bilder.</footer>
+</main>
+</div>
+</body>
+</html>

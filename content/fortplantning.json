@@ -1,0 +1,1424 @@
+{
+ "glossary": [
+  [
+   "Sexuell reproduktion",
+   "150",
+   "Könlig fortplantning: en könscell från var förälder smälter samman. Ger genetisk mångfald."
+  ],
+  [
+   "Meios",
+   "150",
+   "Reduktionsdelning: två delningar som ger fyra genetiskt unika könsceller med halva kromosomtalet (23)."
+  ],
+  [
+   "Mitos",
+   "150",
+   "Vanlig celldelning: en delning som ger två identiska celler med 46 kromosomer."
+  ],
+  [
+   "Haploid",
+   "PPT",
+   "Har en enkel kromosomuppsättning, som könscellerna (23 hos människan)."
+  ],
+  [
+   "Diploid",
+   "158",
+   "Har en dubbel kromosomuppsättning, som zygoten och kroppens celler (46 hos människan)."
+  ],
+  [
+   "Gamet",
+   "PPT",
+   "Könscell: ägg eller spermie."
+  ],
+  [
+   "Gonad",
+   "PPT",
+   "Könskörtel: äggstockar och testiklar."
+  ],
+  [
+   "Puberteten",
+   "151",
+   "Tillväxtperiod på cirka sju år när man utvecklas från barn till vuxen och blir könsmogen."
+  ],
+  [
+   "Hypotalamus",
+   "151",
+   "Del av hjärnan som bildar chefshormonet GnRH."
+  ],
+  [
+   "GnRH",
+   "151",
+   "Gonadotropinstimulerande hormon från hypotalamus. Överordnat: styr frisättningen av FSH och LH."
+  ],
+  [
+   "Hypofysens framlob",
+   "151",
+   "Bildar FSH och LH på order av GnRH."
+  ],
+  [
+   "FSH",
+   "151",
+   "Follikelstimulerande hormon. Stimulerar folliklarnas utveckling och, hos män, Sertolicellerna."
+  ],
+  [
+   "LH",
+   "151",
+   "Luteiniserande hormon. En LH-topp utlöser ägglossningen; hos män stimulerar LH testosteronbildningen."
+  ],
+  [
+   "Estradiol",
+   "151",
+   "Kvinnligt könshormon av typen östrogen, bildas i folliklarna. Bygger upp livmoderslemhinnan."
+  ],
+  [
+   "Testosteron",
+   "151",
+   "Manligt könshormon som bildas i testiklarnas Leydigceller."
+  ],
+  [
+   "Primär oocyt",
+   "153",
+   "Omogen äggcell. Alla finns redan vid födseln; inga nya bildas."
+  ],
+  [
+   "Follikel",
+   "153",
+   "Äggblåsa: äggcellen med cellerna runt omkring. Bildar estradiol."
+  ],
+  [
+   "Ägglossning",
+   "153",
+   "När follikeln brister och äggcellen släpps ut. Utlöses av en LH-topp."
+  ],
+  [
+   "Gulkropp",
+   "153",
+   "Corpus luteum: den tomma follikeln efter ägglossningen. Bildar progesteron och estradiol."
+  ],
+  [
+   "Progesteron",
+   "153",
+   "Hormon från gulkroppen som får livmoderslemhinnan att fortsätta utvecklas och sitta kvar."
+  ],
+  [
+   "Positiv feedback",
+   "153",
+   "När ett hormon förstärker sin egen frisättning, t.ex. estradiol som ökar LH inför ägglossningen och oxytocin vid förlossningen."
+  ],
+  [
+   "Negativ feedback",
+   "153",
+   "När ett hormon bromsar sin egen frisättning, t.ex. progesteron och estradiol som minskar FSH och LH."
+  ],
+  [
+   "Menstruation",
+   "155",
+   "När livmoderslemhinnan stöts ut om ingen befruktning skett, ca 14 dagar efter ägglossningen."
+  ],
+  [
+   "Klimakteriet",
+   "153",
+   "Menopaus: när inga folliklar finns kvar och ägglossningarna upphör."
+  ],
+  [
+   "Sädeskanaler",
+   "155",
+   "Kanalerna i testiklarna där spermierna bildas."
+  ],
+  [
+   "Leydigceller",
+   "156",
+   "Celler i testikeln som bildar testosteron när LH binder till dem."
+  ],
+  [
+   "Sertoliceller",
+   "156",
+   "Celler i testikeln som sköter om och ger näring åt spermierna och bildar inhibin."
+  ],
+  [
+   "Inhibin",
+   "156",
+   "Hormon från Sertolicellerna som bromsar FSH och LH (negativ feedback)."
+  ],
+  [
+   "Kremasterreflexen",
+   "157",
+   "Reflex som drar upp testiklarna mot kroppen vid kyla."
+  ],
+  [
+   "Cilier",
+   "157",
+   "Flimmerhår i äggledaren som för ägget mot livmodern."
+  ],
+  [
+   "Zona pellucida",
+   "158",
+   "Geléaktigt hölje av polysackarider runt ägget som spermierna måste bryta igenom med enzymer."
+  ],
+  [
+   "Corona radiata",
+   "PPT",
+   "Yttersta lagret av follikelceller runt ägget som spermierna måste passera."
+  ],
+  [
+   "Zygot",
+   "158",
+   "Den diploida cell som bildas när ägg och spermie smälter samman. Början på ett nytt liv."
+  ],
+  [
+   "Triploid",
+   "158",
+   "Cell med tre av varje kromosom; skulle bildas om två spermier kom in i ägget."
+  ],
+  [
+   "Blastocyst",
+   "159",
+   "Ihålig cellboll av ett hundratal celler som bildas ca 5 dagar efter befruktningen."
+  ],
+  [
+   "Implantation",
+   "159",
+   "När blastocysten borrar sig in i livmoderslemhinnan, ca en vecka efter befruktningen. Kallas också nidation."
+  ],
+  [
+   "HCG",
+   "159",
+   "Human chorionic gonadotropin: hormon från embryot som får gulkroppen att fortsätta bilda progesteron."
+  ],
+  [
+   "Trofoblaster",
+   "160",
+   "Celler i blastocysten som bildar fingerlika utskott och är med och bygger placentan."
+  ],
+  [
+   "Placenta",
+   "160",
+   "Moderkakan: byggd av både mammans och fostrets celler. Här byts näring, gaser och avfall; blodet hålls åtskilt."
+  ],
+  [
+   "Navelsträng",
+   "160",
+   "Förbinder fostret med placentan och innehåller blodkärl."
+  ],
+  [
+   "Embryo",
+   "161",
+   "Det växande barnet de första ca 8 veckorna, innan organsystemen är bildade."
+  ],
+  [
+   "Foster",
+   "161",
+   "Det växande barnet från ca vecka 9, när de flesta organsystem är bildade."
+  ],
+  [
+   "Oxytocin",
+   "161",
+   "Hormon från hypofysens baklob som ger sammandragningar vid förlossningen och skapar band vid sex och amning."
+  ],
+  [
+   "Värkarbete",
+   "162",
+   "Öppningsskedet av förlossningen, när livmoderhalsen öppnar sig. Den jobbigaste delen."
+  ],
+  [
+   "Prostaglandiner",
+   "162",
+   "Ämnen som ger sammandragningar i livmodern och mjukar upp livmoderhalsen."
+  ],
+  [
+   "Ofrivillig barnlöshet",
+   "163",
+   "När ett par inte blir gravida fast de försöker."
+  ],
+  [
+   "IVF",
+   "163",
+   "Provrörsbefruktning: ägg tas ut, befruktas utanför kroppen och en blastocyst förs in i livmodern."
+  ],
+  [
+   "Insemination",
+   "163",
+   "När spermier förs in i kvinnans könsorgan vid ägglossningen."
+  ],
+  [
+   "Prolaktin",
+   "166",
+   "Hormon som bildas vid amning, ger mjölk och håller tillbaka ägglossningen."
+  ],
+  [
+   "Vasopressin",
+   "171",
+   "Signalämne (samma som ADH) som vid sex binder till belöningscentrum och skapar band mellan partner."
+  ],
+  [
+   "Belöningscentrum",
+   "171",
+   "Område i hjärnan som ger lyckokänslor när oxytocin och vasopressin binder dit."
+  ],
+  [
+   "Polyamori",
+   "172",
+   "Att öppet älska, och älska med, flera personer parallellt."
+  ],
+  [
+   "Bisexualitet",
+   "172",
+   "Att kunna attraheras av båda könen."
+  ],
+  [
+   "Evolutionär fitness",
+   "173",
+   "Hur väl en individ lyckas föra sina gener vidare."
+  ],
+  [
+   "Kryptiskt honligt val",
+   "PPT",
+   "Att ägget och kvinnans fortplantningsorgan påverkar vilken spermie som befruktar ägget."
+  ]
+ ],
+ "cards": [
+  [
+   "s. 150",
+   "Begrepp",
+   "Vad är könlig fortplantning?",
+   "Det krävs könsceller från båda könen som smälter samman."
+  ],
+  [
+   "s. 150",
+   "Siffror och exempel",
+   "Hur många kromosomer får barnet från var förälder?",
+   "23 från mamma och 23 från pappa."
+  ],
+  [
+   "s. 150",
+   "Förklara varför",
+   "Varför måste könsceller bildas med meios?",
+   "Annars skulle de ha 46 kromosomer och det befruktade ägget få 92."
+  ],
+  [
+   "s. 150",
+   "Begrepp",
+   "Var sker befruktningen?",
+   "I kvinnans äggledare."
+  ],
+  [
+   "s. 151",
+   "Begrepp",
+   "Vilket hormon sätter igång puberteten och var bildas det?",
+   "GnRH, i hypotalamus."
+  ],
+  [
+   "s. 151",
+   "Begrepp",
+   "Vilka två hormoner bildar hypofysen på order av GnRH?",
+   "FSH och LH."
+  ],
+  [
+   "s. 151",
+   "Siffror och exempel",
+   "Vilka könshormoner bildas i folliklarna och testiklarna?",
+   "Estradiol (ett östrogen) i folliklarna och testosteron i testiklarna."
+  ],
+  [
+   "s. 151",
+   "Förklara varför",
+   "Varför kan det vara en fördel att människan växer upp långsamt?",
+   "Hjärnan hinner mogna innan man blir förälder, så man tar bättre hand om barnet."
+  ],
+  [
+   "s. 152",
+   "Siffror och exempel",
+   "Hur mycket har åldern vid första mens sjunkit?",
+   "Nästan ett år per generation sedan mitten av 1800-talet."
+  ],
+  [
+   "s. 152",
+   "Förklara varför",
+   "Hur kan din mormors miljö påverka dig?",
+   "Din mammas äggceller bildades i mormors mage; miljön påverkar hur generna märks med metylgrupper."
+  ],
+  [
+   "s. 152",
+   "Begrepp",
+   "Vad är könlös fortplantning?",
+   "En individ skapar nytt liv genom delning eller avknoppning."
+  ],
+  [
+   "s. 153",
+   "Begrepp",
+   "Vad är primära oocyter?",
+   "Omogna äggceller som finns redan vid födseln. Inga nya bildas."
+  ],
+  [
+   "s. 153",
+   "Siffror och exempel",
+   "Hur många primärfolliklar finns vid födseln?",
+   "Några miljoner (2 till 7), och några hundra tusen vid puberteten."
+  ],
+  [
+   "s. 153",
+   "Begrepp",
+   "Vad utlöser ägglossningen?",
+   "En LH-topp som får follikeln att brista."
+  ],
+  [
+   "s. 153",
+   "Förklara varför",
+   "Ge ett exempel på positiv feedback i menstruationscykeln.",
+   "Estradiol från follikeln ökar frisättningen av LH, som ger ännu mer estradiol, tills LH-toppen ger ägglossning."
+  ],
+  [
+   "s. 153",
+   "Begrepp",
+   "Vad är gulkroppen och vad bildar den?",
+   "Den tomma follikeln efter ägglossningen. Den bildar progesteron och estradiol."
+  ],
+  [
+   "s. 153",
+   "Förklara varför",
+   "Ge ett exempel på negativ feedback i menstruationscykeln.",
+   "Progesteron och estradiol från gulkroppen bromsar FSH och LH så att inget nytt ägg mognar."
+  ],
+  [
+   "s. 155",
+   "Siffror och exempel",
+   "Hur lång tid går från ägglossning till mens?",
+   "Ca 14 dagar, nästan alltid lika länge."
+  ],
+  [
+   "s. 155",
+   "Förklara varför",
+   "Varför kommer mensen om ägget inte befruktas?",
+   "Gulkroppen tillbakabildas, progesteronet sjunker och slemhinnan stöts ut."
+  ],
+  [
+   "s. 155",
+   "Siffror och exempel",
+   "Hur många spermier bildas per dag?",
+   "Hundratals miljoner."
+  ],
+  [
+   "s. 155",
+   "Begrepp",
+   "Var bildas spermierna?",
+   "I testiklarnas sädeskanaler."
+  ],
+  [
+   "s. 156",
+   "Siffror och exempel",
+   "Hur lång tid tar det att bilda en spermie?",
+   "Ungefär 70 dagar."
+  ],
+  [
+   "s. 156",
+   "Begrepp",
+   "Vad gör Leydigcellerna?",
+   "Bildar testosteron när LH binder till dem."
+  ],
+  [
+   "s. 156",
+   "Begrepp",
+   "Vad gör Sertolicellerna?",
+   "Sköter om och ger näring åt spermierna, och bildar inhibin."
+  ],
+  [
+   "s. 156",
+   "Förklara varför",
+   "Varför finns det inga p-piller för män?",
+   "Spermieproduktionen måste stoppas hela tiden, testosteron måste tillsättas, det tar ca 70 dagar och kraven på biverkningsfrihet är höga."
+  ],
+  [
+   "s. 157",
+   "Förklara varför",
+   "Varför sitter testiklarna i pungen?",
+   "Spermieproduktionen kräver några grader lägre temperatur än kroppens."
+  ],
+  [
+   "s. 157",
+   "Siffror och exempel",
+   "Hur länge kan ägget respektive spermierna leva?",
+   "Ägget ca ett dygn, spermier upp till sju dygn."
+  ],
+  [
+   "s. 157",
+   "Förklara varför",
+   "Vilket är spermiernas första hinder och vad hjälper?",
+   "Det låga pH-värdet i vaginan; den basiska sädesvätskan neutraliserar."
+  ],
+  [
+   "s. 158",
+   "Begrepp",
+   "Vad är zona pellucida?",
+   "Det geléaktiga höljet runt ägget som spermierna bryter ner med enzymer."
+  ],
+  [
+   "s. 158",
+   "Förklara varför",
+   "Varför kommer bara en spermie in i ägget?",
+   "Enzymer gör zona pellucida ogenomtränglig; annars kunde en triploid cell bildas."
+  ],
+  [
+   "s. 158",
+   "Förklara varför",
+   "Varför kommer alla dina mitokondrier från din mamma?",
+   "Spermiens mitokondrier förstörs av ämnen i äggets cytoplasma."
+  ],
+  [
+   "s. 158",
+   "Siffror och exempel",
+   "Vad lever spermien på under sin färd?",
+   "Socker (fruktos) i sädesvätskan."
+  ],
+  [
+   "s. 159",
+   "Begrepp",
+   "Vad är en blastocyst?",
+   "En ihålig cellboll av ett hundratal celler, ca 5 dagar efter befruktningen."
+  ],
+  [
+   "s. 159",
+   "Siffror och exempel",
+   "När sker implantationen?",
+   "Ungefär en vecka efter befruktningen."
+  ],
+  [
+   "s. 159",
+   "Förklara varför",
+   "Vad gör HCG?",
+   "Får gulkroppen att fortsätta bilda progesteron och estradiol så att slemhinnan sitter kvar."
+  ],
+  [
+   "s. 160",
+   "Begrepp",
+   "Vad är placentan?",
+   "Moderkakan, byggd av både mammans och fostrets celler. Där byts näring, syre och avfall."
+  ],
+  [
+   "s. 160",
+   "Förklara varför",
+   "Blandas mammans och fostrets blod i placentan?",
+   "Nej, blodet är hela tiden åtskilt."
+  ],
+  [
+   "s. 161",
+   "Siffror och exempel",
+   "När kallas embryot för foster?",
+   "Efter ca 8 veckor, när de flesta organsystem är bildade."
+  ],
+  [
+   "s. 161",
+   "Siffror och exempel",
+   "Hur stort är ett barn vid födseln?",
+   "Ca 50 cm och 3 till 4 kg."
+  ],
+  [
+   "s. 161",
+   "Förklara varför",
+   "Förklara oxytocinets positiva feedback vid förlossningen.",
+   "Oxytocin ger sammandragningar, som signalerar till hypotalamus, som frisätter mer oxytocin, så att värkarna blir starkare och starkare."
+  ],
+  [
+   "s. 162",
+   "Begrepp",
+   "Vad är värkarbete?",
+   "Öppningsskedet då livmoderhalsen öppnas; den jobbigaste delen."
+  ],
+  [
+   "s. 163",
+   "Siffror och exempel",
+   "Hur fördelar sig orsakerna till ofrivillig barnlöshet?",
+   "En tredjedel hos mannen, en tredjedel hos kvinnan, en tredjedel hos båda eller okänt."
+  ],
+  [
+   "s. 163",
+   "Begrepp",
+   "Vad är IVF?",
+   "Provrörsbefruktning: ägg befruktas utanför kroppen och en blastocyst förs in i livmodern."
+  ],
+  [
+   "s. 166",
+   "Förklara varför",
+   "Varför är säkra perioder osäkra?",
+   "Spermier lever flera dagar och cykeln är ofta oregelbunden, så det är lätt att räkna fel."
+  ],
+  [
+   "s. 166",
+   "Förklara varför",
+   "Hur skyddar amning mot graviditet?",
+   "Prolaktin håller tillbaka ägglossningen; men man märker inte när effekten tar slut."
+  ],
+  [
+   "s. 167",
+   "Förklara varför",
+   "Varför beskrivs preventivmedlen som en revolution?",
+   "De gav människor, särskilt kvinnor, frihet att leva ut kärlek och sexualitet utan att riskera graviditet."
+  ],
+  [
+   "s. 169",
+   "Begrepp",
+   "Vilka två egenheter har människans sexliv?",
+   "Gömd ägglossning och kvinnans orgasm."
+  ],
+  [
+   "s. 170",
+   "Förklara varför",
+   "Varför tror forskare att människor har sex för njutning?",
+   "Det håller ihop paret, och människobarn behöver tas om hand länge."
+  ],
+  [
+   "s. 170",
+   "Siffror och exempel",
+   "Hur länge varar förälskelsens signalämnen?",
+   "Ungefär ett halvår till ett år."
+  ],
+  [
+   "s. 171",
+   "Begrepp",
+   "Vilka signalämnen bildas vid sexuell njutning och svetsar ihop par?",
+   "Oxytocin och vasopressin (ADH)."
+  ],
+  [
+   "s. 172",
+   "Begrepp",
+   "Vad är polyamori?",
+   "Att öppet älska flera personer parallellt."
+  ],
+  [
+   "s. 173",
+   "Förklara varför",
+   "Varför kan genvarianter kopplade till homosexualitet finnas kvar?",
+   "Många gener påverkar varje egenskap och generna kan samtidigt öka fitness på andra sätt."
+  ],
+  [
+   "s. 173",
+   "Siffror och exempel",
+   "Hos hur många djurarter finns homosexuellt beteende?",
+   "Över 500."
+  ],
+  [
+   "s. 175",
+   "Siffror och exempel",
+   "Vad visade sorkförsöket?",
+   "Präriesorkens gen för vasopressinreceptorn gjorde en åkersork trogen."
+  ],
+  [
+   "s. 175",
+   "Förklara varför",
+   "Vad är svagheten med teorin om olika investering?",
+   "Honor hos många parbildande arter är ungefär lika otrogna som hanarna."
+  ],
+  [
+   "s. 176",
+   "Förklara varför",
+   "Varför kan anabola steroider ge problem att få barn?",
+   "Syntetiskt testosteron bromsar GnRH, FSH och LH med negativ feedback, så spermieproduktionen minskar."
+  ],
+  [
+   "s. 176",
+   "Förklara varför",
+   "Vad betyder \"Double Dutch\"?",
+   "P-piller mot graviditet plus kondom mot könssjukdomar."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Jämför meios och mitos i antal delningar och resultat.",
+   "Meios: två delningar, fyra unika celler med 23 kromosomer. Mitos: en delning, två identiska celler med 46."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är en gonad?",
+   "En könskörtel: äggstock eller testikel."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Nämn menstruationscykelns fyra faser.",
+   "Menstruationsfasen, follikelfasen, ägglossningen och lutealfasen (gulkroppsfasen)."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Hur länge kan ägget befruktas efter ägglossningen?",
+   "Ca 12 till 24 timmar."
+  ],
+  [
+   "PPT",
+   "Förklara varför",
+   "Hur kan tvåäggstvillingar uppstå?",
+   "Ägglossning från båda äggstockarna samtidigt och båda äggen befruktas."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är corona radiata?",
+   "Yttersta lagret av follikelceller runt ägget som spermierna måste passera."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Hur många spermier finns i en utlösning och hur många når ägget?",
+   "200 till 300 miljoner; några hundra når fram."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är kortikala reaktionen?",
+   "När zona pellucida förändras och blir ogenomtränglig efter att första spermien nått in."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad menas med kryptiskt honligt val?",
+   "Ägget och omgivande celler påverkar vilken spermie som lyckas."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Vilka är graviditetens tre perioder?",
+   "Celldelningsperioden v 1–2, embryonalperioden v 3–8, fosterperioden v 9–40."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "När börjar hjärtat slå?",
+   "Omkring dag 22."
+  ],
+  [
+   "PPT",
+   "Förklara varför",
+   "Varför är embryonalperioden mest känslig?",
+   "Organen bildas då; alkohol, droger, läkemedel, infektioner och strålning kan ge fosterskador."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Nämn förlossningens tre skeden.",
+   "Öppningsskedet, utdrivningsskedet och efterbördsskedet."
+  ]
+ ],
+ "secondSourceFrom": 57,
+ "secondSourceName": "PowerPoint",
+ "quiz": {
+  "levels": [
+   {
+    "id": "1",
+    "name": "Nivå 1",
+    "sub": "Faktafrågor",
+    "qs": [
+     [
+      "Hur många kromosomer har en mänsklig könscell?",
+      [
+       "46",
+       "23",
+       "92",
+       "12"
+      ],
+      1,
+      "Meios halverar 46 till 23."
+     ],
+     [
+      "Var sker befruktningen?",
+      [
+       "I livmodern",
+       "I äggstocken",
+       "I äggledaren",
+       "I slidan"
+      ],
+      2,
+      "Boken s. 157: det är i äggledaren som befruktningen sker."
+     ],
+     [
+      "Vilket hormon kallas chefshormonet och bildas i hypotalamus?",
+      [
+       "FSH",
+       "LH",
+       "GnRH",
+       "HCG"
+      ],
+      2,
+      "GnRH styr FSH och LH."
+     ],
+     [
+      "Vad utlöser ägglossningen?",
+      [
+       "En LH-topp",
+       "Att progesteronet stiger",
+       "Att HCG bildas",
+       "Att östrogenet försvinner"
+      ],
+      0,
+      "Follikeln brister när LH når en viss nivå."
+     ],
+     [
+      "Vad bildar gulkroppen?",
+      [
+       "FSH och LH",
+       "Progesteron och estradiol",
+       "Oxytocin",
+       "Testosteron"
+      ],
+      1,
+      "Gulkroppen bildar progesteron och estradiol."
+     ],
+     [
+      "Vilka celler bildar testosteron?",
+      [
+       "Sertoliceller",
+       "Leydigceller",
+       "Trofoblaster",
+       "Oocyter"
+      ],
+      1,
+      "LH binder till Leydigcellerna som bildar testosteron."
+     ],
+     [
+      "Hur lång tid tar det att bilda en spermie?",
+      [
+       "7 dagar",
+       "14 dagar",
+       "Ca 70 dagar",
+       "Ett år"
+      ],
+      2,
+      "Ungefär 70 dagar."
+     ],
+     [
+      "Vilket hormon bildar embryot för att mensen ska utebli?",
+      [
+       "HCG",
+       "FSH",
+       "Prolaktin",
+       "Inhibin"
+      ],
+      0,
+      "HCG håller igång gulkroppen."
+     ],
+     [
+      "Varifrån frisätts oxytocin vid förlossningen?",
+      [
+       "Hypofysens framlob",
+       "Hypofysens baklob",
+       "Äggstockarna",
+       "Placentan"
+      ],
+      1,
+      "Oxytocin kommer från hypofysens baklob."
+     ],
+     [
+      "Vad kallas den ihåliga cellbollen som når livmodern?",
+      [
+       "Zygot",
+       "Blastocyst",
+       "Foster",
+       "Follikel"
+      ],
+      1,
+      "Blastocysten bildas efter ca 5 dagar."
+     ],
+     [
+      "Ungefär när kallas embryot för foster?",
+      [
+       "Efter 2 veckor",
+       "Efter ca 8 veckor",
+       "Efter 20 veckor",
+       "Vid födseln"
+      ],
+      1,
+      "Efter ca 8 veckor är de flesta organsystem bildade."
+     ],
+     [
+      "Vilka signalämnen svetsar ihop ett par vid sex?",
+      [
+       "Adrenalin och kortisol",
+       "Oxytocin och vasopressin",
+       "FSH och LH",
+       "Insulin och glukagon"
+      ],
+      1,
+      "Boken s. 171."
+     ]
+    ]
+   },
+   {
+    "id": "2",
+    "name": "Nivå 2",
+    "sub": "Förståelse",
+    "qs": [
+     [
+      "En kvinna har en 35-dagarscykel. Ungefär vilken dag har hon troligen ägglossning?",
+      [
+       "Dag 7",
+       "Dag 14",
+       "Dag 21",
+       "Dag 35"
+      ],
+      2,
+      "Tiden från ägglossning till mens är ca 14 dagar, så 35 − 14 = dag 21."
+     ],
+     [
+      "Varför börjar inget nytt ägg mogna under gulkroppsfasen?",
+      [
+       "Det finns inga folliklar kvar",
+       "Progesteron och estradiol bromsar FSH och LH",
+       "HCG stoppar hypofysen",
+       "LH-toppen förstör folliklarna"
+      ],
+      1,
+      "Negativ feedback."
+     ],
+     [
+      "Vad är ett exempel på positiv feedback?",
+      [
+       "Inhibin bromsar FSH",
+       "Oxytocin ger värkar som ger mer oxytocin",
+       "Progesteron bromsar LH",
+       "Testosteron bromsar GnRH"
+      ],
+      1,
+      "Effekten förstärker orsaken."
+     ],
+     [
+      "Ett par har samlag tre dagar före ägglossningen. Kan kvinnan bli gravid?",
+      [
+       "Nej, ägget finns inte än",
+       "Ja, spermier kan leva upp till sju dygn",
+       "Nej, ägget lever bara en timme",
+       "Bara om det är tvillingar"
+      ],
+      1,
+      "Spermierna kan \"lurpassa\" på ägget."
+     ],
+     [
+      "Vad skulle hända om två spermier kom in i samma ägg?",
+      [
+       "Enäggstvillingar",
+       "En triploid cell med tre av varje kromosom",
+       "En haploid cell",
+       "Ingenting"
+      ],
+      1,
+      "Därför stängs zona pellucida direkt."
+     ],
+     [
+      "Varför slutar mensen komma under en graviditet?",
+      [
+       "Äggstockarna försvinner",
+       "HCG håller gulkroppen igång så progesteronet stannar högt",
+       "FSH ökar kraftigt",
+       "Livmodern växer igen"
+      ],
+      1,
+      "Progesteronet håller kvar slemhinnan."
+     ],
+     [
+      "En man tar syntetiskt testosteron. Varför kan han få svårare att få barn?",
+      [
+       "Testosteron dödar spermier direkt",
+       "Negativ feedback bromsar GnRH, FSH och LH så spermieproduktionen minskar",
+       "Testosteron blockerar sädesledaren",
+       "Det ökar temperaturen i pungen"
+      ],
+      1,
+      "Bokens fråga s. 176."
+     ],
+     [
+      "Varför har en 40-årig kvinna färre ägg än en 15-åring?",
+      [
+       "Ägg bildas bara i puberteten",
+       "Inga nya ägg bildas och folliklar tillbakabildas hela tiden",
+       "P-piller förstör ägg",
+       "Ägg delas med mitos"
+      ],
+      1,
+      "Alla oocyter finns redan vid födseln."
+     ],
+     [
+      "Vad är den troliga evolutionära förklaringen till gömd ägglossning?",
+      [
+       "Att undvika rovdjur",
+       "Sex blir vanligt även utan befruktning, vilket håller ihop föräldrarna",
+       "Att spara energi",
+       "Att få fler barn"
+      ],
+      1,
+      "Boken s. 170."
+     ],
+     [
+      "Varför kan en gen som ökar sannolikheten för homosexualitet finnas kvar?",
+      [
+       "Den muterar hela tiden",
+       "Gener påverkar flera egenskaper och kan öka fitness på andra sätt",
+       "Den finns bara hos djur",
+       "Den ärvs bara från mamman"
+      ],
+      1,
+      "Boken s. 173."
+     ]
+    ]
+   },
+   {
+    "id": "3",
+    "name": "Nivå 3",
+    "sub": "Öppna provfrågor",
+    "open": true,
+    "qs": [
+     [
+      "Beskriv menstruationscykeln med hormonerna och förklara positiv och negativ feedback.",
+      "GnRH från hypotalamus får hypofysen att bilda FSH och LH. FSH får folliklar att växa, och follikeln bildar estradiol som bygger upp slemhinnan. Hög estradiol ökar LH-frisättningen (positiv feedback) tills en LH-topp ger ägglossning ca dag 14. Tomma follikeln blir gulkroppen som bildar progesteron och estradiol; de bromsar FSH och LH (negativ feedback) och håller slemhinnan kvar. Utan befruktning tillbakabildas gulkroppen efter 14 dagar, progesteronet sjunker, slemhinnan stöts ut (mens) och bromsen släpper.",
+      [
+       [
+        "GnRH/FSH/LH",
+        [
+         "gnrh",
+         "fsh"
+        ]
+       ],
+       [
+        "estradiol",
+        [
+         "estradiol",
+         "östrogen"
+        ]
+       ],
+       [
+        "LH-topp ägglossning",
+        [
+         "lh-topp",
+         "ägglossning"
+        ]
+       ],
+       [
+        "gulkropp progesteron",
+        [
+         "gulkropp",
+         "progesteron"
+        ]
+       ],
+       [
+        "positiv feedback",
+        [
+         "positiv"
+        ]
+       ],
+       [
+        "negativ feedback",
+        [
+         "negativ"
+        ]
+       ],
+       [
+        "mens",
+        [
+         "mens",
+         "stöts ut"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara vad som händer från att spermierna kommer in i kvinnan till att en zygot bildats.",
+      "Spermierna möter först det låga pH-värdet i vaginan; den basiska sädesvätskan neutraliserar. Många fastnar i slemhinnans veck. De som klarar sig tar sig upp i äggledaren, där befruktningen sker. De passerar follikelcellerna (corona radiata) och bryter tillsammans ner zona pellucida med enzymer. Den första spermien som når äggets membran smälter samman med det och kärnorna förenas. Enzymer gör sedan zona pellucida ogenomtränglig så att ingen mer spermie kommer in (annars triploid). Den diploida cellen kallas zygot.",
+      [
+       [
+        "pH",
+        [
+         "ph",
+         "sur"
+        ]
+       ],
+       [
+        "äggledaren",
+        [
+         "äggledare"
+        ]
+       ],
+       [
+        "zona pellucida",
+        [
+         "zona"
+        ]
+       ],
+       [
+        "enzymer",
+        [
+         "enzym"
+        ]
+       ],
+       [
+        "en spermie/stängs",
+        [
+         "ogenomtränglig",
+         "stäng",
+         "triploid"
+        ]
+       ],
+       [
+        "zygot",
+        [
+         "zygot"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara hur graviditeten upprätthålls och hur fostret får näring.",
+      "Zygoten delar sig och blir efter ca 5 dagar en blastocyst som efter en vecka borrar sig in i slemhinnan (implantation). Embryot bildar HCG, som via blodet får gulkroppen att fortsätta bilda progesteron och estradiol, så slemhinnan sitter kvar och mensen uteblir. Trofoblaster bildar utskott som blir placentan, byggd av både mammans och fostrets celler. Via navelsträngen och placentan tar fostret upp näring och syre och lämnar koldioxid och avfall, men blodet blandas aldrig.",
+      [
+       [
+        "blastocyst/implantation",
+        [
+         "blastocyst",
+         "implant"
+        ]
+       ],
+       [
+        "HCG",
+        [
+         "hcg"
+        ]
+       ],
+       [
+        "gulkropp/progesteron",
+        [
+         "gulkropp",
+         "progesteron"
+        ]
+       ],
+       [
+        "placenta",
+        [
+         "placenta",
+         "moderkaka"
+        ]
+       ],
+       [
+        "åtskilt blod",
+        [
+         "åtskil",
+         "blandas inte",
+         "blandas aldrig"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara varför en kompis som tar anabola steroider (syntetiskt testosteron) kan få problem att få barn.",
+      "Testosteron ingår i en negativ feedback. Mycket testosteron i blodet gör att hypotalamus bildar mindre GnRH och hypofysen mindre FSH och LH. Utan FSH stimuleras inte Sertolicellerna som sköter spermieproduktionen, och utan LH bildar Leydigcellerna inget eget testosteron i testiklarna. Spermieproduktionen minskar eller upphör, och det kan ta lång tid att komma igång eftersom en spermie tar ca 70 dagar att bilda.",
+      [
+       [
+        "negativ feedback",
+        [
+         "negativ",
+         "feedback"
+        ]
+       ],
+       [
+        "GnRH/FSH/LH minskar",
+        [
+         "gnrh",
+         "fsh",
+         "lh"
+        ]
+       ],
+       [
+        "Sertoli",
+        [
+         "sertoli"
+        ]
+       ],
+       [
+        "spermieproduktion",
+        [
+         "spermie"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Varför blir vi förälskade, ur ett biologiskt perspektiv?",
+      "Förälskelsen styrs av signalämnen: stresshormoner ger pirr, ömsesidiga känslor ger lyckokänslor och en minskning av andra ämnen ger en känsla av beroende. Det varar ca ett halvår till ett år. Det är ett ändamålsenligt bedrägeri: man vågar skaffa barn med någon man känt kort tid. Människobarn behöver lång omvårdnad, och gömd ägglossning, kvinnans orgasm och oxytocin och vasopressin vid sex håller ihop paret. Förfäder som kunde bli galna av förälskelse förde sina gener vidare.",
+      [
+       [
+        "signalämnen",
+        [
+         "signalämne",
+         "hormon"
+        ]
+       ],
+       [
+        "övergående",
+        [
+         "halvår",
+         "ett år",
+         "övergående"
+        ]
+       ],
+       [
+        "bedrägeri",
+        [
+         "bedrägeri",
+         "lura"
+        ]
+       ],
+       [
+        "barnet behöver omvårdnad",
+        [
+         "barn",
+         "omvårdnad",
+         "ta hand"
+        ]
+       ],
+       [
+        "oxytocin/vasopressin",
+        [
+         "oxytocin",
+         "vasopressin"
+        ]
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sorters": {
+  "hormon": {
+   "label": "Påstående",
+   "groups": [
+    "GnRH",
+    "FSH",
+    "LH",
+    "Estradiol",
+    "Progesteron",
+    "HCG",
+    "Oxytocin"
+   ],
+   "rows": [
+    [
+     "Chefshormonet från hypotalamus.",
+     0,
+     "GnRH styr FSH och LH."
+    ],
+    [
+     "Får folliklarna i äggstocken att växa.",
+     1,
+     "Follikelstimulerande hormon."
+    ],
+    [
+     "En topp av detta hormon utlöser ägglossningen.",
+     2,
+     "LH-toppen."
+    ],
+    [
+     "Bildas av den växande follikeln och bygger upp slemhinnan.",
+     3,
+     "Estradiol, ett östrogen."
+    ],
+    [
+     "Gulkroppens viktigaste hormon som håller kvar slemhinnan.",
+     4,
+     "Progesteron."
+    ],
+    [
+     "Bildas av embryot så att gulkroppen fortsätter arbeta.",
+     5,
+     "HCG."
+    ],
+    [
+     "Ger allt starkare värkar genom positiv feedback.",
+     6,
+     "Oxytocin från hypofysens baklob."
+    ],
+    [
+     "Binder till Leydigcellerna så att de bildar testosteron.",
+     2,
+     "LH."
+    ],
+    [
+     "Stimulerar Sertolicellerna hos mannen.",
+     1,
+     "FSH."
+    ],
+    [
+     "Ökar frisättningen av LH inför ägglossningen (positiv feedback).",
+     3,
+     "Estradiol."
+    ],
+    [
+     "Bildas vid sex och skapar band till partnern.",
+     6,
+     "Oxytocin (tillsammans med vasopressin)."
+    ],
+    [
+     "Det graviditetstest letar efter i urinen.",
+     5,
+     "HCG bildas av embryot."
+    ]
+   ]
+  }
+ },
+ "cheat": [
+  [
+   "Meios",
+   "2 delningar · 4 unika celler · 46 → 23 · könsceller"
+  ],
+  [
+   "Mitos",
+   "1 delning · 2 identiska celler · behåller 46"
+  ],
+  [
+   "Pubertet",
+   "hypotalamus GnRH → hypofys FSH + LH → gonader → estradiol / testosteron"
+  ],
+  [
+   "Äggen",
+   "alla finns vid födseln · inga nya · minskar till klimakteriet"
+  ],
+  [
+   "Cykeln",
+   "mens 1–5 · follikelfas 6–13 · ägglossning ~14 · gulkroppsfas 15–28"
+  ],
+  [
+   "Positiv feedback",
+   "estradiol → mer LH → LH-topp → ägglossning · oxytocin vid förlossning"
+  ],
+  [
+   "Negativ feedback",
+   "progesteron + estradiol bromsar FSH och LH · inhibin hos män"
+  ],
+  [
+   "Mannen",
+   "sädeskanaler · ~70 dagar · Leydig = testosteron · Sertoli = näring + inhibin"
+  ],
+  [
+   "Befruktning",
+   "i äggledaren · ägg 1 dygn · spermier 7 dygn · zona pellucida · zygot"
+  ],
+  [
+   "Graviditet",
+   "blastocyst dag 5 · implantation 1 vecka · HCG → gulkropp → progesteron"
+  ],
+  [
+   "Placenta",
+   "båda parters celler · näring, syre, avfall · blodet åtskilt"
+  ],
+  [
+   "Perioder",
+   "celldelning v 1–2 · embryo v 3–8 · foster v 9–40"
+  ],
+  [
+   "Förlossning",
+   "progesteron faller · oxytocin (baklob) · öppning, utdrivning, efterbörd"
+  ],
+  [
+   "Barnlöshet",
+   "1/3 man · 1/3 kvinna · 1/3 båda/okänt · insemination, hormoner, IVF"
+  ],
+  [
+   "Förälskelse",
+   "signalämnen ½–1 år · oxytocin + vasopressin svetsar ihop"
+  ],
+  [
+   "Sexualitet",
+   "glidande skala hetero–bi–homo · 500+ djurarter · många gener"
+  ]
+ ],
+ "explorers": {
+  "cykel": {
+   "tag": "Menstruationscykeln",
+   "first": "follikel",
+   "items": {
+    "mens": [
+     "Menstruationsfasen (dag 1–5)",
+     "Slemhinnan stöts ut eftersom ingen graviditet uppstått. Halterna av östrogen och progesteron är <b>låga</b>, så bromsen på hypotalamus och hypofysen släpper och FSH börjar stiga igen."
+    ],
+    "follikel": [
+     "Follikelfasen (dag 6–13)",
+     "<b>FSH</b> får flera folliklar att växa; oftast blir en dominant. Follikeln bildar allt mer <b>estradiol</b>, som bygger upp slemhinnan och ökar LH-frisättningen: <b>positiv feedback</b>."
+    ],
+    "agglossning": [
+     "Ägglossning (ca dag 14)",
+     "Den höga estradiolhalten ger en kraftig <b>LH-topp</b>. Follikeln brister och ägget släpps ut och fångas av äggledaren. Ägget kan befruktas i ca 12–24 timmar."
+    ],
+    "luteal": [
+     "Gulkroppsfasen (dag 15–28)",
+     "Den tomma follikeln blir <b>gulkroppen</b> som bildar <b>progesteron</b> (och estradiol): slemhinnan blir tjock och näringsrik, och FSH och LH bromsas (<b>negativ feedback</b>). Befruktning: embryot bildar HCG och gulkroppen fortsätter. Ingen befruktning: gulkroppen bryts ner efter 14 dagar och mensen kommer."
+    ]
+   }
+  }
+ },
+ "steppers": {
+  "pubertet": [
+   [
+    "Hypotalamus",
+    "Binjurarna \"vaknar\" och hypotalamus i hjärnan börjar bilda mer <b>GnRH</b>, chefshormonet."
+   ],
+   [
+    "Hypofysen",
+    "GnRH får <b>hypofysens framlob</b> att bilda <b>FSH</b> och <b>LH</b>."
+   ],
+   [
+    "Gonaderna",
+    "FSH och LH får äggstockar och testiklar att mogna: ägg börjar mogna och släppas, spermieproduktionen kommer igång."
+   ],
+   [
+    "Könshormonerna",
+    "Folliklarna bildar <b>estradiol</b> och testiklarna <b>testosteron</b>, som ger kroppens pubertetsförändringar."
+   ]
+  ],
+  "befrukt": [
+   [
+    "Lågt pH",
+    "Vaginans sura miljö är ett försvar mot bakterier. Många spermier dör, men den <b>basiska sädesvätskan</b> neutraliserar."
+   ],
+   [
+    "Slemhinnans veck",
+    "Många spermier fastnar i slemhinnans gropar och vindlingar. De som klarar sig når äggledarna."
+   ],
+   [
+    "Follikelcellerna",
+    "Runt ägget sitter follikelceller, <b>corona radiata</b>, som spermierna måste passera."
+   ],
+   [
+    "Zona pellucida",
+    "Spermierna bryter tillsammans ner ägget geléaktiga hölje av polysackarider med <b>enzymer</b>: de samarbetar."
+   ],
+   [
+    "Sammansmältning",
+    "Den första spermien som når äggets cellmembran smälter samman med det, och de två cellkärnorna blir en."
+   ],
+   [
+    "Stängt!",
+    "Inom sekunder släpper ägget ut enzymer som gör zona pellucida ogenomtränglig. Annars kunde en triploid cell bildas. Resultatet är en diploid <b>zygot</b>."
+   ]
+  ],
+  "resa": [
+   [
+    "Ägglossning",
+    "Ägget fångas upp av äggledartratten. I äggstocken blir den tomma follikeln en gulkropp."
+   ],
+   [
+    "Befruktning",
+    "Ägget befruktas av en spermie i äggledaren och blir en zygot, ca 0,14 mm."
+   ],
+   [
+    "Första delningen",
+    "Ca 24 timmar efter befruktningen delar sig zygoten med mitos, sedan allt snabbare."
+   ],
+   [
+    "Blastocyst",
+    "Efter ca 5 dagar har det bildats en ihålig cellboll av ett hundratal celler som når livmodern."
+   ],
+   [
+    "Landar",
+    "Blastocysten landar i den tjocka livmoderslemhinnan som byggts upp under cykeln."
+   ],
+   [
+    "Implantation",
+    "Efter ungefär en vecka borrar den sig in. Trofoblasterna bildar fingerlika utskott som blir en del av placentan."
+   ]
+  ]
+ }
+}

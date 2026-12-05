@@ -1,0 +1,2343 @@
+{
+ "glossary": [
+  [
+   "Differentiering",
+   "46",
+   "När cellerna utvecklas till olika celltyper med olika funktioner. Kallas också cellspecialisering."
+  ],
+  [
+   "Receptor",
+   "47",
+   "Protein i cellmembranet som tar emot en signalmolekyl. Bara celler med rätt receptor reagerar på en viss signal."
+  ],
+  [
+   "Extracellulär matrix",
+   "47",
+   "Nätverket av molekyler utanför cellerna. Kan binda signalämnen och styra hur långt de sprids."
+  ],
+  [
+   "Glykokalyx",
+   "47",
+   "Sockerhölje på cellens utsida som hjälper celler att binda till varandra och reagera på vissa signaler."
+  ],
+  [
+   "Biofilm",
+   "47",
+   "Hinna av bakterier som samlats med hjälp av kemiska signaler, t.ex. beläggningen på tänderna på morgonen."
+  ],
+  [
+   "Kemisk signal",
+   "47",
+   "En signalmolekyl som en cell skickar ut. Det vanligaste sättet för celler att kommunicera."
+  ],
+  [
+   "Apoptos",
+   "48, 66",
+   "Programmerad celldöd: cellen startar ett självmordsprogram och delas upp i små bubblor som äts upp. Ger ingen inflammation."
+  ],
+  [
+   "Kontaktberoende kommunikation",
+   "48",
+   "Molekyler på cellernas ytor fäster i varandra, så cellerna måste ha direkt kontakt."
+  ],
+  [
+   "Parakrin kommunikation",
+   "49",
+   "Signalering på korta avstånd: bara närliggande celler påverkas. Cellerna \"viskar\" till varandra."
+  ],
+  [
+   "Lokala hormoner",
+   "49",
+   "Signalämnen som bara verkar över korta avstånd, vid parakrin kommunikation."
+  ],
+  [
+   "Autokrin signalering",
+   "49",
+   "Cellen skickar ut signalmolekyler som påverkar den själv. Används av vissa cancerceller för att stimulera sin egen tillväxt."
+  ],
+  [
+   "Synaptisk kommunikation",
+   "49",
+   "Långväga kommunikation via nervceller: elektrisk impuls längs utskottet, sedan kemisk signal över synapsen."
+  ],
+  [
+   "Synaps",
+   "49",
+   "Kontaktstället mellan en nervcell och en annan cell (nerv-, muskel- eller körtelcell), där signalämnen förs över."
+  ],
+  [
+   "Neurotransmittor",
+   "49",
+   "Kemisk signalmolekyl som nervcellen släpper ut i synapsen och som binder till receptorer på målcellen."
+  ],
+  [
+   "Endokrin kommunikation",
+   "50",
+   "Långväga kommunikation med hormoner som transporteras med blodet."
+  ],
+  [
+   "Endokrin cell",
+   "50",
+   "Specialiserad cell som tillverkar och utsöndrar hormoner till blodet."
+  ],
+  [
+   "Hormon",
+   "50",
+   "Kemisk signalsubstans som bildas på ett ställe i kroppen, transporteras med blodet och påverkar celler med rätt receptor i andra delar av kroppen."
+  ],
+  [
+   "Eten",
+   "50",
+   "Växthormon i gasform som bildas när frukt mognar och får annan frukt att mogna snabbare."
+  ],
+  [
+   "Vävnad",
+   "55",
+   "En grupp celler av samma typ som sitter ihop och har samma funktion."
+  ],
+  [
+   "Organ",
+   "55",
+   "Bildas av flera olika vävnader som samarbetar för en bestämd uppgift, t.ex. hjärtat."
+  ],
+  [
+   "Organsystem",
+   "PPT",
+   "Flera organ som samarbetar, t.ex. cirkulationssystemet eller matspjälkningssystemet."
+  ],
+  [
+   "Aktin och myosin",
+   "55",
+   "De två proteinerna som bygger upp muskelfibrerna. Myosinhuvudena drar i aktintrådarna så att muskeln drar ihop sig."
+  ],
+  [
+   "Tvärstrimmig muskelvävnad",
+   "56",
+   "Muskelvävnaden i skelettmusklerna. Styrs med viljan och ser randig ut i mikroskop."
+  ],
+  [
+   "Glatt muskelvävnad",
+   "56",
+   "Muskelvävnad i t.ex. tarmar och blodkärl. Styrs av omedvetna (autonoma) nervimpulser."
+  ],
+  [
+   "Hjärtmuskelvävnad",
+   "56",
+   "Mellanform mellan tvärstrimmig och glatt muskelvävnad. Finns bara i hjärtat och styrs omedvetet."
+  ],
+  [
+   "Sarkomer",
+   "PPT",
+   "Den minsta upprepade enheten av aktin och myosin i en muskelfibrill. Sarkomererna ger det tvärstrimmiga mönstret."
+  ],
+  [
+   "Sena",
+   "PPT",
+   "Bindväv som fäster skelettmuskeln vid skelettet."
+  ],
+  [
+   "Cellkropp",
+   "56",
+   "Den del av nervcellen som innehåller cellkärnan, mitokondrierna och andra organeller."
+  ],
+  [
+   "Dendrit",
+   "56",
+   "Kort utskott på nervcellen som tar emot signaler och leder dem mot cellkroppen."
+  ],
+  [
+   "Axon",
+   "56",
+   "Långt utskott på nervcellen som leder signalen bort från cellkroppen, vidare till andra celler."
+  ],
+  [
+   "Myelinskida",
+   "57",
+   "Isolerande lager runt axonet som gör att signalen går snabbare. Bildas av oligodendrocyter (och Schwannceller)."
+  ],
+  [
+   "Gliaceller",
+   "57",
+   "Stödjeceller i nervvävnaden. De hjälper nervcellerna men leder inte nervimpulser."
+  ],
+  [
+   "Oligodendrocyt",
+   "57",
+   "Gliacell vars grenar lindar sig runt axonen och bildar myelinskidor."
+  ],
+  [
+   "Astrocyt",
+   "57",
+   "Stjärnformad gliacell som hjälper nervceller att bilda kopplingar och läker skador i nervvävnaden."
+  ],
+  [
+   "Epitelvävnad",
+   "57",
+   "Vävnad som täcker ytor och håligheter, t.ex. huden och slemhinnor. Funktioner: skydd, absorption och sekretion."
+  ],
+  [
+   "Endotel",
+   "57",
+   "Det speciella epitel som klär blodådrornas insida."
+  ],
+  [
+   "Basalmembran",
+   "59",
+   "Tunt lager av proteiner som epitelvävnaden vilar på."
+  ],
+  [
+   "Stödjevävnad",
+   "58",
+   "Vävnad som håller ihop, stödjer och skyddar. Cellerna ligger utspridda i mycket extracellulär substans."
+  ],
+  [
+   "Kollagen",
+   "58",
+   "Protein i stödjevävnadens fibrer som gör vävnaden stark."
+  ],
+  [
+   "Elastin",
+   "58",
+   "Protein i stödjevävnadens fibrer som gör vävnaden seg och elastisk."
+  ],
+  [
+   "Osteoblaster",
+   "58",
+   "Benceller som bygger upp benmassa av kollagen och kalciumfosfat."
+  ],
+  [
+   "Osteoklaster",
+   "58",
+   "Celler som bryter ner benmassa. Går det snabbare än uppbyggnaden blir det benskörhet."
+  ],
+  [
+   "Brosk",
+   "58",
+   "Stödjevävnad med både kollagen och elastin: hård och elastisk. Ger stadga och stötdämpning i leder."
+  ],
+  [
+   "Bindvävnad",
+   "58",
+   "Mjuk men seg stödjevävnad som bildar bl.a. senor och hinnor."
+  ],
+  [
+   "Fettvävnad",
+   "58",
+   "Stödjevävnad för energilagring, isolering och skydd. Det bruna fettet bildar värme."
+  ],
+  [
+   "Lymfoid vävnad",
+   "59",
+   "Stödjevävnad full av vita blodkroppar, t.ex. i mjälte och lymfknutor. Ingår i immunförsvaret."
+  ],
+  [
+   "Cellspecialisering",
+   "60",
+   "Att celler utvecklas till olika specialiserade celltyper genom att olika gener är aktiva."
+  ],
+  [
+   "Reglerande proteiner",
+   "60",
+   "Proteiner som binder till DNA och styr vilka gener som läses av. Kallas också transkriptionsfaktorer."
+  ],
+  [
+   "Metylering",
+   "62",
+   "Metylgrupper fästs på DNA:t så att generna där stängs av för lång tid."
+  ],
+  [
+   "Blodbildande stamcell",
+   "62",
+   "Stamcell i benmärgen som kan bli många olika blodceller beroende på signalerna runt omkring."
+  ],
+  [
+   "Sonic Hedgehog",
+   "64",
+   "Signalprotein som får de blivande näthinnecellerna att dela sig i två grupper så att två ögon bildas."
+  ],
+  [
+   "Vuxen stamcell",
+   "65",
+   "Cell som kan dela sig många gånger och inte är färdigspecialiserad. Ersätter celler som dör."
+  ],
+  [
+   "Multipotent",
+   "PPT",
+   "Kan bli flera olika celltyper inom en viss vävnad. Gäller oftast vuxna stamceller."
+  ],
+  [
+   "Kaspaser",
+   "66",
+   "Enzymer som klipper sönder proteiner och aktiverar varandra i en kedjereaktion vid apoptos."
+  ],
+  [
+   "Fagocyter",
+   "67",
+   "Vita blodkroppar som äter upp cellrester, kroppens städpatrull."
+  ],
+  [
+   "Nekros",
+   "67",
+   "Okontrollerad celldöd på grund av yttre skada. Cellinnehållet läcker ut och ger inflammation."
+  ]
+ ],
+ "cards": [
+  [
+   "s. 46",
+   "Begrepp",
+   "Vad menas med att celler differentieras?",
+   "De utvecklas till alla olika celltyper som bygger upp kroppen."
+  ],
+  [
+   "s. 46",
+   "Förklara varför",
+   "Varför kan en näthinnecell och en tarmcell vara så olika fast de har samma gener?",
+   "De använder olika delar av generna. Vilka gener som uttrycks styrs av signaler och miljön."
+  ],
+  [
+   "s. 46",
+   "Förklara varför",
+   "Varför behöver kroppens celler kommunicera med varandra?",
+   "För att samordna kroppens funktioner, både under fosterutvecklingen och när kroppen är färdig."
+  ],
+  [
+   "s. 46",
+   "Begrepp",
+   "Vilka tre saker måste en cell kunna för att kommunicera?",
+   "Prata, lyssna och reagera."
+  ],
+  [
+   "s. 46",
+   "Siffror och exempel",
+   "Hur lång tid tog det från de första encelliga till komplexa flercelliga organismer?",
+   "Ca 2,5 miljarder år."
+  ],
+  [
+   "s. 47",
+   "Begrepp",
+   "Vilken typ av signaler är vanligast vid cellkommunikation?",
+   "Kemiska signaler."
+  ],
+  [
+   "s. 47",
+   "Siffror och exempel",
+   "Vad är hinnan på tänderna på morgonen?",
+   "En biofilm av bakterier som samlats med kemiska signaler."
+  ],
+  [
+   "s. 47",
+   "Begrepp",
+   "Vad gör receptorerna i cellmembranet?",
+   "De tar emot signaler."
+  ],
+  [
+   "s. 48",
+   "Förklara varför",
+   "Vad kan hända om en cell saknar överlevnadssignaler?",
+   "Den kan starta ett självmordsprogram, apoptos."
+  ],
+  [
+   "s. 48",
+   "Siffror och exempel",
+   "Hur hittar jästceller en partner?",
+   "Typ a skickar a-faktor och typ α skickar α-faktor som binder till varandras receptorer. Cellerna växer mot varandra och smälter ihop."
+  ],
+  [
+   "s. 48",
+   "Begrepp",
+   "I hur många huvudgrupper delas kemisk kommunikation in, och vad skiljer dem?",
+   "Fyra. Det som främst skiljer dem är avståndet mellan cellerna."
+  ],
+  [
+   "s. 48",
+   "Begrepp",
+   "Hur fungerar kommunikation via direkt cellkontakt?",
+   "Molekyler på cellernas ytor fäster i varandra; signalen överförs direkt mellan närliggande celler."
+  ],
+  [
+   "s. 49",
+   "Begrepp",
+   "Vad menas med parakrin signalering?",
+   "Signalering till närliggande celler med lokala hormoner. Cellerna \"viskar\"."
+  ],
+  [
+   "s. 49",
+   "Begrepp",
+   "Vad menas med autokrin signalering?",
+   "En cell skickar ut signalmolekyler som påverkar den själv."
+  ],
+  [
+   "s. 49",
+   "Förklara varför",
+   "Hur utnyttjar cancerceller autokrin signalering?",
+   "De stimulerar sin egen tillväxt."
+  ],
+  [
+   "s. 49",
+   "Förklara varför",
+   "Hur hindras parakrina signaler från att nå långt?",
+   "Målceller nära fångar snabbt upp dem, och resten bryts ner eller fångas i extracellulära matrixen."
+  ],
+  [
+   "s. 49",
+   "Förklara varför",
+   "Varför används nervceller för långväga kommunikation?",
+   "De ger snabb kommunikation över långa avstånd, ibland flera meter."
+  ],
+  [
+   "s. 49",
+   "Begrepp",
+   "Vad händer i en synaps?",
+   "Signalämnen (neurotransmittorer) frisätts från nervänden och binder till receptorer på nästa cell."
+  ],
+  [
+   "s. 49",
+   "Lucktext",
+   "Signalmolekylen som nervceller släpper ut i synapsen kallas ____.",
+   "neurotransmittor"
+  ],
+  [
+   "s. 50",
+   "Begrepp",
+   "Vad är ett hormon?",
+   "Ett kemiskt signalämne som bildas på ett ställe i kroppen och påverkar celler i andra delar av kroppen."
+  ],
+  [
+   "s. 50",
+   "Begrepp",
+   "Hur transporteras hormoner i kroppen?",
+   "Via blodet."
+  ],
+  [
+   "s. 50",
+   "Förklara varför",
+   "Varför reagerar bara vissa celler på ett hormon?",
+   "Bara de har receptorer för just det hormonet."
+  ],
+  [
+   "s. 50",
+   "Förklara varför",
+   "Varför är hormonsystemet långsamt men ibland bättre än nervsystemet?",
+   "Hormonet måste färdas långt med blodet, men effekten varar längre."
+  ],
+  [
+   "s. 50",
+   "Siffror och exempel",
+   "Vilket växthormon får frukt att mogna och hur sprids det?",
+   "Eten, en gas som sprids genom luften."
+  ],
+  [
+   "s. 55",
+   "Begrepp",
+   "Vad är en vävnad?",
+   "En grupp liknande celler med samma funktion som sitter ihop."
+  ],
+  [
+   "s. 55",
+   "Begrepp",
+   "Hur bildas ett organ?",
+   "Flera vävnader samverkar."
+  ],
+  [
+   "s. 55",
+   "Siffror och exempel",
+   "Ungefär hur många celltyper finns i människan?",
+   "Cirka 200 enligt frågebladet; boken säger hundratals."
+  ],
+  [
+   "s. 55",
+   "Begrepp",
+   "Vilka två proteiner bygger upp muskelfibrer?",
+   "Aktin och myosin."
+  ],
+  [
+   "s. 55",
+   "Förklara varför",
+   "Hur drar en muskelcell ihop sig?",
+   "Myosinhuvudena nickar samtidigt och drar med sig aktintrådarna."
+  ],
+  [
+   "s. 56",
+   "Begrepp",
+   "Vilken muskulatur styrs med viljan?",
+   "Skelettmuskulaturen (tvärstrimmig)."
+  ],
+  [
+   "s. 56",
+   "Siffror och exempel",
+   "Var finns glatt muskulatur?",
+   "T.ex. i tarmar och blodkärl."
+  ],
+  [
+   "s. 56",
+   "Siffror och exempel",
+   "Var finns hjärtmuskulatur?",
+   "I hjärtat."
+  ],
+  [
+   "s. 56",
+   "Förklara varför",
+   "Varför har en tvärstrimmig muskelfiber flera cellkärnor?",
+   "Många muskelceller har slagits ihop utan cellmembran emellan."
+  ],
+  [
+   "s. 56",
+   "Begrepp",
+   "Vad innehåller nervcellens cellkropp?",
+   "Cellkärnan (och mitokondrier och andra organeller)."
+  ],
+  [
+   "s. 56",
+   "Begrepp",
+   "Vad har dendriter för funktion?",
+   "De tar emot signaler."
+  ],
+  [
+   "s. 56",
+   "Begrepp",
+   "Vad har axonet för funktion?",
+   "Det leder signaler vidare."
+  ],
+  [
+   "s. 56",
+   "Begrepp",
+   "Vad är nervcellernas huvuduppgift?",
+   "Att ta emot, bearbeta och skicka signaler."
+  ],
+  [
+   "s. 57",
+   "Begrepp",
+   "Vad är gliaceller?",
+   "Stödjeceller i nervvävnaden."
+  ],
+  [
+   "s. 57",
+   "Förklara varför",
+   "Vad gör oligodendrocyterna?",
+   "Lindar sig runt axonen och bildar myelinskidor som gör att signalen går snabbt."
+  ],
+  [
+   "s. 57",
+   "Begrepp",
+   "Vilka två gliaceller nämns?",
+   "Boken: oligodendrocyter och astrocyter. Frågebladets facit: astrocyter och Schwannceller."
+  ],
+  [
+   "s. 57",
+   "Begrepp",
+   "Vad är epitelvävnad?",
+   "Vävnad som täcker ytor och håligheter."
+  ],
+  [
+   "s. 57",
+   "Siffror och exempel",
+   "Nämn tre funktioner hos epitelvävnad.",
+   "Skydd, absorption och sekretion."
+  ],
+  [
+   "s. 57",
+   "Begrepp",
+   "Vad kallas epitelet på blodådrornas insida?",
+   "Endotel."
+  ],
+  [
+   "s. 58",
+   "Begrepp",
+   "Vad kännetecknar bindväv och stödjevävnad?",
+   "Mycket extracellulär substans; cellerna ligger utspridda."
+  ],
+  [
+   "s. 58",
+   "Förklara varför",
+   "Vad är skillnaden mellan kollagen och elastin?",
+   "Kollagen gör vävnaden stark, elastin gör den seg."
+  ],
+  [
+   "s. 58",
+   "Begrepp",
+   "Vilka celler bygger upp benvävnad?",
+   "Benceller, osteoblaster."
+  ],
+  [
+   "s. 58",
+   "Förklara varför",
+   "Vad orsakar benskörhet?",
+   "Osteoklasterna bryter ner benmassa snabbare än osteoblasterna bygger upp den."
+  ],
+  [
+   "s. 58",
+   "Begrepp",
+   "Vilken funktion har brosk?",
+   "Stadga och stötdämpning."
+  ],
+  [
+   "s. 59",
+   "Begrepp",
+   "Vilken funktion har fettvävnad?",
+   "Energilagring, isolering och skydd."
+  ],
+  [
+   "s. 59",
+   "Förklara varför",
+   "Varför räknas blod som stödjevävnad?",
+   "Det är en specialiserad stödjevävnad: celler i mycket mellanrumssubstans (plasma)."
+  ],
+  [
+   "s. 59",
+   "Begrepp",
+   "Vilken funktion har lymfoid vävnad?",
+   "Ingår i immunförsvaret."
+  ],
+  [
+   "s. 59",
+   "Begrepp",
+   "Vad kallas lagret som epitelvävnad vilar på?",
+   "Basalmembranet."
+  ],
+  [
+   "s. 59",
+   "Siffror och exempel",
+   "Nämn artärväggens lager inifrån och ut.",
+   "Endotel, basalmembran, glatt muskulatur, bindväv."
+  ],
+  [
+   "s. 60",
+   "Begrepp",
+   "Vad menas med cellspecialisering?",
+   "Att celler utvecklas till olika specialiserade celltyper."
+  ],
+  [
+   "s. 60",
+   "Förklara varför",
+   "Varför bildar olika celler olika proteiner?",
+   "De har olika reglerande proteiner som styr vilka gener som läses av."
+  ],
+  [
+   "s. 61",
+   "Siffror och exempel",
+   "Vad gör Bicoid och Nanos i bananflugans embryo?",
+   "Bildar gradienter som talar om för varje cell hur långt fram eller bak den ligger."
+  ],
+  [
+   "s. 61",
+   "Siffror och exempel",
+   "Vad händer om bananflugan saknar Antennapedia?",
+   "Det växer ben där antennerna skulle vara."
+  ],
+  [
+   "s. 62",
+   "Förklara varför",
+   "Hur stängs gener av när celler specialiserar sig?",
+   "Metylgrupper fästs på DNA:t och proteiner lindar ihop det kompakt."
+  ],
+  [
+   "s. 62",
+   "Förklara varför",
+   "Vad avgör vilken blodcell en blodbildande stamcell blir?",
+   "Signalämnen från andra celler i närheten i benmärgen."
+  ],
+  [
+   "s. 64",
+   "Siffror och exempel",
+   "Vad händer om genen för Sonic Hedgehog saknas?",
+   "Ögoncellerna delar sig inte i två grupper och det bildas bara ett öga mitt över näsan."
+  ],
+  [
+   "s. 65",
+   "Begrepp",
+   "Vad är en vuxen stamcell?",
+   "En cell som kan dela sig många gånger och inte är färdigspecialiserad."
+  ],
+  [
+   "s. 65",
+   "Siffror och exempel",
+   "Vad kan mesenkymala stamceller bilda?",
+   "Ben, brosk och bindväv."
+  ],
+  [
+   "s. 66",
+   "Siffror och exempel",
+   "Hur många celler dör i en vuxen kropp varje dag?",
+   "Ca 50 till 70 miljarder."
+  ],
+  [
+   "s. 66",
+   "Begrepp",
+   "Vad gör kaspaser vid apoptos?",
+   "Klipper sönder proteiner och aktiverar varandra i en kedjereaktion."
+  ],
+  [
+   "s. 67",
+   "Siffror och exempel",
+   "Ge två exempel på när apoptos är nyttigt.",
+   "Virusinfekterade celler dödas av T-mördarceller; cellerna mellan fingrar och tår dör under fosterutvecklingen."
+  ],
+  [
+   "s. 67",
+   "Begrepp",
+   "Vad är nekros?",
+   "Okontrollerad celldöd på grund av yttre skada."
+  ],
+  [
+   "s. 50",
+   "Lucktext",
+   "Vid ____ kommunikation transporteras signalen med blodet.",
+   "endokrin"
+  ],
+  [
+   "s. 58",
+   "Lucktext",
+   "Stödjevävnadens uppgift är att hålla ihop, ____ och skydda.",
+   "stödja"
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Nämn kroppens fyra huvudtyper av vävnad.",
+   "Muskel-, nerv-, epitel- och stödjevävnad (MENS)."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vilka tre typer av muskelvävnad finns?",
+   "Skelett-, glatt- och hjärtmuskulatur."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vilken uppgift har blodkärlen i muskelvävnad?",
+   "De transporterar syre och näring."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Hur många skelettmuskler har människan?",
+   "Ca 640."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är en sarkomer?",
+   "Minsta upprepade enheten av aktin och myosin i en muskelfibrill."
+  ],
+  [
+   "PPT",
+   "Förklara varför",
+   "Hur skiljer sig gliaceller från nervceller?",
+   "De leder inte nervimpulser."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Varifrån får epitelceller sin näring?",
+   "Från underliggande vävnad, genom diffusion. Epitel saknar egna blodkärl."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är transkriptionsfaktorer?",
+   "Ett annat namn för reglerande proteiner som slår av och på gener."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Vilka gener slås på i en röd blodkropp?",
+   "Gener för hemoglobin."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad betyder att vuxna stamceller är multipotenta?",
+   "De kan bli flera celltyper inom en viss vävnad."
+  ],
+  [
+   "PPT",
+   "Förklara varför",
+   "Varför ger apoptos ingen inflammation men nekros gör det?",
+   "Vid apoptos paketeras cellen i blåsor som äts upp; vid nekros spricker cellen och innehållet läcker ut."
+  ],
+  [
+   "PPT",
+   "Förklara varför",
+   "Varför kan för lite apoptos bidra till cancer?",
+   "Skadade celler som borde ha dött överlever."
+  ]
+ ],
+ "secondSourceFrom": 68,
+ "secondSourceName": "PowerPoint",
+ "quiz": {
+  "levels": [
+   {
+    "id": "1",
+    "name": "Nivå 1",
+    "sub": "Faktafrågor",
+    "qs": [
+     [
+      "Vilken typ av signaler är vanligast vid cellkommunikation?",
+      [
+       "Elektriska signaler",
+       "Kemiska signaler",
+       "Ljussignaler",
+       "Mekaniska signaler"
+      ],
+      1,
+      "Boken s. 47: det vanligaste sättet är kemiska signaler."
+     ],
+     [
+      "I hur många huvudgrupper delas kemisk kommunikation hos djur in?",
+      [
+       "Två",
+       "Tre",
+       "Fyra",
+       "Sex"
+      ],
+      2,
+      "Fyra: kontaktberoende, parakrin, synaptisk och endokrin."
+     ],
+     [
+      "Vad skiljer främst de fyra typerna av kemisk kommunikation åt?",
+      [
+       "Vilken signalmolekyl som används",
+       "Avståndet mellan cellerna",
+       "Om de kräver ATP",
+       "Om de finns hos växter"
+      ],
+      1,
+      "Boken s. 48: det som främst skiljer dem är avståndet."
+     ],
+     [
+      "Vad menas med autokrin signalering?",
+      [
+       "Cellen påverkar sig själv",
+       "Cellen påverkar sina grannar",
+       "Signalen går med blodet",
+       "Cellerna rör varandra"
+      ],
+      0,
+      "Autokrin: cellen skickar ut signaler som påverkar den själv."
+     ],
+     [
+      "Hur transporteras hormoner i kroppen?",
+      [
+       "Längs nervtrådar",
+       "Via blodet",
+       "Genom direktkontakt",
+       "Via lymfan bara"
+      ],
+      1,
+      "Endokrin kommunikation: hormonet åker med blodet."
+     ],
+     [
+      "Vilka två proteiner bygger upp muskelfibrer?",
+      [
+       "Kollagen och elastin",
+       "Aktin och myosin",
+       "Hemoglobin och insulin",
+       "Keratin och kollagen"
+      ],
+      1,
+      "Aktin och myosin. Kollagen och elastin finns i stödjevävnad."
+     ],
+     [
+      "Vilken muskulatur styrs med viljan?",
+      [
+       "Glatt muskulatur",
+       "Hjärtmuskulatur",
+       "Skelettmuskulatur",
+       "Alla tre"
+      ],
+      2,
+      "Skelettmuskulaturen (tvärstrimmig) styrs av medvetna signaler."
+     ],
+     [
+      "Var finns glatt muskulatur?",
+      [
+       "I biceps",
+       "I tarmar och blodkärl",
+       "Bara i hjärtat",
+       "I senorna"
+      ],
+      1,
+      "Glatt muskulatur finns t.ex. kring tarmar och blodkärl."
+     ],
+     [
+      "Vad har dendriter för funktion?",
+      [
+       "Leder signalen bort från cellkroppen",
+       "Tar emot signaler",
+       "Bildar myelin",
+       "Innehåller cellkärnan"
+      ],
+      1,
+      "Dendriterna tar emot signaler; axonet leder dem vidare."
+     ],
+     [
+      "Vad kallas lagret som epitelvävnad vilar på?",
+      [
+       "Glykokalyx",
+       "Basalmembran",
+       "Endotel",
+       "Myelinskida"
+      ],
+      1,
+      "Epitelet vilar på basalmembranet."
+     ],
+     [
+      "Vilka celler bygger upp benvävnad?",
+      [
+       "Osteoklaster",
+       "Osteoblaster",
+       "Astrocyter",
+       "Fagocyter"
+      ],
+      1,
+      "OsteoBlaster Bygger, osteoKlaster Knackar ner."
+     ],
+     [
+      "Vilken funktion har lymfoid vävnad?",
+      [
+       "Energilagring",
+       "Stötdämpning",
+       "Ingår i immunförsvaret",
+       "Leder nervsignaler"
+      ],
+      2,
+      "Lymfoid vävnad är full av vita blodkroppar som försvarar kroppen."
+     ],
+     [
+      "Vad heter programmerad celldöd?",
+      [
+       "Nekros",
+       "Mitos",
+       "Apoptos",
+       "Meios"
+      ],
+      2,
+      "Apoptos är programmerad, kontrollerad celldöd."
+     ],
+     [
+      "Vad heter enzymerna som klipper sönder cellen vid apoptos?",
+      [
+       "Kaspaser",
+       "Lipaser",
+       "Amylaser",
+       "Kinaser"
+      ],
+      0,
+      "Kaspaserna aktiverar varandra i en kedjereaktion."
+     ],
+     [
+      "Ungefär hur många celltyper finns i människokroppen enligt frågebladet?",
+      [
+       "Cirka 20",
+       "Cirka 200",
+       "Cirka 2 000",
+       "Cirka 2 miljoner"
+      ],
+      1,
+      "Facit säger cirka 200; boken säger hundratals."
+     ]
+    ]
+   },
+   {
+    "id": "2",
+    "name": "Nivå 2",
+    "sub": "Förståelse",
+    "qs": [
+     [
+      "Ett hormon når alla celler i kroppen. Varför reagerar bara vissa?",
+      [
+       "Hormonet bryts ner på vägen",
+       "Bara vissa celler har receptorer för hormonet",
+       "Bara celler nära körteln nås",
+       "Hormonet väljer celler slumpvis"
+      ],
+      1,
+      "Det är receptorn som avgör om cellen reagerar."
+     ],
+     [
+      "En nervcell signalerar till en muskelcell en meter bort på några millisekunder. Vilken typ av kommunikation?",
+      [
+       "Parakrin",
+       "Endokrin",
+       "Synaptisk",
+       "Kontaktberoende"
+      ],
+      2,
+      "Snabbt och långt till en mottagare = synaptisk."
+     ],
+     [
+      "En cancercell skickar ut tillväxtfaktorer som får den själv att dela sig. Vad kallas det?",
+      [
+       "Parakrin",
+       "Autokrin",
+       "Endokrin",
+       "Synaptisk"
+      ],
+      1,
+      "Signalen påverkar cellen själv: autokrin."
+     ],
+     [
+      "Varför är det viktigt att parakrina signaler fångas upp snabbt?",
+      [
+       "För att spara ATP",
+       "För att signalen bara ska påverka celler i närheten",
+       "För att signalen ska nå blodet",
+       "För att undvika apoptos"
+      ],
+      1,
+      "Annars skulle signalen påverka celler långt bort."
+     ],
+     [
+      "En muskelfiber i biceps har flera cellkärnor. Varför?",
+      [
+       "Den delar sig ofta",
+       "Många muskelceller har slagits ihop",
+       "Den är en stamcell",
+       "Den har myelin"
+      ],
+      1,
+      "I tvärstrimmig muskel har celler slagits ihop utan cellmembran emellan."
+     ],
+     [
+      "Epitelvävnad saknar egna blodkärl. Hur får cellerna näring?",
+      [
+       "Genom fotosyntes",
+       "Genom diffusion från underliggande vävnad",
+       "Från luften",
+       "Genom att äta andra celler"
+      ],
+      1,
+      "PPT: näring genom diffusion från underliggande vävnad."
+     ],
+     [
+      "Varför är brosk bra som stötdämpare?",
+      [
+       "Det innehåller mycket kalcium",
+       "Det har både kollagen och elastin, hårt och elastiskt",
+       "Det är fullt av fettceller",
+       "Det har många blodkärl"
+      ],
+      1,
+      "Kollagen ger styrka, elastin gör det elastiskt."
+     ],
+     [
+      "Alla kroppens celler har samma DNA. Vad gör att en muskelcell blir en muskelcell?",
+      [
+       "Den har fler gener",
+       "Reglerande proteiner slår på andra gener än i andra celler",
+       "Den har tappat sitt DNA",
+       "Den får gener från blodet"
+      ],
+      1,
+      "Olika gener är aktiva, styrt av reglerande proteiner."
+     ],
+     [
+      "Vad händer om man tar bort ett av de mäktigaste reglerande proteinerna högst upp i hierarkin?",
+      [
+       "Ingenting",
+       "Cellen kan bli en helt annan celltyp",
+       "Cellen dör alltid",
+       "Cellen delar sig snabbare"
+      ],
+      1,
+      "Boken: det kan räcka med ett protein för att omvandla en celltyp till en annan."
+     ],
+     [
+      "Varför ger nekros inflammation men inte apoptos?",
+      [
+       "Nekros sker bara i huden",
+       "Vid nekros läcker cellinnehållet ut och skadar omgivningen",
+       "Apoptos sker bara hos foster",
+       "Vid apoptos bildas antikroppar"
+      ],
+      1,
+      "Vid apoptos paketeras cellen; vid nekros spricker den."
+     ],
+     [
+      "Varför kan för lite apoptos bidra till cancer?",
+      [
+       "Celler delar sig långsammare",
+       "Skadade celler som borde dö överlever",
+       "Immunförsvaret blir för starkt",
+       "Blodet levrar sig"
+      ],
+      1,
+      "PPT s. 28: skadade celler överlever."
+     ],
+     [
+      "Hur bildas fingrar under fosterutvecklingen?",
+      [
+       "Fingrarna växer ut ur handflatan",
+       "Cellerna mellan fingrarna begår apoptos",
+       "Nekros i handen",
+       "Stamceller flyttar dit"
+      ],
+      1,
+      "Boken s. 67: cellerna mellan de blivande fingrarna tar livet av sig."
+     ]
+    ]
+   },
+   {
+    "id": "3",
+    "name": "Nivå 3",
+    "sub": "Öppna provfrågor",
+    "open": true,
+    "qs": [
+     [
+      "Förklara de fyra typerna av kemisk kommunikation hos djur och vad som skiljer dem åt.",
+      "De delas in efter avståndet. Kontaktberoende: molekyler på cellytorna fäster i varandra, cellerna måste röra varandra. Parakrin: lokala hormoner påverkar närliggande celler (autokrin: cellen påverkar sig själv). Synaptisk: nervceller skickar elektriska impulser längs axonet och neurotransmittorer över synapsen, snabbt och långt. Endokrin: hormoner från endokrina celler transporteras med blodet till celler med rätt receptor; långsamt men långvarigt.",
+      [
+       [
+        "avstånd",
+        [
+         "avstånd"
+        ]
+       ],
+       [
+        "kontakt",
+        [
+         "kontakt"
+        ]
+       ],
+       [
+        "parakrin",
+        [
+         "parakrin",
+         "närliggande",
+         "grann"
+        ]
+       ],
+       [
+        "synaptisk",
+        [
+         "synaps",
+         "nervcell",
+         "neurotransmittor"
+        ]
+       ],
+       [
+        "endokrin",
+        [
+         "endokrin",
+         "hormon",
+         "blod"
+        ]
+       ],
+       [
+        "receptor",
+        [
+         "receptor"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara varför en näthinnecell och en tarmcell kan vara så olika fast de har samma gener.",
+      "Alla celler har samma DNA men använder olika gener. Reglerande proteiner (transkriptionsfaktorer) binder till DNA och styr vilka gener som läses av. De styrs i sin tur av reglerande proteiner högre upp i en hierarki och av signaler från omgivande celler. Under specialiseringen stängs delar av arvsmassan av med metylgrupper. Olika aktiva gener ger olika proteiner och därmed olika struktur och funktion.",
+      [
+       [
+        "samma DNA",
+        [
+         "samma dna",
+         "samma gener",
+         "samma genuppsättning"
+        ]
+       ],
+       [
+        "reglerande proteiner",
+        [
+         "reglerande",
+         "transkriptionsfaktor"
+        ]
+       ],
+       [
+        "olika gener aktiva",
+        [
+         "aktiva",
+         "uttrycks",
+         "genuttryck",
+         "läses av"
+        ]
+       ],
+       [
+        "signaler",
+        [
+         "signal"
+        ]
+       ],
+       [
+        "olika proteiner",
+        [
+         "protein"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Beskriv kroppens fyra vävnadstyper och ge ett exempel på hur de samarbetar i ett organ.",
+      "Muskelvävnad skapar rörelse genom sammandragning (aktin och myosin). Epitelvävnad täcker ytor och håligheter och skyddar, absorberar och utsöndrar. Nervvävnad tar emot, bearbetar och skickar signaler. Stödjevävnad håller ihop, stödjer och skyddar och har mycket extracellulär substans. I en artär är innerst endotel (epitel) på ett basalmembran, sedan glatt muskulatur och ytterst bindväv. I hjärtat pumpar muskelvävnaden, nervvävnaden styr slagen, epitelet klär in- och utsidan och stödjevävnaden ger stadga.",
+      [
+       [
+        "muskel",
+        [
+         "muskel"
+        ]
+       ],
+       [
+        "epitel",
+        [
+         "epitel"
+        ]
+       ],
+       [
+        "nerv",
+        [
+         "nerv"
+        ]
+       ],
+       [
+        "stödje",
+        [
+         "stödje",
+         "bindväv"
+        ]
+       ],
+       [
+        "organexempel",
+        [
+         "artär",
+         "hjärta",
+         "organ"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Jämför apoptos och nekros.",
+      "Apoptos är programmerad, kontrollerad celldöd som styrs av cellens gener. En signal startar en kedjereaktion av kaspaser som klipper sönder cytoskelett, kärnan och DNA. Cellen delas i små bubblor som fagocyter äter upp, utan inflammation. Exempel: virusinfekterade celler och cellerna mellan fingrarna. Nekros är okontrollerad celldöd av yttre skada som blodpropp, gift eller bakterier. Cellen sväller, spricker eller kletas ihop, enzymer läcker ut och skadar omgivningen och det blir inflammation.",
+      [
+       [
+        "programmerad",
+        [
+         "programmerad",
+         "kontrollerad"
+        ]
+       ],
+       [
+        "kaspaser",
+        [
+         "kaspas"
+        ]
+       ],
+       [
+        "bubblor/fagocyter",
+        [
+         "bubbl",
+         "blåsor",
+         "fagocyt"
+        ]
+       ],
+       [
+        "yttre skada",
+        [
+         "skada",
+         "gift",
+         "blodpropp"
+        ]
+       ],
+       [
+        "inflammation",
+        [
+         "inflammation"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara vad en vuxen stamcell är och varför forskare är intresserade av dem.",
+      "En vuxen stamcell kan dela sig många gånger och är inte färdigspecialiserad. Vid delning blir det oftast en ny stamcell och en cell som börjar specialisera sig. De ersätter celler som dör, t.ex. hudceller och blodceller. Vissa bildar få celltyper (huden), andra många (blodbildande, mesenkymala). Forskare vill veta om de kan bli fler celltyper, både för att förstå hur mycket som är inre program och omgivning, och för att kunna reparera skadade vävnader, t.ex. hjärtat efter infarkt eller hjärnan vid Parkinsons sjukdom.",
+      [
+       [
+        "dela sig",
+        [
+         "dela"
+        ]
+       ],
+       [
+        "ej specialiserad",
+        [
+         "specialiser"
+        ]
+       ],
+       [
+        "ersätta celler",
+        [
+         "ersätt",
+         "förny",
+         "reparer"
+        ]
+       ],
+       [
+        "exempel",
+        [
+         "hud",
+         "blod",
+         "benmärg",
+         "mesenkym"
+        ]
+       ],
+       [
+        "medicin",
+        [
+         "parkinson",
+         "infarkt",
+         "leukemi",
+         "transplant"
+        ]
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "f",
+    "name": "Frågebladet",
+    "sub": "Alla 43 frågor",
+    "open": true,
+    "qs": [
+     [
+      "Vad menas med cellspecialisering?",
+      "Att celler utvecklas till olika specialiserade celltyper. (B60) Olika gener blir aktiva, så cellerna bildar olika proteiner.",
+      [
+       [
+        "olika celltyper",
+        [
+         "celltyp",
+         "specialiser"
+        ]
+       ],
+       [
+        "olika gener/proteiner",
+        [
+         "gen",
+         "protein"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Varför behöver kroppens celler kommunicera med varandra?",
+      "För att samordna kroppens funktioner. (B46) Både under fosterutvecklingen och i den färdiga kroppen, t.ex. för att hålla blodsockret stabilt.",
+      [
+       [
+        "samordna",
+        [
+         "samordna",
+         "samarbet",
+         "koordiner"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilken typ av signaler är vanligast vid cellkommunikation?",
+      "Kemiska signaler. (B47)",
+      [
+       [
+        "kemiska",
+        [
+         "kemisk"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Ge ett exempel på en organism som använder kemisk kommunikation.",
+      "Bakterier, växter eller djur. (B47, B50) T.ex. bakterier som bildar biofilm, jäst som hittar partner, äpplen som avger eten.",
+      [
+       [
+        "exempel",
+        [
+         "bakterie",
+         "växt",
+         "djur",
+         "jäst"
+        ]
+       ]
+      ]
+     ],
+     [
+      "I hur många huvudgrupper delas kemisk kommunikation in?",
+      "Fyra grupper. (B48) Kontaktberoende, parakrin, synaptisk och endokrin; avståndet skiljer dem.",
+      [
+       [
+        "fyra",
+        [
+         "fyra",
+         "4"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Hur fungerar kommunikation via direkt cellkontakt?",
+      "Signalämnen överförs direkt mellan närliggande celler. (B48) Molekyler på cellernas ytor fäster i varandra.",
+      [
+       [
+        "direkt",
+        [
+         "direkt",
+         "kontakt"
+        ]
+       ],
+       [
+        "närliggande",
+        [
+         "närliggande",
+         "grann",
+         "yta"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad menas med parakrin signalering?",
+      "Signalering till närliggande celler. (B49) Med lokala hormoner; cellerna \"viskar\".",
+      [
+       [
+        "närliggande",
+        [
+         "närliggande",
+         "nära",
+         "grann",
+         "kort"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad menas med autokrin signalering?",
+      "En cell påverkar sig själv. (B49)",
+      [
+       [
+        "sig själv",
+        [
+         "själv"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Hur kan cancerceller utnyttja autokrin signalering?",
+      "De stimulerar sin egen tillväxt. (B49)",
+      [
+       [
+        "egen tillväxt",
+        [
+         "tillväxt",
+         "dela"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Varför används nervceller för långväga kommunikation?",
+      "Snabb kommunikation över långa avstånd. (B49) Ibland flera meter.",
+      [
+       [
+        "snabb",
+        [
+         "snabb"
+        ]
+       ],
+       [
+        "långa avstånd",
+        [
+         "lång"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad händer i en synaps?",
+      "Signalämnen frisätts till nästa cell. (B49) Neurotransmittorer binder till receptorer på målcellen.",
+      [
+       [
+        "signalämnen",
+        [
+         "signalämne",
+         "neurotransmittor",
+         "signalsubstans"
+        ]
+       ],
+       [
+        "nästa cell",
+        [
+         "nästa",
+         "målcell",
+         "receptor"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad är ett hormon?",
+      "Ett kemiskt signalämne. (B50) Bildas på ett ställe och påverkar celler i andra delar av kroppen.",
+      [
+       [
+        "kemiskt signalämne",
+        [
+         "signal"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Hur transporteras hormoner i kroppen?",
+      "Via blodet. (B50)",
+      [
+       [
+        "blodet",
+        [
+         "blod"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Ungefär hur många olika celltyper finns i människokroppen?",
+      "Cirka 200. (frågebladet; boken s. 55 säger \"hundratals\")",
+      [
+       [
+        "200",
+        [
+         "200",
+         "tvåhundra"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad är en vävnad?",
+      "En grupp liknande celler med samma funktion. (B55)",
+      [
+       [
+        "liknande celler",
+        [
+         "celler"
+        ]
+       ],
+       [
+        "samma funktion",
+        [
+         "funktion",
+         "samma typ"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Hur bildas ett organ?",
+      "Flera vävnader samverkar. (B55)",
+      [
+       [
+        "flera vävnader",
+        [
+         "vävnad"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Nämn kroppens fyra huvudtyper av vävnad.",
+      "Muskel-, nerv-, epitel- och stödjevävnad. (PPT)",
+      [
+       [
+        "muskel",
+        [
+         "muskel"
+        ]
+       ],
+       [
+        "nerv",
+        [
+         "nerv"
+        ]
+       ],
+       [
+        "epitel",
+        [
+         "epitel"
+        ]
+       ],
+       [
+        "stödje",
+        [
+         "stödje"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilka tre typer av muskelvävnad finns?",
+      "Skelett-, glatt- och hjärtmuskulatur. (PPT; boken: tvärstrimmig, glatt och hjärtmuskelvävnad)",
+      [
+       [
+        "skelett",
+        [
+         "skelett",
+         "tvärstrimm"
+        ]
+       ],
+       [
+        "glatt",
+        [
+         "glatt"
+        ]
+       ],
+       [
+        "hjärt",
+        [
+         "hjärt"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilken muskulatur styrs med viljan?",
+      "Skelettmuskulatur. (B56)",
+      [
+       [
+        "skelett",
+        [
+         "skelett",
+         "tvärstrimm"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Var finns glatt muskulatur?",
+      "Exempelvis tarmar och blodkärl. (B56)",
+      [
+       [
+        "tarmar",
+        [
+         "tarm"
+        ]
+       ],
+       [
+        "blodkärl",
+        [
+         "blodkärl",
+         "blodådr"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Var finns hjärtmuskulatur?",
+      "I hjärtat. (B56)",
+      [
+       [
+        "hjärtat",
+        [
+         "hjärta"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilken uppgift har blodkärlen i muskelvävnad?",
+      "Transporterar syre och näring. (PPT)",
+      [
+       [
+        "syre",
+        [
+         "syre"
+        ]
+       ],
+       [
+        "näring",
+        [
+         "näring"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad kallas de celler som bygger upp muskler?",
+      "Muskelceller. (B55) Kallas också muskelfibrer.",
+      [
+       [
+        "muskelceller",
+        [
+         "muskelcell",
+         "muskelfiber"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilka två proteiner bygger upp muskelfibrer?",
+      "Aktin och myosin. (B55)",
+      [
+       [
+        "aktin",
+        [
+         "aktin"
+        ]
+       ],
+       [
+        "myosin",
+        [
+         "myosin"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad är nervcellernas huvuduppgift?",
+      "Ta emot, bearbeta och skicka signaler. (PPT)",
+      [
+       [
+        "ta emot",
+        [
+         "ta emot",
+         "tar emot"
+        ]
+       ],
+       [
+        "skicka",
+        [
+         "skicka"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad innehåller cellkroppen?",
+      "Cellkärnan. (B56) Även mitokondrier och andra organeller.",
+      [
+       [
+        "cellkärnan",
+        [
+         "kärna"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad har dendriter för funktion?",
+      "Tar emot signaler. (B56)",
+      [
+       [
+        "tar emot",
+        [
+         "emot"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad har axonet för funktion?",
+      "Leder signaler vidare. (B56)",
+      [
+       [
+        "leder vidare",
+        [
+         "vidare",
+         "skickar",
+         "leder"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Hur sprids en nervsignal mellan två nervceller?",
+      "Via synapser och signalämnen. (B49)",
+      [
+       [
+        "synaps",
+        [
+         "synaps"
+        ]
+       ],
+       [
+        "signalämnen",
+        [
+         "signalämne",
+         "neurotransmittor",
+         "signalsubstans"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad är en synaps?",
+      "Kontaktställe mellan celler. (PPT)",
+      [
+       [
+        "kontaktställe",
+        [
+         "kontakt"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad är gliaceller?",
+      "Stödjeceller i nervvävnaden. (B57)",
+      [
+       [
+        "stödjeceller",
+        [
+         "stöd"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Hur skiljer sig gliaceller från nervceller?",
+      "De leder inte nervimpulser. (PPT)",
+      [
+       [
+        "leder inte",
+        [
+         "inte"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilka två typer av gliaceller nämns?",
+      "Facit: astrocyter och Schwannceller. Boken s. 57 nämner oligodendrocyter och astrocyter.",
+      [
+       [
+        "astrocyter",
+        [
+         "astrocyt"
+        ]
+       ],
+       [
+        "Schwann/oligodendrocyt",
+        [
+         "schwann",
+         "oligodendrocyt"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad är epitelvävnad?",
+      "Vävnad som täcker ytor och håligheter. (B57)",
+      [
+       [
+        "täcker",
+        [
+         "täck"
+        ]
+       ],
+       [
+        "ytor",
+        [
+         "yt"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Nämn tre funktioner hos epitelvävnad.",
+      "Skydd, absorption och sekretion. (PPT)",
+      [
+       [
+        "skydd",
+        [
+         "skydd"
+        ]
+       ],
+       [
+        "absorption",
+        [
+         "absorption",
+         "upptag"
+        ]
+       ],
+       [
+        "sekretion",
+        [
+         "sekretion",
+         "utsöndr"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Varifrån får epitelceller sin näring?",
+      "Från underliggande vävnad. (PPT) Genom diffusion, eftersom epitelet saknar egna blodkärl.",
+      [
+       [
+        "underliggande vävnad",
+        [
+         "underliggande"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad kallas lagret som epitelvävnad vilar på?",
+      "Basalmembranet. (B59)",
+      [
+       [
+        "basalmembran",
+        [
+         "basalmembran"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vad kännetecknar bindväv?",
+      "Mycket extracellulär substans. (B58)",
+      [
+       [
+        "extracellulär",
+        [
+         "extracellulär",
+         "mellanrum"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilken funktion har fettvävnad?",
+      "Energilagring, isolering och skydd. (B59)",
+      [
+       [
+        "energi",
+        [
+         "energi"
+        ]
+       ],
+       [
+        "isolering",
+        [
+         "isoler"
+        ]
+       ],
+       [
+        "skydd",
+        [
+         "skydd"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilken funktion har brosk?",
+      "Stadga och stötdämpning. (B58)",
+      [
+       [
+        "stadga",
+        [
+         "stadga",
+         "stöd"
+        ]
+       ],
+       [
+        "stötdämpning",
+        [
+         "stöt"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilka celler bygger upp benvävnad?",
+      "Benceller/osteoblaster. (B58)",
+      [
+       [
+        "osteoblaster",
+        [
+         "osteoblast",
+         "bencell"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Varför räknas blod som stödjevävnad?",
+      "Det är en specialiserad stödjevävnad. (B59, PPT: flytande stödjevävnad)",
+      [
+       [
+        "specialiserad",
+        [
+         "specialiserad",
+         "flytande"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Vilken funktion har lymfoid vävnad?",
+      "Ingår i immunförsvaret. (B59)",
+      [
+       [
+        "immunförsvar",
+        [
+         "immun",
+         "försvar"
+        ]
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sorters": {
+  "vavnad": {
+   "label": "Påstående",
+   "groups": [
+    "Muskel",
+    "Epitel",
+    "Nerv",
+    "Stödje"
+   ],
+   "rows": [
+    [
+     "Celler fulla av aktin och myosin som drar ihop sig.",
+     0,
+     "Aktin och myosin = muskelvävnad."
+    ],
+    [
+     "Täcker tarmens insida och utsöndrar enzymer.",
+     1,
+     "Täcker ytor och utsöndrar: epitel."
+    ],
+    [
+     "Tar emot signaler med dendriter.",
+     2,
+     "Dendriter finns på nervceller."
+    ],
+    [
+     "Celler utspridda i kollagen och kalciumfosfat.",
+     3,
+     "Ben är en stödjevävnad."
+    ],
+    [
+     "Klär blodådrornas insida (endotel).",
+     1,
+     "Endotel är ett speciellt epitel."
+    ],
+    [
+     "Pumpar blodet i hjärtat.",
+     0,
+     "Hjärtmuskelvävnad."
+    ],
+    [
+     "Lagrar energi och isolerar mot kyla.",
+     3,
+     "Fettvävnad räknas till stödjevävnad."
+    ],
+    [
+     "Oligodendrocyter bildar myelinskidor här.",
+     2,
+     "Gliaceller finns i nervvävnaden."
+    ],
+    [
+     "Pressar maten genom tarmen utan att du tänker på det.",
+     0,
+     "Glatt muskulatur."
+    ],
+    [
+     "Röda och vita blodkroppar i plasma.",
+     3,
+     "Blod är en specialiserad stödjevävnad."
+    ],
+    [
+     "Huden, bortåt tio cellager tjock.",
+     1,
+     "Hudens ytterskikt är epitel."
+    ],
+    [
+     "Mjälte och lymfknutor fulla av vita blodkroppar.",
+     3,
+     "Lymfoid vävnad är stödjevävnad."
+    ],
+    [
+     "Brosket mellan kotorna i ryggen.",
+     3,
+     "Brosk är stödjevävnad."
+    ],
+    [
+     "Leder signalen vidare längs axonet.",
+     2,
+     "Axonet hör till nervcellen."
+    ]
+   ]
+  },
+  "komm": {
+   "label": "Exempel",
+   "groups": [
+    "Kontakt",
+    "Parakrin/autokrin",
+    "Synaptisk",
+    "Endokrin"
+   ],
+   "rows": [
+    [
+     "Immunförsvarets celler rör varandra och utbyter signaler via ytmolekyler.",
+     0,
+     "Ytmolekyler som fäster i varandra = kontaktberoende."
+    ],
+    [
+     "En cell utsöndrar tillväxtfaktorer som får grannarna att dela sig.",
+     1,
+     "Lokala hormoner till grannar = parakrin."
+    ],
+    [
+     "En cancercell stimulerar sin egen tillväxt.",
+     1,
+     "Påverkar sig själv = autokrin."
+    ],
+    [
+     "En impuls går längs ett meterlångt axon till en muskel i foten.",
+     2,
+     "Elektrisk impuls och synaps = synaptisk."
+    ],
+    [
+     "En körtel släpper ut ett ämne i blodet som påverkar celler långt bort.",
+     3,
+     "Hormon i blodet = endokrin."
+    ],
+    [
+     "En levercell skickar en molekyl direkt in i grannen som sitter ihop med den.",
+     0,
+     "Förbindelser mellan celler utan att passera membranet = kontakt."
+    ],
+    [
+     "Neurotransmittorer binder till receptorer på en körtelcell.",
+     2,
+     "Neurotransmittor = synaptisk."
+    ],
+    [
+     "Ett ämne når alla celler men bara de med rätt receptor reagerar.",
+     3,
+     "Typiskt för hormoner: endokrin."
+    ]
+   ]
+  }
+ },
+ "cheat": [
+  [
+   "Kemisk kommunikation",
+   "vanligast · fyra grupper · avståndet skiljer"
+  ],
+  [
+   "Kontaktberoende",
+   "ytmolekyler fäster · direkt kontakt · embryo, immunförsvar"
+  ],
+  [
+   "Parakrin / autokrin",
+   "lokala hormoner till grannar / cellen själv · cancerceller"
+  ],
+  [
+   "Synaptisk",
+   "nervceller · elektrisk impuls · neurotransmittor i synapsen · snabb, lång"
+  ],
+  [
+   "Endokrin",
+   "hormon i blodet · bara celler med receptor reagerar · långsam, långvarig"
+  ],
+  [
+   "Vävnader (MENS)",
+   "muskel · epitel · nerv · stödje → organ → organsystem"
+  ],
+  [
+   "Muskel",
+   "aktin + myosin · skelett (viljan) · glatt (tarm, blodkärl) · hjärt"
+  ],
+  [
+   "Nerv",
+   "cellkropp (kärna) · dendrit tar emot · axon leder vidare · synaps"
+  ],
+  [
+   "Gliaceller",
+   "stödjeceller, leder inte impulser · oligodendrocyt (myelin) · astrocyt"
+  ],
+  [
+   "Epitel",
+   "täcker ytor · skydd, absorption, sekretion · basalmembran · näring från underliggande vävnad"
+  ],
+  [
+   "Stödjevävnad",
+   "mycket extracellulär substans · kollagen stark, elastin seg"
+  ],
+  [
+   "Ben / brosk / fett",
+   "osteoblaster · stadga och stötdämpning · energi, isolering, skydd"
+  ],
+  [
+   "Blod / lymfoid",
+   "specialiserad stödjevävnad · immunförsvaret"
+  ],
+  [
+   "Cellspecialisering",
+   "samma DNA · reglerande proteiner slår på olika gener · metylering stänger av"
+  ],
+  [
+   "Vuxna stamceller",
+   "delar sig, ej färdigspecialiserade · ny stamcell + specialiserad cell"
+  ],
+  [
+   "Apoptos",
+   "programmerad · kaspaser · bubblor · ingen inflammation"
+  ],
+  [
+   "Nekros",
+   "yttre skada · sväller, läcker ut · inflammation"
+  ]
+ ],
+ "explorers": {
+  "komm": {
+   "tag": "Kemisk kommunikation",
+   "first": "kontakt",
+   "items": {
+    "kontakt": [
+     "Kontaktberoende",
+     "Molekyler på cellernas ytor fäster i varandra, så cellernas membran måste ha <b>direkt kontakt</b>. Sker bl.a. under embryoutvecklingen och när immunförsvarets celler kommunicerar. Minnesknep: <b>kram</b>."
+    ],
+    "parakrin": [
+     "Parakrin",
+     "Signalering på <b>korta avstånd</b>: bara närliggande celler påverkas. Signalämnena kallas lokala hormoner, t.ex. tillväxtfaktorer. Fångas snabbt upp så att signalen stannar lokalt. Minnesknep: <b>viska</b>."
+    ],
+    "autokrin": [
+     "Autokrin",
+     "Cellen skickar ut signalmolekyler som påverkar <b>den själv</b>. Vissa <b>cancerceller</b> använder det för att stimulera sin egen tillväxt."
+    ],
+    "synaptisk": [
+     "Synaptisk",
+     "Nervcellen skickar en <b>elektrisk impuls</b> längs axonet. I änden släpps en <b>neurotransmittor</b> ut i synapsen och binder till receptorer på målcellen. Snabbt över långa avstånd, ibland flera meter. Minnesknep: <b>ringa</b>."
+    ],
+    "endokrin": [
+     "Endokrin",
+     "Endokrina celler släpper ut ett <b>hormon</b> i <b>blodet</b>. Alla celler nås, men bara de med rätt <b>receptor</b> reagerar. Långsamt men långvarigt. Minnesknep: <b>radio</b>."
+    ]
+   }
+  },
+  "artar": {
+   "tag": "Artärens lager · s. 59",
+   "first": "endotel",
+   "items": {
+    "endotel": [
+     "Endotel (epitel)",
+     "Innersta lagret: ett tunt lager epitelceller, <b>endotelceller</b>, som klär insidan av blodådran. Epitelvävnad."
+    ],
+    "basal": [
+     "Basalmembran",
+     "Ett lager proteiner (laminer) som <b>endotelet vilar på</b>. Alla epitel vilar på ett basalmembran."
+    ],
+    "glatt": [
+     "Glatt muskulatur",
+     "Muskelvävnad som styrs omedvetet och kan dra ihop eller vidga ådran."
+    ],
+    "bindvav": [
+     "Bindväv",
+     "Ytterst: stödjevävnad som håller ihop och skyddar ådran."
+    ]
+   }
+  },
+  "nerv": {
+   "tag": "Nervcellens delar · s. 56",
+   "first": "cellkropp",
+   "items": {
+    "dendrit": [
+     "Dendriter",
+     "Många korta, grenade utskott som <b>tar emot signaler</b> och leder dem <b>mot</b> cellkroppen."
+    ],
+    "cellkropp": [
+     "Cellkropp",
+     "Innehåller <b>cellkärnan</b>, mitokondrier och andra organeller."
+    ],
+    "axon": [
+     "Axon",
+     "Ett eller några få långa utskott (från millimeter till meter) som <b>leder signalen vidare</b>, bort från cellkroppen."
+    ],
+    "myelin": [
+     "Myelinskidor",
+     "Isolerande lager runt axonet, bildat av gliaceller (oligodendrocyter). Gör att signalen går <b>snabbt</b>."
+    ],
+    "terminal": [
+     "Synaptiska terminaler",
+     "Axonets grenade ändar. Här släpps <b>signalämnen</b> ut i synapsen till nästa cell."
+    ]
+   }
+  }
+ },
+ "steppers": {
+  "fluga": [
+   [
+    "mRNA i ägget",
+    "Redan före befruktningen lägger celler in mRNA för <b>Bicoid</b> i äggets framände och för <b>Nanos</b> i bakänden."
+   ],
+   [
+    "Gradienter",
+    "Efter befruktningen bildas proteinerna och diffunderar mot motsatt ände, så det blir överlappande <b>gradienter</b>."
+   ],
+   [
+    "Cellerna bildas",
+    "Kärnan delar sig till några hundra kärnor längs ytan, och cellmembran bildas runt dem precis när gradienterna är klara. Förhållandet Bicoid/Nanos talar om var cellen ligger."
+   ],
+   [
+    "Band av proteiner",
+    "Bicoid och Nanos slår på nya reglerande proteiner, bl.a. <b>Hunchback, Krüppel, Knirps och Giant</b>, som delar embryot i tunna band."
+   ],
+   [
+    "Kroppsdelar",
+    "Varje cell får en unik uppsättning som avgör kroppsdel. <b>Antennapedia</b> säger \"bli antenn\"; utan det växer det ben där antennen skulle sitta."
+   ]
+  ],
+  "oga": [
+   [
+    "Neuralröret",
+    "En inbuktning snörps av till ett rör, <b>neuralröret</b>, som blir ryggmärg och centrala nervsystemet. Några celler på röret ska bli näthinna."
+   ],
+   [
+    "Sonic Hedgehog",
+    "Andra celler i röret skickar signalproteinet <b>Sonic Hedgehog</b>. De blivande näthinnecellerna delar sig i två grupper som vandrar isär."
+   ],
+   [
+    "Cyklopgenen",
+    "Saknas genen för Sonic Hedgehog delar sig cellerna inte, och det blir bara ett öga mitt över näsan."
+   ],
+   [
+    "Näthinna och lins",
+    "Utbuktningarna och hudlagret skickar signaler till varandra: utbuktningen blir näthinna och hudlagret blir lins. Lagren lindar sig om varandra till två färdiga ögon."
+   ]
+  ],
+  "apoptos": [
+   [
+    "Signalen",
+    "Cellen känner att det är dags eller får en signal utifrån, t.ex. från en T-mördarcell."
+   ],
+   [
+    "Första kaspasen",
+    "Ett kaspasprotein aktiveras när en bit av det klipps bort."
+   ],
+   [
+    "Kedjereaktion",
+    "Den aktiva kaspasen klipper och aktiverar fler kaspaser, som aktiverar ännu fler: en armé av enzymer."
+   ],
+   [
+    "Cellen klipps sönder",
+    "Kaspaserna klipper cytoskelettet och proteinerna som håller ihop cellkärnan, och aktiverar ett protein som klipper sönder DNA:t."
+   ],
+   [
+    "Bubblor och städning",
+    "Cellen knoppar av till en svärm små bubblor som fagocyterna äter upp. Ingen inflammation."
+   ]
+  ]
+ }
+}

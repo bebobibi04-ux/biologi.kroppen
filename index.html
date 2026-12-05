@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bioatlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/shell.css">
+<script src="assets/js/config.js"></script>
+</head>
+<body>
+<header class="top">
+  <button class="brand" type="button" id="brand"></button>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Kapitel"></nav>
+  <div class="gsearch" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="gq" type="search" placeholder="Sök i hela atlasen…" aria-label="Sök i hela atlasen" autocomplete="off" aria-controls="gres" aria-expanded="false">
+    <div id="gres" class="gres" role="listbox" hidden></div>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="home">
+    <div class="in">
+      <div class="mono h-eyebrow" id="eyebrow"></div>
+      <h1 id="htitle"></h1>
+      <p class="lead" id="hlead"></p>
+      <div class="cards" id="cards"></div>
+      <div class="tip"><b>Tips:</b> Det du markerar som "Jag kan den" i flashcards sparas för varje kapitel, även när du byter flik.</div>
+      <div class="data" id="dataBox">
+        <div><b>Dina framsteg</b><p>Framstegen sparas bara i den här webbläsaren. Exportera dem för att ha en säkerhetskopia eller flytta dem mellan mobil och dator.</p></div>
+        <div class="data-row">
+          <button type="button" class="dbtn" id="dataExport">Exportera framsteg</button>
+          <button type="button" class="dbtn" id="dataImport">Importera framsteg</button>
+          <input type="file" id="dataFile" accept="application/json,.json" hidden>
+        </div>
+        <p class="data-msg" id="dataMsg" role="status" aria-live="polite"></p>
+        <div class="data-row" id="dataConfirm" hidden>
+          <button type="button" class="dbtn warn" id="dataYes">Ja, skriv över</button>
+          <button type="button" class="dbtn" id="dataNo">Avbryt</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/search.js"></script>
+</body>
+</html>

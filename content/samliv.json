@@ -1,0 +1,1450 @@
+{
+ "glossary": [
+  [
+   "Sexualdrift",
+   "N248",
+   "Lust till sex, som skapas av hjärnans belöningssystem tillsammans med könshormonerna."
+  ],
+  [
+   "Belöningssystem",
+   "N248",
+   "System i hjärnan som ger välbehag (bl.a. dopamin) när vi gör sådant som är bra för hälsa och fortplantning."
+  ],
+  [
+   "Pannlober",
+   "N248",
+   "Del av storhjärnan som bedömer situationer och väljer beteenden. Mognar först upp i 20-årsåldern."
+  ],
+  [
+   "Testikel",
+   "N249",
+   "Mannens könskörtel som bildar spermier och testosteron. Ligger i pungen."
+  ],
+  [
+   "Bitestikel",
+   "N249",
+   "Där spermierna lagras och mognar."
+  ],
+  [
+   "Sädesledare",
+   "N249",
+   "Rör som för spermierna från bitestikeln till urinröret vid utlösning."
+  ],
+  [
+   "Prostata",
+   "N249",
+   "Körtel som tillför sekret till spermierna."
+  ],
+  [
+   "Sädesblåsor",
+   "N249",
+   "Två körtlar som tillför sekret som skyddar spermierna och gör dem rörliga."
+  ],
+  [
+   "Sperma",
+   "N249",
+   "Säd: spermier plus sekret från prostata och sädesblåsor, ca 5 ml per utlösning."
+  ],
+  [
+   "Svällkroppar",
+   "N249",
+   "Vävnad i penis och klitoris som fylls med blod vid sexuell upphetsning."
+  ],
+  [
+   "Erektion",
+   "N249",
+   "Stånd: penis blir större och styvare när svällkropparna fylls med blod."
+  ],
+  [
+   "Förhud",
+   "N249",
+   "Hudveck som täcker ollonet om mannen inte är omskuren."
+  ],
+  [
+   "Äggstock",
+   "N250",
+   "Kvinnans könskörtel som bildar äggceller och östrogen."
+  ],
+  [
+   "Äggledare",
+   "N250",
+   "Fångar upp ägget och för det till livmodern. Här sker befruktningen."
+  ],
+  [
+   "Livmoder",
+   "N250",
+   "Organet där ett befruktat ägg utvecklas till ett foster."
+  ],
+  [
+   "Slida",
+   "N250",
+   "Ca 8–10 cm lång, med fuktig slemhinna och tänjbar muskelvägg."
+  ],
+  [
+   "Slidkrans",
+   "N250",
+   "Tänjbara slemhinneveck vid slidöppningen, tidigare kallad mödomshinna. Det går inte att se om någon är oskuld."
+  ],
+  [
+   "Klitoris",
+   "N250",
+   "Mycket känsligt organ med svällkroppar, viktigt för kvinnans sexuella njutning."
+  ],
+  [
+   "Klimakteriet",
+   "N250",
+   "När ägglossningarna upphör, ungefär vid 45–55 års ålder."
+  ],
+  [
+   "Mens",
+   "N251",
+   "Menstruation: delar av livmoderslemhinnan stöts ut om ägget inte befruktats. 3–6 dagar, ca 50 ml blod."
+  ],
+  [
+   "PMS",
+   "N251",
+   "Premenstruellt syndrom: trötthet eller irritation veckan före mens."
+  ],
+  [
+   "Östrogen",
+   "N252",
+   "Könshormon som finns mest hos kvinnor; ger kvinnliga karaktärsdrag och bygger upp livmoderslemhinnan."
+  ],
+  [
+   "Testosteron",
+   "N252",
+   "Könshormon som finns mest hos män; ger manliga karaktärsdrag och är viktigt för lusten hos båda könen."
+  ],
+  [
+   "Könskromosomer",
+   "N252",
+   "X och Y. XX ger flicka, XY ger pojke. Spermien avgör könet."
+  ],
+  [
+   "Intersexuell",
+   "N253",
+   "Har könsorgan med spår av båda könen p.g.a. kromosomavvikelse eller hormonpåverkan. Ca 1 av 1 500 (PPT)."
+  ],
+  [
+   "Juridiskt kön",
+   "N253",
+   "Könet man tilldelas vid födseln utifrån kroppen; står i folkbokföringen och passet."
+  ],
+  [
+   "Transsexuell",
+   "N253",
+   "Upplever sig ha ett annat kön än det juridiska. Vissa väljer könskorrigering."
+  ],
+  [
+   "Transvestit",
+   "N253",
+   "Vill ibland eller alltid klä sig som det andra könet, utan att uppleva sig ha ett annat kön."
+  ],
+  [
+   "Transperson",
+   "N253",
+   "Samlingsnamn för personer vars könsuttryck eller könsidentitet skiljer sig från normen för det juridiska könet."
+  ],
+  [
+   "Heterosexualitet",
+   "N254",
+   "Att bli kär i eller attraherad av någon av ett annat kön."
+  ],
+  [
+   "Homosexualitet",
+   "N254",
+   "Att bli kär i eller attraherad av någon av samma kön."
+  ],
+  [
+   "Bisexualitet",
+   "N254",
+   "Att bli kär i eller attraherad av någon oavsett kön."
+  ],
+  [
+   "HBTQ",
+   "N254",
+   "Homosexuell, bisexuell, transperson och queer."
+  ],
+  [
+   "Queer",
+   "N254",
+   "Kan man kalla sig om man inte vill sorteras in i en speciell grupp när det gäller sexuell identitet."
+  ],
+  [
+   "Homofobi",
+   "N254",
+   "Fientlighet eller rädsla för homo- eller bisexuella."
+  ],
+  [
+   "Sociala normer",
+   "N254",
+   "Oskrivna regler om vad som anses normalt och riktigt, byggda på traditioner och värderingar."
+  ],
+  [
+   "Heteronormen",
+   "N254",
+   "Normen att alla antas vara heterosexuella tills de säger något annat."
+  ],
+  [
+   "Asexualitet",
+   "PPT",
+   "Att inte känna sexuell attraktion. Vissa menar att det bör räknas som en sexuell läggning."
+  ],
+  [
+   "Onani",
+   "N256",
+   "Att ha sex med sig själv. En helt naturlig del av sexualiteten."
+  ],
+  [
+   "Lubrikation",
+   "N257",
+   "När slidan fuktas vid sexuell upphetsning, vilket skyddar slemhinnorna vid samlag."
+  ],
+  [
+   "Orgasm",
+   "N257",
+   "Den starkaste upplevelsen av sexuell vällust; rytmiska sammandragningar i bäckenbotten."
+  ],
+  [
+   "Försats",
+   "N257",
+   "Sekret före utlösningen som höjer pH. Kan innehålla spermier och smittämnen."
+  ],
+  [
+   "Preventivmedel",
+   "N258",
+   "Medel som skyddar mot graviditet, t.ex. kondom, p-piller och spiral."
+  ],
+  [
+   "Avbrutet samlag",
+   "N258",
+   "När penis dras ut före utlösningen. Mycket osäkert."
+  ],
+  [
+   "Säkra perioder",
+   "N258",
+   "Dagarna kring mens då risken för graviditet är mindre. Ingen pålitlig metod."
+  ],
+  [
+   "Kondom",
+   "N258",
+   "Hylsa av tunt gummi över penis. Skyddar mot både graviditet och könssjukdomar."
+  ],
+  [
+   "Femidom",
+   "N258",
+   "Kvinnans motsvarighet till kondomen, förs in i slidan."
+  ],
+  [
+   "P-piller",
+   "N259",
+   "Hormoner som stoppar ägglossningen och förstärker slemproppen i livmoderhalsen."
+  ],
+  [
+   "Minipiller",
+   "N259",
+   "P-piller med bara ett hormon (inget östrogen). Förstärker slemproppen; ägglossning kan ske."
+  ],
+  [
+   "Akut-p-piller",
+   "N259",
+   "Dagen-efter-piller: tas inom tre dagar efter oskyddat samlag och stoppar ägglossningen."
+  ],
+  [
+   "P-stav",
+   "N259",
+   "Liten stav under huden på armen som avger hormon i ca fem år."
+  ],
+  [
+   "Pessar",
+   "N259",
+   "Kupa som täcker ingången till livmodern, används med spermiedödande medel."
+  ],
+  [
+   "Spiral",
+   "N259",
+   "Sätts in i livmodern och sitter i flera år. Kopparspiralen dödar spermier, hormonspiralen verkar som minipiller."
+  ],
+  [
+   "Sterilisering",
+   "PPT",
+   "Äggledarna eller sädesledarna klipps av. Tillåtet från 25 år."
+  ],
+  [
+   "Fri abort",
+   "N261",
+   "I Sverige bestämmer kvinnan själv om abort under de första 18 veckorna."
+  ],
+  [
+   "Kurator",
+   "N261",
+   "Samtalsstöd som kvinnan träffar före en abort mellan vecka 12 och 18."
+  ],
+  [
+   "STI",
+   "PPT",
+   "Sexually Transmitted Infection, sexuellt överförbar infektion."
+  ],
+  [
+   "Klamydia",
+   "N262",
+   "Vanligaste könssjukdomen, orsakas av bakterie. Märks ofta inte; obehandlad kan den ge sterilitet."
+  ],
+  [
+   "Gonorré",
+   "N262",
+   "Könssjukdom orsakad av bakterie, liknar klamydia. Botas med antibiotika."
+  ],
+  [
+   "Syfilis",
+   "B165",
+   "Könssjukdom orsakad av bakterie: sår, sedan feber och utslag; kan till slut angripa hjärta och hjärna."
+  ],
+  [
+   "Könsherpes",
+   "N262",
+   "Virus som ger blåsor och sår. Viruset stannar i kroppen livet ut."
+  ],
+  [
+   "Kondylom",
+   "N262",
+   "Virus som ger vårtor. Vaccinet skyddar även mot virus som ger livmoderhalscancer."
+  ],
+  [
+   "HIV",
+   "N262",
+   "Humant immunbristvirus som angriper vita blodkroppar i immunförsvaret."
+  ],
+  [
+   "AIDS",
+   "N262",
+   "Förvärvat immunbristsyndrom: när hiv försämrat immunförsvaret så att man får andra sjukdomar."
+  ],
+  [
+   "Syndrom",
+   "N262",
+   "En kombination av symtom som tillsammans pekar mot en viss diagnos."
+  ],
+  [
+   "Bromsmediciner",
+   "N262",
+   "Mediciner som håller mängden hiv på en låg nivå."
+  ],
+  [
+   "Smittskyddslagen",
+   "N263",
+   "Lag som säger att man måste söka läkare och berätta om sina partner vid misstänkt allmänfarlig smitta."
+  ],
+  [
+   "Allmänfarlig sjukdom",
+   "B165",
+   "Sjukdom som kan hota samhället om den sprids. Undersökning och behandling är gratis."
+  ],
+  [
+   "Sexualbrott",
+   "N263",
+   "När någon utsätts för en sexuell handling mot sin vilja, eller är under 15 år."
+  ],
+  [
+   "Våldtäkt",
+   "N263",
+   "Att med våld eller hot tvinga någon till sexuella handlingar. Sex med någon under 15 år räknas alltid som våldtäkt."
+  ],
+  [
+   "Grooming",
+   "N263",
+   "När en vuxen tar kontakt med ett barn under 15 år för att försöka få till sex, oftast på internet."
+  ],
+  [
+   "Incest",
+   "N263",
+   "Sexuella kontakter mellan nära släktingar."
+  ],
+  [
+   "Pedofili",
+   "N263",
+   "Sexuellt utnyttjande av barn."
+  ],
+  [
+   "Manlig omskärelse",
+   "N264",
+   "När hela eller delar av förhuden opereras bort."
+  ],
+  [
+   "Kvinnlig könsstympning",
+   "N264",
+   "Förbjudet ingrepp på flickors könsorgan som ofta ger svårt lidande."
+  ],
+  [
+   "RFSU",
+   "PPT",
+   "Riksförbundet för sexuell upplysning, bildat 1934."
+  ]
+ ],
+ "cards": [
+  [
+   "N s. 248",
+   "Förklara varför",
+   "Varför är sexualdriften lika naturlig som hunger och törst?",
+   "Belöningssystemet och könshormonerna ger lust till sådant som är bra för fortplantningen."
+  ],
+  [
+   "N s. 248",
+   "Förklara varför",
+   "Varför är ungdomar ofta mer riskbenägna än äldre?",
+   "Pannloberna, som bedömer situationer, mognar först upp i 20-årsåldern."
+  ],
+  [
+   "N s. 248",
+   "Begrepp",
+   "Varifrån styrs sexualdriften?",
+   "Från mellanhjärnan, liksom hunger och törst."
+  ],
+  [
+   "N s. 249",
+   "Siffror och exempel",
+   "Hur många spermier kan testiklarna bilda?",
+   "50 000 nya spermier varje minut."
+  ],
+  [
+   "N s. 249",
+   "Begrepp",
+   "Vad är sperma?",
+   "Spermier plus sekret från prostata och sädesblåsor, ca 5 ml per utlösning."
+  ],
+  [
+   "N s. 249",
+   "Förklara varför",
+   "Hur uppstår en erektion?",
+   "Svällkropparna i penis fylls med blod."
+  ],
+  [
+   "N s. 249",
+   "Begrepp",
+   "Beskriv spermiernas väg.",
+   "Testikel → bitestikel → sädesledare → (sekret från sädesblåsor och prostata) → urinrör → ut."
+  ],
+  [
+   "N s. 250",
+   "Siffror och exempel",
+   "Hur lång är slidan?",
+   "Ca 8–10 cm."
+  ],
+  [
+   "N s. 250",
+   "Förklara varför",
+   "Går det att se om en kvinna är oskuld?",
+   "Nej. Slidkransen är veck som finns kvar hela livet, och ungefär hälften blöder inte första gången."
+  ],
+  [
+   "N s. 250",
+   "Siffror och exempel",
+   "När kommer klimakteriet?",
+   "Ungefär vid 45–55 års ålder."
+  ],
+  [
+   "N s. 251",
+   "Siffror och exempel",
+   "Hur länge varar mens och hur mycket blod är det?",
+   "3–6 dagar, ca 50 ml (tre matskedar)."
+  ],
+  [
+   "N s. 251",
+   "Begrepp",
+   "Vad är PMS?",
+   "Premenstruellt syndrom: trötthet eller irritation veckan före mens."
+  ],
+  [
+   "N s. 251",
+   "Förklara varför",
+   "När i cykeln leder samlag lättast till befruktning?",
+   "Runt ägglossningen; men ägglossningen kan komma oregelbundet."
+  ],
+  [
+   "N s. 252",
+   "Siffror och exempel",
+   "Ge exempel på hur östrogen påverkar kroppen.",
+   "Brösten växer, höfterna blir bredare, livmoderslemhinnan byggs upp, bra för skelettet."
+  ],
+  [
+   "N s. 252",
+   "Siffror och exempel",
+   "Ge exempel på hur testosteron påverkar kroppen.",
+   "Skägg, mörkare röst, större muskler och sexuell lust."
+  ],
+  [
+   "N s. 252",
+   "Förklara varför",
+   "Vad avgör vilket kön ett barn får?",
+   "Spermien: X ger flicka (XX), Y ger pojke (XY)."
+  ],
+  [
+   "N s. 253",
+   "Begrepp",
+   "Vad betyder intersexuell?",
+   "Att könsorganen bär spår av båda könen."
+  ],
+  [
+   "N s. 253",
+   "Begrepp",
+   "Vad betyder transsexuell?",
+   "Att man upplever sig ha ett annat kön än det juridiska."
+  ],
+  [
+   "N s. 253",
+   "Förklara varför",
+   "Har transperson något med sexuell läggning att göra?",
+   "Nej. En transperson kan vara hetero-, homo- eller bisexuell."
+  ],
+  [
+   "N s. 254",
+   "Begrepp",
+   "Vad står HBTQ för?",
+   "Homosexuell, bisexuell, transperson och queer."
+  ],
+  [
+   "N s. 254",
+   "Siffror och exempel",
+   "När slutade homosexualitet vara straffbart i Sverige?",
+   "1944 (PPT skriver 1943)."
+  ],
+  [
+   "N s. 254",
+   "Siffror och exempel",
+   "Vad hände 2003?",
+   "En lag förbjöd diskriminering på grund av sexuell läggning."
+  ],
+  [
+   "N s. 255",
+   "Siffror och exempel",
+   "När tilläts könsneutrala äktenskap?",
+   "2009."
+  ],
+  [
+   "N s. 254",
+   "Begrepp",
+   "Vad är heteronormen?",
+   "Normen att alla antas vara heterosexuella tills de säger något annat."
+  ],
+  [
+   "N s. 257",
+   "Begrepp",
+   "Vad är lubrikation?",
+   "Att slidan fuktas vid sexuell upphetsning."
+  ],
+  [
+   "N s. 257",
+   "Förklara varför",
+   "Varför skyddar inte avbrutet samlag?",
+   "Försatsen före utlösningen kan innehålla spermier och smittämnen."
+  ],
+  [
+   "N s. 256",
+   "Siffror och exempel",
+   "Vilka ämnen frisätts i hjärnan vid upphetsning?",
+   "Dopamin och endorfiner."
+  ],
+  [
+   "N s. 258",
+   "Begrepp",
+   "Vilka preventivmedel skyddar mot både graviditet och könssjukdomar?",
+   "Kondom och femidom."
+  ],
+  [
+   "N s. 258",
+   "Siffror och exempel",
+   "Hur tjockt är gummit i en kondom?",
+   "0,05 mm."
+  ],
+  [
+   "N s. 259",
+   "Förklara varför",
+   "Varför förhindras graviditet av p-piller?",
+   "Hormonerna stoppar ägglossningen och gör slemmet i livmoderhalsen tjockare."
+  ],
+  [
+   "N s. 259",
+   "Förklara varför",
+   "Hur skiljer sig minipiller från vanliga p-piller?",
+   "Bara ett hormon, inget östrogen; förstärker slemproppen så ägglossning kan ske."
+  ],
+  [
+   "N s. 259",
+   "Siffror och exempel",
+   "När måste akut-p-piller tas?",
+   "Inom tre dagar efter samlaget, helst så fort som möjligt."
+  ],
+  [
+   "N s. 259",
+   "Begrepp",
+   "Hur fungerar en kopparspiral?",
+   "Koppar dödar spermierna; spiralen hindrar också ett befruktat ägg att fästa."
+  ],
+  [
+   "N s. 259",
+   "Begrepp",
+   "Skyddar pessar och spiral mot könssjukdomar?",
+   "Nej, bara mot graviditet."
+  ],
+  [
+   "N s. 260",
+   "Förklara varför",
+   "Varför är p-piller ett miljöproblem?",
+   "Konstgjort östrogen bryts ner dåligt i reningsverken och gör att hanfiskar får ägganlag."
+  ],
+  [
+   "N s. 261",
+   "Siffror och exempel",
+   "Vad säger svensk lag om abort?",
+   "Fri abort till vecka 18; därefter krävs särskilt tillstånd."
+  ],
+  [
+   "N s. 261",
+   "Siffror och exempel",
+   "Hur många aborter görs per år i Sverige?",
+   "Över 35 000 (Bio 2: 38 000 år 2011)."
+  ],
+  [
+   "B s. 169",
+   "Siffror och exempel",
+   "Vad gäller efter vecka 22?",
+   "Abort är helt förbjuden."
+  ],
+  [
+   "N s. 262",
+   "Begrepp",
+   "Vilka könssjukdomar orsakas av bakterier?",
+   "Klamydia, gonorré och syfilis."
+  ],
+  [
+   "N s. 262",
+   "Begrepp",
+   "Vilka könssjukdomar orsakas av virus?",
+   "Könsherpes, kondylom och hiv."
+  ],
+  [
+   "N s. 262",
+   "Förklara varför",
+   "Varför är det viktigt att behandla klamydia?",
+   "Obehandlad kan den ge sterilitet, och man smittar andra utan att märka det."
+  ],
+  [
+   "N s. 262",
+   "Begrepp",
+   "Hur smittar hiv?",
+   "Vid sex utan kondom, via blod (delade sprutor) och från mamma till barn."
+  ],
+  [
+   "N s. 262",
+   "Förklara varför",
+   "Varför är hiv skadligt?",
+   "Det angriper vita blodkroppar så att immunförsvaret bryts ner och man får aids."
+  ],
+  [
+   "N s. 262",
+   "Förklara varför",
+   "Varför är det svårt att göra vaccin mot hiv?",
+   "Viruset gömmer sig i cellkärnorna och kan ändra sina egenskaper."
+  ],
+  [
+   "N s. 262",
+   "Begrepp",
+   "Vad är ett syndrom?",
+   "En kombination av symtom som tillsammans pekar mot en diagnos."
+  ],
+  [
+   "B s. 165",
+   "Förklara varför",
+   "Varför vaccineras flickor mot papillomvirus?",
+   "Släktingar till viruset som ger kondylom ger kraftigt ökad risk för livmoderhalscancer."
+  ],
+  [
+   "B s. 165",
+   "Siffror och exempel",
+   "Hur många klamydiafall upptäcks per år i Sverige?",
+   "Över 30 000."
+  ],
+  [
+   "N s. 263",
+   "Förklara varför",
+   "Vad säger smittskyddslagen om sexuellt överförbar smitta?",
+   "Man måste söka läkare och berätta om sina sexpartner; undersökning och behandling är gratis."
+  ],
+  [
+   "N s. 263",
+   "Begrepp",
+   "Vad är ett sexualbrott?",
+   "När någon utsätts för en sexuell handling mot sin vilja, eller är under 15 år."
+  ],
+  [
+   "N s. 263",
+   "Siffror och exempel",
+   "Ge exempel på andra sexualbrott än våldtäkt, pedofili och incest.",
+   "Sexuellt ofredande, att fota i sexuellt syfte, att utnyttja överläge, att köpa sex, grooming."
+  ],
+  [
+   "N s. 263",
+   "Begrepp",
+   "Vad är grooming?",
+   "När en vuxen kontaktar ett barn under 15 år för att försöka få till sex."
+  ],
+  [
+   "N s. 264",
+   "Förklara varför",
+   "Varför går manlig omskärelse och kvinnlig könsstympning inte att jämföra?",
+   "Könsstympning ger ofta svårt lidande; omskärelse ger normalt inga komplikationer."
+  ],
+  [
+   "N s. 264",
+   "Siffror och exempel",
+   "Hur många kvinnor antas vara könsstympade?",
+   "100–140 miljoner."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Hur säker är kondomen enligt PowerPointen?",
+   "2 av 100 blir gravida per år."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Hur länge sitter en spiral och en p-stav?",
+   "Spiral 3–10 år, p-stav ca 5 år."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Från vilken ålder får man steriliseras?",
+   "25 år."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är asexualitet?",
+   "Att inte känna sexuell attraktion; vissa vill räkna det som en läggning."
+  ],
+  [
+   "PPT",
+   "Begrepp",
+   "Vad är parafilier?",
+   "Andra sexuella preferenser som i Sverige inte räknas som läggningar."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Hur stor andel är intersexuella?",
+   "Ca 1 av 1 500."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Vilka inkubationstider har gonorré och herpes?",
+   "Gonorré 2–7 dygn, herpes 2–14 dygn."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "När bildades RFSU?",
+   "1934."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "När godkändes p-piller i Sverige?",
+   "1964."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "När infördes fri abort?",
+   "1975, då till vecka 12."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "När blev det förbjudet att köpa sex?",
+   "1999."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "När blev akut-p-piller receptfritt?",
+   "2001."
+  ],
+  [
+   "PPT",
+   "Siffror och exempel",
+   "Vilka hormoner frigörs vid orgasm?",
+   "Oxytocin och endorfin."
+  ]
+ ],
+ "secondSourceFrom": 53,
+ "secondSourceName": "PowerPoint",
+ "quiz": {
+  "levels": [
+   {
+    "id": "1",
+    "name": "Nivå 1",
+    "sub": "Faktafrågor",
+    "qs": [
+     [
+      "Vilka preventivmedel skyddar mot både graviditet och könssjukdomar?",
+      [
+       "P-piller och spiral",
+       "Kondom och femidom",
+       "Pessar och p-stav",
+       "Akut-p-piller"
+      ],
+      1,
+      "Bara gummibarriärerna stoppar smitta."
+     ],
+     [
+      "Vad avgör barnets kön?",
+      [
+       "Äggcellen",
+       "Spermien",
+       "Mammans hormoner",
+       "Slumpen i livmodern"
+      ],
+      1,
+      "Ägget har alltid X; spermien har X eller Y."
+     ],
+     [
+      "Hur länge har en kvinna i Sverige rätt till abort utan särskilt tillstånd?",
+      [
+       "Vecka 12",
+       "Vecka 18",
+       "Vecka 22",
+       "Vecka 24"
+      ],
+      1,
+      "Fri abort till vecka 18."
+     ],
+     [
+      "Vilken könssjukdom är vanligast?",
+      [
+       "Syfilis",
+       "Gonorré",
+       "Klamydia",
+       "Hiv"
+      ],
+      2,
+      "Klamydia, över 30 000 fall per år."
+     ],
+     [
+      "Vilken av dessa orsakas av virus?",
+      [
+       "Klamydia",
+       "Gonorré",
+       "Syfilis",
+       "Kondylom"
+      ],
+      3,
+      "Kondylom orsakas av papillomvirus."
+     ],
+     [
+      "Vad står HBTQ för?",
+      [
+       "Homosexuell, bisexuell, transperson, queer",
+       "Hetero, bi, trans, queer",
+       "Homo, bi, tjej, queer",
+       "Hälsa, barn, trygghet, kvalitet"
+      ],
+      0,
+      "N s. 254."
+     ],
+     [
+      "Vilket år avkriminaliserades homosexualitet i Sverige enligt boken?",
+      [
+       "1934",
+       "1944",
+       "1979",
+       "2009"
+      ],
+      1,
+      "1944 (PPT skriver 1943)."
+     ],
+     [
+      "Inom hur lång tid måste ett akut-p-piller tas?",
+      [
+       "1 timme",
+       "3 dagar",
+       "1 vecka",
+       "2 veckor"
+      ],
+      1,
+      "Inom tre dagar, helst så fort som möjligt."
+     ],
+     [
+      "Vad är lubrikation?",
+      [
+       "När slidan fuktas vid upphetsning",
+       "En sorts preventivmedel",
+       "Försatsen",
+       "Ett hormon"
+      ],
+      0,
+      "N s. 257."
+     ],
+     [
+      "Vad är åldersgränsen för sex enligt lagen?",
+      [
+       "13 år",
+       "15 år",
+       "18 år",
+       "16 år"
+      ],
+      1,
+      "Sexuella handlingar med någon under 15 år är sexualbrott."
+     ],
+     [
+      "Vad heter lagen som kräver att man söker läkare vid misstänkt klamydia?",
+      [
+       "Abortlagen",
+       "Smittskyddslagen",
+       "Diskrimineringslagen",
+       "Sexköpslagen"
+      ],
+      1,
+      "N s. 263."
+     ],
+     [
+      "Hur lång är slidan ungefär?",
+      [
+       "2–3 cm",
+       "8–10 cm",
+       "15–20 cm",
+       "25 cm"
+      ],
+      1,
+      "N s. 250."
+     ]
+    ]
+   },
+   {
+    "id": "2",
+    "name": "Nivå 2",
+    "sub": "Förståelse",
+    "qs": [
+     [
+      "Ett par använder p-piller. Vad skyddar det inte mot?",
+      [
+       "Graviditet",
+       "Ägglossning",
+       "Könssjukdomar",
+       "Ingenting"
+      ],
+      2,
+      "P-piller skyddar inte mot STI; därför Double Dutch."
+     ],
+     [
+      "Varför är avbrutet samlag osäkert?",
+      [
+       "Spermier lever bara en timme",
+       "Försatsen kan innehålla spermier",
+       "Det stoppar ägglossningen",
+       "Det är olagligt"
+      ],
+      1,
+      "Försatsen kommer före utlösningen."
+     ],
+     [
+      "En kvinna tar minipiller. Kan hon ha ägglossning?",
+      [
+       "Nej, aldrig",
+       "Ja, minipiller förstärker främst slemproppen",
+       "Bara om hon glömmer ett piller",
+       "Bara efter 40"
+      ],
+      1,
+      "N s. 259."
+     ],
+     [
+      "Varför kan klamydia sprida sig så lätt?",
+      [
+       "Den smittar via luften",
+       "Många märker inga besvär och smittar omedvetet",
+       "Den botas inte",
+       "Den sprids med mat"
+      ],
+      1,
+      "Klamydia märks ofta inte."
+     ],
+     [
+      "Vad är skillnaden mellan hiv och aids?",
+      [
+       "Det är samma sak",
+       "Hiv är viruset, aids är sjukdomstillståndet när immunförsvaret brutits ner",
+       "Aids är viruset, hiv sjukdomen",
+       "Hiv är en bakterie"
+      ],
+      1,
+      "Aids = förvärvat immunbristsyndrom."
+     ],
+     [
+      "En kille säger att man kan se om en tjej är oskuld. Vad stämmer?",
+      [
+       "Han har rätt",
+       "Nej, slidkransen är veck som finns kvar och hälften blöder inte",
+       "Bara läkare kan se det",
+       "Det syns efter 18"
+      ],
+      1,
+      "N s. 250."
+     ],
+     [
+      "Varför är konstgjort östrogen ett miljöproblem?",
+      [
+       "Det dödar alla bakterier",
+       "Det bryts ner dåligt och påverkar fiskars fortplantning",
+       "Det gör vattnet surt",
+       "Det ger algblomning"
+      ],
+      1,
+      "Hanfiskar har fått ägganlag."
+     ],
+     [
+      "Vilket påstående om transpersoner stämmer?",
+      [
+       "Alla är homosexuella",
+       "Det har inget med sexuell läggning att göra",
+       "Det är samma sak som intersexuell",
+       "Det är en parafili"
+      ],
+      1,
+      "Identitet och läggning är olika saker."
+     ],
+     [
+      "Varför omfattas hiv av smittskyddslagen?",
+      [
+       "Det är dödligt utan behandling och kan spridas okontrollerat",
+       "Det smittar via luften",
+       "Det går inte att testa",
+       "Det gäller bara blodgivare"
+      ],
+      0,
+      "Allmänfarliga sjukdomar hotar samhället om de sprids."
+     ],
+     [
+      "En person sa först ja men ångrar sig. Vad gäller?",
+      [
+       "Ett ja gäller hela kvällen",
+       "Man har alltid rätt att ändra sig och säga nej",
+       "Bara om man är under 18",
+       "Det beror på relationen"
+      ],
+      1,
+      "N s. 263."
+     ]
+    ]
+   },
+   {
+    "id": "3",
+    "name": "Nivå 3",
+    "sub": "Öppna provfrågor",
+    "open": true,
+    "qs": [
+     [
+      "Jämför p-piller, kondom och kopparspiral: hur fungerar de och vad skyddar de mot?",
+      "P-piller innehåller hormoner som bromsar FSH och LH så att ägglossningen uteblir, och gör slemmet i livmoderhalsen tjockare; skyddar mot graviditet men inte mot STI. Kondomen är en tunn gummibarriär som samlar sperman och stoppar spermier, bakterier och virus; skyddar mot både graviditet och STI om den sitter på hela tiden. Kopparspiralen sitter i livmodern i flera år; koppar dödar spermierna och spiralen hindrar ett befruktat ägg att fästa; skyddar bara mot graviditet.",
+      [
+       [
+        "hormoner/ägglossning",
+        [
+         "ägglossning",
+         "hormon"
+        ]
+       ],
+       [
+        "slem",
+        [
+         "slem"
+        ]
+       ],
+       [
+        "barriär",
+        [
+         "gummi",
+         "barriär"
+        ]
+       ],
+       [
+        "STI bara kondom",
+        [
+         "smitta",
+         "sti",
+         "könssjuk"
+        ]
+       ],
+       [
+        "koppar",
+        [
+         "koppar"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara varför det är viktigt att testa sig och behandla klamydia, och vad smittskyddslagen säger.",
+      "Klamydia är den vanligaste könssjukdomen och orsakas av en bakterie. Många märker inga besvär men kan ändå smitta andra. Obehandlad kan infektionen skada äggledarna så att kvinnan blir steril. Den botas enkelt med antibiotika. Klamydia är allmänfarlig enligt smittskyddslagen: den som misstänker smitta måste söka läkare och berätta vilka sexpartner man haft, så att de kan testas. Undersökning och behandling är gratis.",
+      [
+       [
+        "bakterie",
+        [
+         "bakterie"
+        ]
+       ],
+       [
+        "märks inte",
+        [
+         "märk",
+         "besvär",
+         "symtom"
+        ]
+       ],
+       [
+        "sterilitet",
+        [
+         "steril"
+        ]
+       ],
+       [
+        "antibiotika",
+        [
+         "antibiotika"
+        ]
+       ],
+       [
+        "smittskyddslagen",
+        [
+         "smittskydd",
+         "partner",
+         "gratis"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara hur hiv skadar kroppen och skillnaden mellan hiv och aids.",
+      "HIV är ett virus som smittar via sex utan kondom, blod och från mamma till barn. Det angriper och förökar sig i vita blodkroppar i immunförsvaret, kan gömma sig i deras cellkärnor och ändrar sina egenskaper, vilket gör det svårt att ta fram vaccin. När viruspartiklarna blir många försämras immunförsvaret och personen utvecklar AIDS, förvärvat immunbristsyndrom: en kombination av sjukdomar som kroppen annars klarar. Det finns inget botemedel, men bromsmediciner håller virusmängden låg.",
+      [
+       [
+        "vita blodkroppar",
+        [
+         "vita blodkropp",
+         "immunförsvar"
+        ]
+       ],
+       [
+        "smittvägar",
+        [
+         "blod",
+         "sex",
+         "kondom"
+        ]
+       ],
+       [
+        "aids",
+        [
+         "aids",
+         "syndrom"
+        ]
+       ],
+       [
+        "bromsmediciner",
+        [
+         "broms"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Argumentera: \"Det är orätt att kvinnan själv får besluta om abort. Det gäller ju även mannens barn.\"",
+      "För: barnet har två föräldrar och mannen kan påverkas för livet; vissa anser att fostret ska skyddas. Emot: det är kvinnans kropp som bär graviditeten och riskerna; enligt svensk lag har kvinnan fri abort till vecka 18 och partnern kan bara ge råd; om mannen fick bestämma kunde kvinnor tvingas till graviditet. Där abort är förbjuden görs osäkra aborter som dödar tusentals kvinnor varje år. En bra slutsats väger argumenten och tar ställning med motivering.",
+      [
+       [
+        "kvinnans kropp",
+        [
+         "kropp"
+        ]
+       ],
+       [
+        "vecka 18",
+        [
+         "18"
+        ]
+       ],
+       [
+        "mannens perspektiv",
+        [
+         "mannen",
+         "pappa",
+         "far"
+        ]
+       ],
+       [
+        "osäkra aborter",
+        [
+         "osäkra",
+         "hemlig",
+         "dör"
+        ]
+       ],
+       [
+        "ställningstagande",
+        [
+         "därför",
+         "anser",
+         "tycker"
+        ]
+       ]
+      ]
+     ],
+     [
+      "Förklara skillnaden mellan sexuell läggning och könsidentitet, och ge exempel på hur heteronormen syns.",
+      "Sexuell läggning handlar om vem man blir kär i eller attraherad av: hetero-, homo- eller bisexuell. Könsidentitet handlar om vilket kön man upplever sig ha; en transsexuell person upplever ett annat kön än det juridiska. En transperson kan ha vilken läggning som helst. Heteronormen är normen att alla antas vara heterosexuella: en gynekolog erbjuder p-piller utan att fråga, eller en kollega blir förvånad när en mans sambo heter Hannes. Man kan motverka normen genom sitt bemötande.",
+      [
+       [
+        "läggning",
+        [
+         "läggning",
+         "kär i",
+         "attraher"
+        ]
+       ],
+       [
+        "identitet",
+        [
+         "identitet",
+         "upplever"
+        ]
+       ],
+       [
+        "transperson",
+        [
+         "trans"
+        ]
+       ],
+       [
+        "heteronorm",
+        [
+         "heteronorm",
+         "antas"
+        ]
+       ],
+       [
+        "exempel",
+        [
+         "gynekolog",
+         "sambo",
+         "hannes",
+         "exempel"
+        ]
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sorters": {
+  "skydd": {
+   "label": "Metod",
+   "groups": [
+    "Graviditet och STI",
+    "Bara graviditet",
+    "Osäkert"
+   ],
+   "rows": [
+    [
+     "Kondom",
+     0,
+     "Gummibarriär: skyddar mot båda."
+    ],
+    [
+     "Femidom",
+     0,
+     "Kvinnans kondom: skyddar mot båda."
+    ],
+    [
+     "P-piller",
+     1,
+     "Stoppar ägglossningen men inte smitta."
+    ],
+    [
+     "Kopparspiral",
+     1,
+     "Koppar dödar spermier; ingen barriär mot smitta."
+    ],
+    [
+     "Pessar",
+     1,
+     "Täcker livmodertappen, skyddar inte mot STI."
+    ],
+    [
+     "P-stav",
+     1,
+     "Hormon, inget smittskydd."
+    ],
+    [
+     "Avbrutet samlag",
+     2,
+     "Försatsen kan innehålla spermier och smitta."
+    ],
+    [
+     "Säkra perioder",
+     2,
+     "Ägglossningen kan komma oregelbundet."
+    ],
+    [
+     "Sterilisering",
+     1,
+     "Nästan helt säker mot graviditet, men inget smittskydd."
+    ],
+    [
+     "Akut-p-piller",
+     1,
+     "Stoppar ägglossningen i efterhand; inget smittskydd."
+    ]
+   ]
+  },
+  "smitta": {
+   "label": "Sjukdom",
+   "groups": [
+    "Bakterie",
+    "Virus"
+   ],
+   "rows": [
+    [
+     "Klamydia",
+     0,
+     "Bakterie, botas med antibiotika."
+    ],
+    [
+     "Gonorré",
+     0,
+     "Bakterie, botas med antibiotika."
+    ],
+    [
+     "Syfilis",
+     0,
+     "Bakterie, botas med penicillin."
+    ],
+    [
+     "Könsherpes",
+     1,
+     "Virus som stannar livet ut."
+    ],
+    [
+     "Kondylom",
+     1,
+     "Papillomvirus; vaccin finns."
+    ],
+    [
+     "Hiv",
+     1,
+     "Virus; bromsmediciner men inget botemedel."
+    ]
+   ]
+  }
+ },
+ "cheat": [
+  [
+   "Lusten",
+   "belöningssystem + hormoner · mellanhjärnan · pannloberna mognar ~20 år"
+  ],
+  [
+   "Mannen",
+   "testikel → bitestikel → sädesledare → urinrör · sperma ~5 ml · erektion = svällkroppar"
+  ],
+  [
+   "Kvinnan",
+   "äggstock → äggledare → livmoder · slida 8–10 cm · slidkrans · klitoris"
+  ],
+  [
+   "Mens",
+   "3–6 dagar · ~50 ml · PMS · uteblir vid graviditet"
+  ],
+  [
+   "Hormoner",
+   "östrogen och testosteron hos båda · testosteron = lust"
+  ],
+  [
+   "Kön",
+   "ägg X · spermie X/Y · XX flicka, XY pojke · intersexuell ~1/1500"
+  ],
+  [
+   "Identitet",
+   "juridiskt kön · transsexuell · transvestit · transperson ≠ läggning"
+  ],
+  [
+   "Läggning",
+   "hetero · homo · bi · HBTQ · 1944, 2003, 2009"
+  ],
+  [
+   "Normer",
+   "oskrivna regler · heteronormen · du kan påverka"
+  ],
+  [
+   "Upphetsning",
+   "dopamin, endorfiner · lubrikation · orgasm · försats kan ha spermier"
+  ],
+  [
+   "Skydd mot båda",
+   "kondom, femidom"
+  ],
+  [
+   "Bara graviditet",
+   "p-piller, minipiller, p-stav/ring/plåster, akut-p-piller, spiral, pessar, sterilisering"
+  ],
+  [
+   "Osäkert",
+   "avbrutet samlag · säkra perioder"
+  ],
+  [
+   "Abort",
+   "fri till v 18 · v 12 piller/kirurgi · efter 18 tillstånd · efter 22 förbjudet"
+  ],
+  [
+   "Bakterier (KGS)",
+   "klamydia, gonorré, syfilis · antibiotika · sterilitet"
+  ],
+  [
+   "Virus",
+   "herpes (livet ut), kondylom (vaccin, livmoderhalscancer), hiv → aids (bromsmedicin)"
+  ],
+  [
+   "Smittskyddslagen",
+   "sök läkare · uppge partner · gratis · klamydia, gonorré, syfilis, hiv, hepatit"
+  ],
+  [
+   "Sexualbrott",
+   "mot sin vilja eller under 15 · aldrig den utsattas skuld · rätt att ändra sig"
+  ]
+ ],
+ "steppers": {
+  "spermie": [
+   [
+    "Testiklarna",
+    "Spermierna bildas i testiklarna, upp till 50 000 i minuten."
+   ],
+   [
+    "Bitestiklarna",
+    "Spermierna lagras och mognar i bitestiklarna. Båda ligger i den svala pungen."
+   ],
+   [
+    "Sädesledarna",
+    "Vid utlösning förs spermierna genom sädesledarna mot urinröret."
+   ],
+   [
+    "Sekret tillkommer",
+    "Prostata och de två sädesblåsorna tillför sekret som skyddar spermierna och gör dem rörliga. Tillsammans blir det sperma, ca 5 ml."
+   ],
+   [
+    "Urinröret",
+    "Sperman stöts ut genom urinröret i penis."
+   ]
+  ]
+ }
+}

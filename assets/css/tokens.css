@@ -1,0 +1,94 @@
+/* Design tokens: colors, tints, fonts, shadows, easing. Light first, then dark. */
+:root{
+  --bg:#F2F5F7; --paper:#FFFFFF; --ink:#16222B; --muted:#4A5966; --line:#D6DEE4;
+  --membrane:#D9A42B; --membrane-soft:#F6E7C1;
+  --protein:#3C6BD0; --protein-soft:#DCE6FA;
+  --good:#2E8A57; --good-soft:#DAF0E2;
+  --mito:#C4473D; --mito-soft:#F6DCD8;
+  --bad:#B83A3A; --bad-soft:#F7DEDE;
+  --leaf:#4C8A2C; --leaf-soft:#DCEDCF;
+  --water:#1D8597; --water-soft:#D3ECF0;
+  --violet:#7B4FD0; --brown:#A0522D; --magenta:#B0417F;
+  --hl:#FBE07A;
+  --good-btn:#24724A; --mito-btn:#B23E35; --btn-ink:#FFFFFF;
+  --sh-1:0 1px 2px rgb(16 34 43/.06),0 2px 6px rgb(16 34 43/.05);
+  --sh-2:0 2px 4px rgb(16 34 43/.05),0 10px 28px rgb(16 34 43/.10);
+  --sh-3:0 4px 10px rgb(16 34 43/.08),0 22px 48px rgb(16 34 43/.16);
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-in:cubic-bezier(.55,0,1,.45);
+  --ease-spring:cubic-bezier(.34,1.4,.55,1);
+  --accent:var(--protein);
+  --membrane-text:#8F650C; --good-text:#24724A; --leaf-text:#3A7022; --water-text:#17707F; --protein-text:#3C6BD0; --mito-text:#B23E35; --star-text:#8A5F00; --line-strong:#7F8E9A;
+  --accent-text:var(--protein-text);
+  color-scheme:light;
+}
+/* Chapter tints, light */
+:root[data-tint="sky"]{--bg:#EEF4F8;--line:#D3DFE8}
+:root[data-tint="violet"]{--bg:#F3F1F8;--line:#DDD8EA}
+:root[data-tint="green"]{--bg:#F3F6F2;--line:#D5DFD6}
+:root[data-tint="red"]{--bg:#F7F3F1;--line:#E3D9D4}
+:root[data-tint="brown"]{--bg:#F6F2EC;--line:#E2D8CB}
+:root[data-tint="magenta"]{--bg:#F7F1F5;--line:#E6D9E2}
+:root[data-tint="sand"]{--bg:#F6F4EC;--line:#E0DCCB}
+:root[data-tint="concepts"]{--bg:#F1F4F6;--line:#E0DCCB}
+
+/* Dark values (shared by the media query and data-theme="dark") */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10171D; --paper:#18222A; --ink:#E6EDF2; --muted:#AAB9C4; --line:#2C3A45;
+    --membrane:#E8B947; --membrane-soft:#3A3120;
+    --protein:#7FA3F0; --protein-soft:#1F2D48;
+    --good:#5CC28A; --good-soft:#1D3528;
+    --mito:#EA7A6F; --mito-soft:#3F2522;
+    --bad:#EC7C7C; --bad-soft:#3F2323;
+    --leaf:#8BC56A; --leaf-soft:#22351A;
+    --water:#5CC3D3; --water-soft:#14363C;
+    --violet:#B79AF0; --brown:#D9925F; --magenta:#E07BB4;
+    --hl:#6A5614;
+    --good-btn:#5CC28A; --mito-btn:#EA7A6F; --btn-ink:#0E171C;
+    --membrane-text:var(--membrane); --good-text:var(--good); --leaf-text:var(--leaf); --water-text:var(--water); --protein-text:var(--protein); --mito-text:var(--mito); --star-text:#F2C230; --line-strong:#647684;
+    --sh-1:0 1px 2px rgb(0 0 0/.3);
+    --sh-2:0 2px 6px rgb(0 0 0/.3),0 12px 30px rgb(0 0 0/.35);
+    --sh-3:0 6px 14px rgb(0 0 0/.35),0 24px 50px rgb(0 0 0/.45);
+    color-scheme:dark;
+  }
+  :root:not([data-theme="light"])[data-tint="sky"]{--bg:#0F161C;--paper:#17212A;--line:#2A3946}
+  :root:not([data-theme="light"])[data-tint="violet"]{--bg:#13111A;--paper:#1C1926;--line:#332E44}
+  :root:not([data-theme="light"])[data-tint="green"]{--bg:#10170F;--paper:#182219;--line:#2C3B2E}
+  :root:not([data-theme="light"])[data-tint="red"]{--bg:#17110F;--paper:#221A17;--line:#3B2E29}
+  :root:not([data-theme="light"])[data-tint="brown"]{--bg:#17130F;--paper:#211B16;--line:#3A3129}
+  :root:not([data-theme="light"])[data-tint="magenta"]{--bg:#170F14;--paper:#21171E;--line:#3B2B36}
+  :root:not([data-theme="light"])[data-tint="sand"],
+  :root:not([data-theme="light"])[data-tint="concepts"]{--bg:#16150F;--paper:#201E16;--line:#39352A}
+}
+:root[data-theme="dark"]{
+  --bg:#10171D; --paper:#18222A; --ink:#E6EDF2; --muted:#AAB9C4; --line:#2C3A45;
+  --membrane:#E8B947; --membrane-soft:#3A3120;
+  --protein:#7FA3F0; --protein-soft:#1F2D48;
+  --good:#5CC28A; --good-soft:#1D3528;
+  --mito:#EA7A6F; --mito-soft:#3F2522;
+  --bad:#EC7C7C; --bad-soft:#3F2323;
+  --leaf:#8BC56A; --leaf-soft:#22351A;
+  --water:#5CC3D3; --water-soft:#14363C;
+  --violet:#B79AF0; --brown:#D9925F; --magenta:#E07BB4;
+  --hl:#6A5614;
+  --good-btn:#5CC28A; --mito-btn:#EA7A6F; --btn-ink:#0E171C;
+    --membrane-text:var(--membrane); --good-text:var(--good); --leaf-text:var(--leaf); --water-text:var(--water); --protein-text:var(--protein); --mito-text:var(--mito); --star-text:#F2C230; --line-strong:#647684;
+  --sh-1:0 1px 2px rgb(0 0 0/.3);
+  --sh-2:0 2px 6px rgb(0 0 0/.3),0 12px 30px rgb(0 0 0/.35);
+  --sh-3:0 6px 14px rgb(0 0 0/.35),0 24px 50px rgb(0 0 0/.45);
+  color-scheme:dark;
+}
+:root[data-theme="dark"][data-tint="sky"]{--bg:#0F161C;--paper:#17212A;--line:#2A3946}
+:root[data-theme="dark"][data-tint="violet"]{--bg:#13111A;--paper:#1C1926;--line:#332E44}
+:root[data-theme="dark"][data-tint="green"]{--bg:#10170F;--paper:#182219;--line:#2C3B2E}
+:root[data-theme="dark"][data-tint="red"]{--bg:#17110F;--paper:#221A17;--line:#3B2E29}
+:root[data-theme="dark"][data-tint="brown"]{--bg:#17130F;--paper:#211B16;--line:#3A3129}
+:root[data-theme="dark"][data-tint="magenta"]{--bg:#170F14;--paper:#21171E;--line:#3B2B36}
+:root[data-theme="dark"][data-tint="sand"],
+:root[data-theme="dark"][data-tint="concepts"]{--bg:#16150F;--paper:#201E16;--line:#39352A}
+
+[hidden]{display:none!important}
